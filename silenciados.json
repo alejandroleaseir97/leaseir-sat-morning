@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T15:15",
+ "actualizado": "2026-11-30T15:18",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -19567,6 +19567,76 @@
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T13:58",
    "revive_si": "2026-12-02: si no consta la visita de Carlos Mora"
+  },
+  {
+   "id": "smartduck-toulouse-cable-gonzalo-3011-1247",
+   "que": "Enviado",
+   "ambito": {
+    "leas": "",
+    "centro": "Smart Duck Toulouse (C03442)",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Enviado",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T12:47",
+   "revive_si": "2026-12-03: si Katy dice que no le ha llegado el cable"
+  },
+  {
+   "id": "unico-romaest-fecha-gonzalo-3011-1306",
+   "que": "Se les ha pedido que confirmen fecha",
+   "ambito": {
+    "leas": "",
+    "centro": "Centri Unico Roma Est",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Se les ha pedido que confirmen fecha",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T13:06",
+   "revive_si": "2026-12-02: si el centro sigue sin fecha de mantenimiento"
+  },
+  {
+   "id": "laserfactory-evo-borja-3011-1429",
+   "que": "Vamos a instalar el EVO después de hablar con Oliver",
+   "ambito": {
+    "leas": "",
+    "centro": "Laser Factory Hospitalet y Terrassa",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Vamos a instalar el EVO después de hablar con Oliver",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T14:29",
+   "revive_si": "2026-12-07: si no consta la instalación del EVO"
+  },
+  {
+   "id": "skinnovation-noaplica-borja-3011-1431",
+   "que": "Esto no aplica: se les contestó",
+   "ambito": {
+    "leas": "",
+    "centro": "Skinnovation",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Esto no aplica: se les contestó",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T14:31",
+   "revive_si": ""
+  },
+  {
+   "id": "diodor-konexa-borja-3011-1431",
+   "que": "Aclarado con todas las partes; se les descuenta una hora a Diodor, todo arreglado",
+   "ambito": {
+    "leas": "",
+    "centro": "Diodor Gandía / Konexa",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Aclarado con todas las partes; se les descuenta una hora a Diodor, todo arreglado",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T14:31",
+   "revive_si": ""
   }
  ],
  "enlaces": [
