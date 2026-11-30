@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T16:15",
+ "actualizado": "2026-11-30T18:18",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -19693,6 +19693,76 @@
    "quien": "Cristina (vía panel)",
    "cuando": "2026-11-30T16:09",
    "revive_si": "2026-12-04: si EP dice que no le han llegado los umbilicales"
+  },
+  {
+   "id": "joule-30660-gonzalo-3011-1722",
+   "que": "La tiene que enviar ellos",
+   "ambito": {
+    "leas": "",
+    "centro": "SAT Joule MEX · aplicador 30660 (consola 80076)",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "La tiene que enviar ellos",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T17:22",
+   "revive_si": "2026-12-07: si el aplicador sigue sin enviarse ni ticket abierto"
+  },
+  {
+   "id": "ideal-gonzalo-3011-1723",
+   "que": "Se le ha preguntado",
+   "ambito": {
+    "leas": "",
+    "centro": "IDEAL Leaseir",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Se le ha preguntado",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T17:23",
+   "revive_si": "2026-12-03: si el STOP vuelve y no se decide envío a taller ni ticket"
+  },
+  {
+   "id": "8800-gonzalo-panel-3011-1722",
+   "que": "Y han llamado al centro, no se avanza porque no se puede cerrar",
+   "ambito": {
+    "leas": "LEAS-8800",
+    "centro": "Elha Busto Arsizio",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Y han llamado al centro, no se avanza porque no se puede cerrar",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T17:22",
+   "revive_si": "2026-12-02: si Sincronis no ha ido y el ticket sigue sin nota de contenido"
+  },
+  {
+   "id": "8597-gonzalo-panel-3011-1725",
+   "que": "Solucionado",
+   "ambito": {
+    "leas": "LEAS-8597",
+    "centro": "Centro Unico Campania",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Solucionado",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T17:25",
+   "revive_si": "2026-12-03: si sigue abierto sin nota de contenido"
+  },
+  {
+   "id": "8668-gonzalo-panel-3011-1723",
+   "que": "En tránsito",
+   "ambito": {
+    "leas": "LEAS-8668",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "En tránsito",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T17:23",
+   "revive_si": "2026-12-03: si DHL no la ha entregado en taller"
   }
  ],
  "enlaces": [
