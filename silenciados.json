@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T12:35",
+ "actualizado": "2026-11-30T15:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -19455,6 +19455,118 @@
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T10:48",
    "revive_si": "2026-12-02: si sigue sin fecha de visita ni nota"
+  },
+  {
+   "id": "8299-gonzalo-panel-3011-1248",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8299",
+    "centro": "L Point",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T12:48",
+   "revive_si": "2026-12-03: si sigue sin nota de reparación"
+  },
+  {
+   "id": "7730-gonzalo-panel-3011-1300",
+   "que": "Esperando para sustituir otra incidencia",
+   "ambito": {
+    "leas": "LEAS-7730",
+    "centro": "Unico Euroma2 Roma",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Esperando para sustituir otra incidencia",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-11-30T13:00",
+   "revive_si": "2026-12-03: si sigue en Inspección de salida sin nota"
+  },
+  {
+   "id": "8727-borja-panel-3011-1336",
+   "que": "Etiqueta enviada y tracking apuntado",
+   "ambito": {
+    "leas": "LEAS-8727",
+    "centro": "Elha Santos Justo y Pastor",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Etiqueta enviada y tracking apuntado",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T13:36",
+   "revive_si": "2026-12-03: si el manípulo no ha llegado a taller"
+  },
+  {
+   "id": "8563-borja-panel-3011-1337",
+   "que": "Enviada etiqueta y listo",
+   "ambito": {
+    "leas": "LEAS-8563",
+    "centro": "Centro Unico Vercelli",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Enviada etiqueta y listo",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T13:37",
+   "revive_si": "2026-12-03: si no consta la recogida de DHL"
+  },
+  {
+   "id": "8102-borja-panel-3011-1347",
+   "que": "Está en tránsito, BPR no da tracking",
+   "ambito": {
+    "leas": "LEAS-8102",
+    "centro": "Pro Laser Tenerife",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Está en tránsito, BPR no da tracking",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T13:47",
+   "revive_si": "2026-12-03: si sigue en Devuelto a cliente sin finalizar"
+  },
+  {
+   "id": "8227-borja-panel-3011-1351",
+   "que": "Van a comprar una pieza de mano Dual por 6.000; está ultimando los detalles con Oliver",
+   "ambito": {
+    "leas": "LEAS-8227",
+    "centro": "Clínica Indalo Santurce",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "Van a comprar una pieza de mano Dual por 6.000; está ultimando los detalles con Oliver",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T13:51",
+   "revive_si": "2026-12-03: si no hay respuesta al presupuesto"
+  },
+  {
+   "id": "8715-borja-panel-3011-1353",
+   "que": "En cola de momento",
+   "ambito": {
+    "leas": "LEAS-8715",
+    "centro": "Leaseir SAT SUSTMHR026",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "En cola de momento",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T13:53",
+   "revive_si": "2026-12-03: si sigue sin presupuesto ni nota"
+  },
+  {
+   "id": "8795-borja-panel-3011-1358",
+   "que": "Irá mañana día 1 de diciembre",
+   "ambito": {
+    "leas": "LEAS-8795",
+    "centro": "Elha Dra Castells",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Irá mañana día 1 de diciembre",
+   "quien": "Borja (vía panel)",
+   "cuando": "2026-11-30T13:58",
+   "revive_si": "2026-12-02: si no consta la visita de Carlos Mora"
   }
  ],
  "enlaces": [
