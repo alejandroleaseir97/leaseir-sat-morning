@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-11-27T20:15",
+ "actualizado": "2026-11-30T09:42",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -18040,7 +18040,11 @@
    "porque": "La envian ellos",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-25T09:59",
-   "revive_si": "2026-11-27: si no ha llegado a taller"
+   "revive_si": "2026-11-27: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8710-gonzalo-panel-2511-0959",
@@ -18072,7 +18076,11 @@
    "porque": "PEDIMOS LOS DATOS BANCARIOS TODOS LOS DIAS Y NO DICEN NI MU Y LES DA IGUAL",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-25T10:05",
-   "revive_si": "2026-11-30: si sigue sin datos bancarios ni envío"
+   "revive_si": "2026-11-30: si sigue sin datos bancarios ni envío",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8482-gonzalo-panel-2511-1000",
@@ -18104,7 +18112,11 @@
    "porque": "En cola",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-25T11:06",
-   "revive_si": "2026-11-30: si sigue sin fecha"
+   "revive_si": "2026-11-30: si sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8554-gonzalo-2511-1125",
@@ -18136,7 +18148,11 @@
    "porque": "La consola de remplazo es la C00282",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-25T11:12",
-   "revive_si": "2026-11-30: si la C00282 no ha salido"
+   "revive_si": "2026-11-30: si la C00282 no ha salido",
+   "caducado": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "LEAS-8598 cerrado"
+   }
   },
   {
    "id": "8634-cristina-noaplica-2511-1123",
@@ -18200,7 +18216,11 @@
    "porque": "esto no aplica: en cuanto confirme Carlos fecha lo anotaremos",
    "quien": "Cristina (vía panel)",
    "cuando": "2026-11-25T11:27",
-   "revive_si": "2026-11-30: si Carlos Mora sigue sin fecha"
+   "revive_si": "2026-11-30: si Carlos Mora sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8636-cristina-noaplica-2511-1127",
@@ -18268,7 +18288,11 @@
    "porque": "punto del panel sin ticket, va con este (LEAS-8717)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-25T12:57",
-   "revive_si": "2026-11-27: si Innet no ha ido a reparar el gatillo"
+   "revive_si": "2026-11-27: si Innet no ha ido a reparar el gatillo",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "umbilicales-ep-cristina-2511-1546",
@@ -18282,7 +18306,11 @@
    "porque": "Cristina manda el presupuesto revisado de los umbilicales en EPIL POINT LASER SUPPORT (15:46) y por correo",
    "quien": "Cristina",
    "cuando": "2026-11-25T15:46",
-   "revive_si": "2026-11-30: si EP no ha confirmado el pedido"
+   "revive_si": "2026-11-30: si EP no ha confirmado el pedido",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "7188-borja-panel-2611-1109",
@@ -18360,7 +18388,11 @@
    "porque": "en transito , arreglado link",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-26T12:21",
-   "revive_si": "2026-11-30: si no ha llegado a taller"
+   "revive_si": "2026-11-30: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8621-borja-panel-2611-1211",
@@ -18508,7 +18540,11 @@
    "porque": "enviado hoy",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:52",
-   "revive_si": "2026-11-30: si no se ha finalizado"
+   "revive_si": "2026-11-30: si no se ha finalizado",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8102-isaac-panel-2611-1752",
@@ -18522,7 +18558,11 @@
    "porque": "enviado hoy",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:52",
-   "revive_si": "2026-11-30: si no se ha finalizado"
+   "revive_si": "2026-11-30: si no se ha finalizado",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8170-isaac-panel-2611-1756",
@@ -18704,7 +18744,11 @@
    "porque": "se le ha mandado hoy sustitucion",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:17",
-   "revive_si": "2026-11-30: si la sustitución no ha llegado o no se ha pedido la recogida"
+   "revive_si": "2026-11-30: si la sustitución no ha llegado o no se ha pedido la recogida",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8632-isaac-panel-2611-1751",
@@ -18732,7 +18776,11 @@
    "porque": "pregunto a gonzalo",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:23",
-   "revive_si": "2026-11-30: si sigue sin asignar"
+   "revive_si": "2026-11-30: si sigue sin asignar",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8666-isaac-panel-2611-1756",
@@ -18760,7 +18808,11 @@
    "porque": "ha llegado el material y esta avisado el tecnico",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:55",
-   "revive_si": "2026-11-30: si no consta la intervención"
+   "revive_si": "2026-11-30: si no consta la intervención",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8681-isaac-panel-2611-1754",
@@ -19062,7 +19114,11 @@
    "porque": "Va chus a ver que puede hacer",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T17:56",
-   "revive_si": "2026-11-30: si no consta el resultado de la visita"
+   "revive_si": "2026-11-30: si no consta el resultado de la visita",
+   "revivido": {
+    "fecha": "2026-11-30T09:42",
+    "motivo": "vence hoy (30/11) sin nota nueva: el punto vuelve"
+   }
   },
   {
    "id": "8601-gonzalo-panel-2711-1753",
