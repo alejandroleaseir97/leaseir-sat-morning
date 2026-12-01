@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-01T16:15",
+ "actualizado": "2026-12-01T18:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -20347,6 +20347,20 @@
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-01T12:38",
    "revive_si": "2026-12-04: si sigue sin asignar"
+  },
+  {
+   "id": "8172-isaac-panel-0112-1804",
+   "que": "aceptado presupuesto",
+   "ambito": {
+    "leas": "LEAS-8172",
+    "centro": "SinVello Tomares",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "aceptado presupuesto",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T18:04",
+   "revive_si": "2026-12-04: si sigue en «Pendiente confirmación presupuesto» sin pasar a reparación"
   }
  ],
  "enlaces": [
