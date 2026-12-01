@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-01T12:36",
+ "actualizado": "2026-12-01T15:23",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -20277,6 +20277,76 @@
    "quien": "Gonzalo (WhatsApp)",
    "cuando": "2026-12-01T12:23",
    "revive_si": "2026-12-03: si Arturas sigue sin respuesta sobre la serie"
+  },
+  {
+   "id": "8742-gonzalo-panel-0112-1242",
+   "que": "Se ha enviado parte y avisado a innet",
+   "ambito": {
+    "leas": "LEAS-8742",
+    "centro": "Elha Arroyo de la Media Legua",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Se ha enviado parte y avisado a innet",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:42",
+   "revive_si": "2026-12-04: si Innet no ha dado cita ni hay nota nueva"
+  },
+  {
+   "id": "8035-gonzalo-panel-0112-1249",
+   "que": "listo a la espera de enviar",
+   "ambito": {
+    "leas": "LEAS-8035",
+    "centro": "Centri Unico Campania",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "listo a la espera de enviar",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:49",
+   "revive_si": "2026-12-04: si sigue en Inspección de salida sin enviar"
+  },
+  {
+   "id": "8286-gonzalo-panel-0112-1238",
+   "que": "En reparación",
+   "ambito": {
+    "leas": "LEAS-8286",
+    "centro": "SinVello Andújar",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En reparación",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:38",
+   "revive_si": "2026-12-04: si sigue sin la aceptación del presupuesto apuntada"
+  },
+  {
+   "id": "8745-gonzalo-panel-0112-1238",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8745",
+    "centro": "Dermoscan Alemania",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:38",
+   "revive_si": "2026-12-04: si sigue sin asignar"
+  },
+  {
+   "id": "8749-gonzalo-panel-0112-1238",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8749",
+    "centro": "Zurimed Los Fresnos",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:38",
+   "revive_si": "2026-12-04: si sigue sin asignar"
   }
  ],
  "enlaces": [
