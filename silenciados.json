@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-01T09:37",
+ "actualizado": "2026-12-01T12:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -18444,6 +18444,10 @@
    "revivido": {
     "fecha": "2026-12-01T09:37",
     "motivo": "vence hoy (01/12) sin nota nueva: el punto vuelve"
+   },
+   "caducado": {
+    "fecha": "2026-12-01T12:36",
+    "motivo": "localizador DHL Express puesto el 01/12 10:54"
    }
   },
   {
@@ -19172,6 +19176,10 @@
    "revivido": {
     "fecha": "2026-12-01T09:37",
     "motivo": "vence hoy (01/12) sin nota nueva: el punto vuelve"
+   },
+   "caducado": {
+    "fecha": "2026-12-01T12:36",
+    "motivo": "entrada hecha el 01/12 (En cola taller)"
    }
   },
   {
@@ -19190,6 +19198,10 @@
    "revivido": {
     "fecha": "2026-12-01T09:37",
     "motivo": "vence hoy (01/12) sin nota nueva: el punto vuelve"
+   },
+   "caducado": {
+    "fecha": "2026-12-01T12:36",
+    "motivo": "entrada hecha el 01/12 (En cola taller)"
    }
   },
   {
@@ -19518,6 +19530,10 @@
    "revivido": {
     "fecha": "2026-12-01T09:37",
     "motivo": "vence hoy (01/12) sin nota nueva: el punto vuelve"
+   },
+   "caducado": {
+    "fecha": "2026-12-01T12:36",
+    "motivo": "entrada hecha el 01/12"
    }
   },
   {
@@ -19883,6 +19899,384 @@
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T17:23",
    "revive_si": "2026-12-03: si DHL no la ha entregado en taller"
+  },
+  {
+   "id": "7820-gonzalo-panel-0112-0940",
+   "que": "NO DAN DATOS BANCARIOS",
+   "ambito": {
+    "leas": "LEAS-7820",
+    "centro": "Juan Casasnovas Florida",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "NO DAN DATOS BANCARIOS",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:40",
+   "revive_si": "2026-12-08: si siguen sin datos bancarios, decidir si se cierra"
+  },
+  {
+   "id": "8095-gonzalo-panel-0112-1118",
+   "que": "Es suya la consola",
+   "ambito": {
+    "leas": "LEAS-8095",
+    "centro": "Epil Point Bergamo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Es suya la consola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T11:18",
+   "revive_si": "2026-12-04: si sigue sin aprobar el presupuesto"
+  },
+  {
+   "id": "8170-isaac-panel-0112-1142",
+   "que": "está en manos del comercial",
+   "ambito": {
+    "leas": "LEAS-8170",
+    "centro": "Clinic & Esthetic",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "está en manos del comercial",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:42",
+   "revive_si": "2026-12-04: si sigue sin respuesta al presupuesto"
+  },
+  {
+   "id": "8204-isaac-panel-0112-1134",
+   "que": "seguimos esperando respuesta del cliente",
+   "ambito": {
+    "leas": "LEAS-8204",
+    "centro": "SinVello Arrecife",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "seguimos esperando respuesta del cliente",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:34",
+   "revive_si": "2026-12-08: si sigue sin respuesta de SinVello"
+  },
+  {
+   "id": "8211-isaac-panel-0112-1231",
+   "que": "se les pregunta si se puede recoger",
+   "ambito": {
+    "leas": "LEAS-8211",
+    "centro": "Centro Unico Rende",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "se les pregunta si se puede recoger",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T12:31",
+   "revive_si": "2026-12-03: si sigue sin recogida pedida"
+  },
+  {
+   "id": "8214-isaac-panel-0112-1142",
+   "que": "pendiente de presupuesto",
+   "ambito": {
+    "leas": "LEAS-8214",
+    "centro": "SinVello Badajoz",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "pendiente de presupuesto",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:42",
+   "revive_si": "2026-12-04: si sigue sin respuesta al presupuesto"
+  },
+  {
+   "id": "8339-gonzalo-panel-0112-1217",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8339",
+    "centro": "Leaseir SAT SUSTDUAL017",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:17",
+   "revive_si": "2026-12-04: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8353-gonzalo-panel-0112-1217",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8353",
+    "centro": "FAN Mallorca Shopping",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:17",
+   "revive_si": "2026-12-04: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8532-gonzalo-panel-0112-1217",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8532",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:17",
+   "revive_si": "2026-12-04: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8538-gonzalo-panel-0112-1217",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8538",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T12:17",
+   "revive_si": "2026-12-04: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8615-gonzalo-panel-0112-0941",
+   "que": "A la espera de calidad",
+   "ambito": {
+    "leas": "LEAS-8615",
+    "centro": "Smart Duck Caen",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "A la espera de calidad",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:41",
+   "revive_si": "2026-12-08: si calidad sigue sin decidir"
+  },
+  {
+   "id": "8629-gonzalo-panel-0112-0939",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8629",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:39",
+   "revive_si": "2026-12-04: si el presupuesto sigue sin enviar"
+  },
+  {
+   "id": "8657-isaac-panel-0112-1127",
+   "que": "reclamo a dhl",
+   "ambito": {
+    "leas": "LEAS-8657",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "reclamo a dhl",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:27",
+   "revive_si": "2026-12-03: si DHL sigue sin recogerla"
+  },
+  {
+   "id": "8675-gonzalo-panel-0112-0939",
+   "que": "Hay que preparar uno",
+   "ambito": {
+    "leas": "LEAS-8675",
+    "centro": "Elha Sant Boi",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Hay que preparar uno",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:39",
+   "revive_si": "2026-12-04: si no ha salido el SSD nuevo"
+  },
+  {
+   "id": "8721-gonzalo-panel-0112-0939",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8721",
+    "centro": "Daniel Jaramillo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:39",
+   "revive_si": "2026-12-04: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8732-gonzalo-panel-0112-1147",
+   "que": "Tienen que ir",
+   "ambito": {
+    "leas": "LEAS-8732",
+    "centro": "Unico Corso Vercelli",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Tienen que ir",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T11:47",
+   "revive_si": "2026-12-02: si no consta la intervención de Sincronis de hoy 14:00"
+  },
+  {
+   "id": "8734-isaac-panel-0112-1136",
+   "que": "va hoy el tecnico",
+   "ambito": {
+    "leas": "LEAS-8734",
+    "centro": "Elha Sant Cugat",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "va hoy el tecnico",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:36",
+   "revive_si": "2026-12-03: si no consta la visita (Carlos Mora dijo que va el 2/12)"
+  },
+  {
+   "id": "8737-isaac-panel-0112-1137",
+   "que": "segun el tecnico va hoy",
+   "ambito": {
+    "leas": "LEAS-8737",
+    "centro": "Elha Ramón y Cajal",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "segun el tecnico va hoy",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:37",
+   "revive_si": "2026-12-02: si no consta la visita de Konexa"
+  },
+  {
+   "id": "8754-gonzalo-panel-0112-1043",
+   "que": "Dhl en estos momentos se encuentra caido",
+   "ambito": {
+    "leas": "LEAS-8754",
+    "centro": "Elha Sant Boi",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Dhl en estos momentos se encuentra caido",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T10:43",
+   "revive_si": "2026-12-02: si sigue con el tracking de LEAS-8563 (la etiqueta de la recogida es CTT, 30/11)"
+  },
+  {
+   "id": "8757-isaac-panel-0112-1118",
+   "que": "se vuelve a preguntar si se puede recoger",
+   "ambito": {
+    "leas": "LEAS-8757",
+    "centro": "Elha Vitoria Reina Sofía",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "se vuelve a preguntar si se puede recoger",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:18",
+   "revive_si": "2026-12-03: si sigue sin recogida pedida"
+  },
+  {
+   "id": "8783-gonzalo-panel-0112-0938",
+   "que": "En transito",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En transito",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:38",
+   "revive_si": "2026-12-03: si la sustitución ha llegado y la averiada sigue sin recoger"
+  },
+  {
+   "id": "8607-isaac-panel-0112-1142",
+   "que": "en reparacion",
+   "ambito": {
+    "leas": "LEAS-8607",
+    "centro": "SinVello Albacete",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "en reparacion",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:42",
+   "revive_si": "2026-12-03: si sigue sin la aceptación apuntada"
+  },
+  {
+   "id": "8710-gonzalo-panel-0112-0941",
+   "que": "En preparación de presupuesto",
+   "ambito": {
+    "leas": "LEAS-8710",
+    "centro": "Daniel Jaramillo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En preparación de presupuesto",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:41",
+   "revive_si": "2026-12-04: si el presupuesto sigue sin enviar"
+  },
+  {
+   "id": "8747-isaac-panel-0112-1145",
+   "que": "se mando a tecnico externo",
+   "ambito": {
+    "leas": "LEAS-8747",
+    "centro": "Dermasana Serrano",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "se mando a tecnico externo",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-01T11:45",
+   "revive_si": "2026-12-04: si sigue sin fecha del técnico"
+  },
+  {
+   "id": "8805-gonzalo-panel-0112-0938",
+   "que": "Me tienen que decir que falla",
+   "ambito": {
+    "leas": "LEAS-8805",
+    "centro": "Epil Point Bari",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Me tienen que decir que falla",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T09:38",
+   "revive_si": "2026-12-04: si EP no ha mandado el vídeo ni hay fecha"
+  },
+  {
+   "id": "8793-gonzalo-panel-0112-1118",
+   "que": "Se les ha enviado esta mañana",
+   "ambito": {
+    "leas": "LEAS-8793",
+    "centro": "Epil Point Meravigli",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Se les ha enviado esta mañana",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-01T11:18",
+   "revive_si": "2026-12-04: si EP sigue sin aceptar el presupuesto E262365"
+  },
+  {
+   "id": "deseja-ahr0367-gonzalo-wapp-0112-1223",
+   "que": "Deseja AHR0367",
+   "ambito": {
+    "leas": "",
+    "centro": "Deseja",
+    "cliente": "Deseja",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo contestó a Arturas a las 12:23 («let me check»)",
+   "quien": "Gonzalo (WhatsApp)",
+   "cuando": "2026-12-01T12:23",
+   "revive_si": "2026-12-03: si Arturas sigue sin respuesta sobre la serie"
   }
  ],
  "enlaces": [
