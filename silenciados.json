@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-01T20:13",
+ "actualizado": "2026-12-02T09:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -18210,7 +18210,11 @@
    "porque": "esto no aplica: Hasta que no se libere una sustitución no se puede recoger, no es un caso urgente ya que no está roto",
    "quien": "Cristina (vía panel)",
    "cuando": "2026-11-25T11:27",
-   "revive_si": "2026-12-02: si la sustitución LEAS-8584 sigue en «Solicitado»"
+   "revive_si": "2026-12-02: si la sustitución LEAS-8584 sigue en «Solicitado»",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8574-cristina-noaplica-2511-1127",
@@ -19032,7 +19036,11 @@
    "porque": "Se les pide que cualquier comunicación de este tipo debe ser por correo",
    "quien": "Cristina (vía panel)",
    "cuando": "2026-11-27T11:58",
-   "revive_si": "2026-12-02: si EP no ha mandado la aceptación por correo"
+   "revive_si": "2026-12-02: si EP no ha mandado la aceptación por correo",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "arenella-cristina-noaplica-2711-1158",
@@ -19060,7 +19068,11 @@
    "porque": "se ha reclamado al cliente por la recogida y por el pago, nos dira lo antes posible ya que la clienta aun no ha pagado por problemas en sus cuentas.",
    "quien": "Isaac (Jira)",
    "cuando": "2026-11-27T10:41",
-   "revive_si": "2026-12-02: si la clienta no ha contestado"
+   "revive_si": "2026-12-02: si la clienta no ha contestado",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8637-gonzalo-panel-2711-1813",
@@ -19074,7 +19086,11 @@
    "porque": "Se vuelve a preguntar por el video demostración",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T18:13",
-   "revive_si": "2026-12-02: si el centro no ha contestado"
+   "revive_si": "2026-12-02: si el centro no ha contestado",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "7880-gonzalo-panel-2711-1749",
@@ -19116,7 +19132,11 @@
    "porque": "Se pregunta de nuevo",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T16:25",
-   "revive_si": "2026-12-02: si el cliente no ha contestado"
+   "revive_si": "2026-12-02: si el cliente no ha contestado",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8398-gonzalo-panel-2711-1625",
@@ -19144,7 +19164,11 @@
    "porque": "A la espera",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T16:25",
-   "revive_si": "2026-12-02: si la clínica no ha contestado"
+   "revive_si": "2026-12-02: si la clínica no ha contestado",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8536-gonzalo-panel-2711-1804",
@@ -19158,7 +19182,11 @@
    "porque": "Se reclama a sincronis",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T18:04",
-   "revive_si": "2026-12-02: si Sincronis no ha contestado"
+   "revive_si": "2026-12-02: si Sincronis no ha contestado",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "Borja apuntó hoy (08:58) que la intervención está prevista el jueves por la mañana"
+   }
   },
   {
    "id": "8547-gonzalo-panel-2711-1714",
@@ -19216,7 +19244,11 @@
    "porque": "Sigue en transito la sust, en cuanto llegue se recoge",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T18:03",
-   "revive_si": "2026-12-02: si la sustitución no ha llegado o no se ha pedido la recogida"
+   "revive_si": "2026-12-02: si la sustitución no ha llegado o no se ha pedido la recogida",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8597-gonzalo-panel-2711-1756",
@@ -19280,7 +19312,11 @@
    "porque": "No tenemos tracking, lo envian ellos",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T17:56",
-   "revive_si": "2026-12-02: si no ha llegado ni hay seguimiento"
+   "revive_si": "2026-12-02: si no ha llegado ni hay seguimiento",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8657-gonzalo-panel-2711-1643",
@@ -19330,7 +19366,11 @@
    "porque": "Lo siguen probando en oviedo",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-27T18:16",
-   "revive_si": "2026-12-02: si no consta el resultado de la prueba"
+   "revive_si": "2026-12-02: si no consta el resultado de la prueba",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "7789-isaac-panel-2711-1903",
@@ -19344,7 +19384,11 @@
    "porque": "en manos de David",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:03",
-   "revive_si": "2026-12-02: si no hay respuesta al presupuesto"
+   "revive_si": "2026-12-02: si no hay respuesta al presupuesto",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8172-isaac-panel-2711-1903",
@@ -19358,7 +19402,11 @@
    "porque": "sigue igual",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:03",
-   "revive_si": "2026-12-02: si no hay respuesta al presupuesto"
+   "revive_si": "2026-12-02: si no hay respuesta al presupuesto",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "SinVello aceptó el cambio de diodo (nota de Isaac del 01/12 18:04 y chat del 02/12 09:03)"
+   }
   },
   {
    "id": "8394-isaac-panel-2711-1903",
@@ -19372,7 +19420,11 @@
    "porque": "en manos de Oliver",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:03",
-   "revive_si": "2026-12-02: si no hay respuesta al presupuesto"
+   "revive_si": "2026-12-02: si no hay respuesta al presupuesto",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8493-isaac-panel-2711-1903",
@@ -19386,7 +19438,11 @@
    "porque": "sigue igual",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:03",
-   "revive_si": "2026-12-02: si no hay respuesta al presupuesto"
+   "revive_si": "2026-12-02: si no hay respuesta al presupuesto",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8663-isaac-panel-2711-1903",
@@ -19400,7 +19456,11 @@
    "porque": "sigue igual",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:03",
-   "revive_si": "2026-12-02: si no hay respuesta al presupuesto"
+   "revive_si": "2026-12-02: si no hay respuesta al presupuesto",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8644-isaac-panel-2711-1907",
@@ -19414,7 +19474,11 @@
    "porque": "se envia a tecnico y se manda material",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:07",
-   "revive_si": "2026-12-02: si no consta la intervención"
+   "revive_si": "2026-12-02: si no consta la intervención",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "Carlos Mora fijó la visita para el 02/12 (correo del 01/12, 17:05)"
+   }
   },
   {
    "id": "8184-isaac-panel-2711-1857",
@@ -19428,7 +19492,11 @@
    "porque": "sigue igual",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T18:57",
-   "revive_si": "2026-12-02: si sigue sin fecha"
+   "revive_si": "2026-12-02: si sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8341-isaac-panel-2711-1859",
@@ -19442,7 +19510,11 @@
    "porque": "pasada a inicio de reparacion",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T18:59",
-   "revive_si": "2026-12-02: si sigue sin reparar"
+   "revive_si": "2026-12-02: si sigue sin reparar",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8343-isaac-panel-2711-1858",
@@ -19456,7 +19528,11 @@
    "porque": "tenemos mucho trabajo",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T18:58",
-   "revive_si": "2026-12-02: si sigue en cola"
+   "revive_si": "2026-12-02: si sigue en cola",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8478-isaac-panel-2711-1911",
@@ -19470,7 +19546,11 @@
    "porque": "se asigna a tecnico",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:11",
-   "revive_si": "2026-12-02: si sigue sin reparar ni contestar a Zugan"
+   "revive_si": "2026-12-02: si sigue sin reparar ni contestar a Zugan",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8586-isaac-panel-2711-1912",
@@ -19484,7 +19564,11 @@
    "porque": "se asigna a tecnico",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:12",
-   "revive_si": "2026-12-02: si sigue sin reparar"
+   "revive_si": "2026-12-02: si sigue sin reparar",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8588-isaac-panel-2711-1912",
@@ -19498,7 +19582,11 @@
    "porque": "asigno a tecnico",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:12",
-   "revive_si": "2026-12-02: si sigue sin reparar"
+   "revive_si": "2026-12-02: si sigue sin reparar",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8494-isaac-panel-2711-1913",
@@ -19512,7 +19600,11 @@
    "porque": "aun sigue igual",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:13",
-   "revive_si": "2026-12-02: si sigue sin asignar"
+   "revive_si": "2026-12-02: si sigue sin asignar",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8517-isaac-panel-2711-1847",
@@ -19548,7 +19640,11 @@
    "porque": "sigue igual",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T18:45",
-   "revive_si": "2026-12-02: si sigue sin recoger"
+   "revive_si": "2026-12-02: si sigue sin recoger",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8636-isaac-panel-2711-1914",
@@ -19562,7 +19658,11 @@
    "porque": "segun cliente ya esta solucionado pero no la ciero xq no me fio",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-27T19:14",
-   "revive_si": "2026-12-02: si sigue abierto sin decisión"
+   "revive_si": "2026-12-02: si sigue abierto sin decisión",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8625-gonzalo-panel-3011-1044",
@@ -19590,7 +19690,11 @@
    "porque": "A la espera",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T10:48",
-   "revive_si": "2026-12-02: si sigue sin fecha de visita ni nota"
+   "revive_si": "2026-12-02: si sigue sin fecha de visita ni nota",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8299-gonzalo-panel-3011-1248",
@@ -19702,7 +19806,11 @@
    "porque": "Irá mañana día 1 de diciembre",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T13:58",
-   "revive_si": "2026-12-02: si no consta la visita de Carlos Mora"
+   "revive_si": "2026-12-02: si no consta la visita de Carlos Mora",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "smartduck-toulouse-cable-gonzalo-3011-1247",
@@ -19730,7 +19838,11 @@
    "porque": "Se les ha pedido que confirmen fecha",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T13:06",
-   "revive_si": "2026-12-02: si el centro sigue sin fecha de mantenimiento"
+   "revive_si": "2026-12-02: si el centro sigue sin fecha de mantenimiento",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "la fecha de Roma Est se lleva en LEAS-8488 (silencio vigente hasta el 03/12)"
+   }
   },
   {
    "id": "laserfactory-evo-borja-3011-1429",
@@ -19800,7 +19912,11 @@
    "porque": "Sale hoy",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T15:49",
-   "revive_si": "2026-12-02: si sigue en Inspección de salida sin finalizar"
+   "revive_si": "2026-12-02: si sigue en Inspección de salida sin finalizar",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "ep-diploma-noaplica-cristina-3011-1608",
@@ -19870,7 +19986,11 @@
    "porque": "Y han llamado al centro, no se avanza porque no se puede cerrar",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T17:22",
-   "revive_si": "2026-12-02: si Sincronis no ha ido y el ticket sigue sin nota de contenido"
+   "revive_si": "2026-12-02: si Sincronis no ha ido y el ticket sigue sin nota de contenido",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "Sincronis fue el 01/12 (12:47) y Gonzalo dio el equipo por solucionado (15:37)"
+   }
   },
   {
    "id": "8597-gonzalo-panel-3011-1725",
@@ -20122,7 +20242,11 @@
    "porque": "Tienen que ir",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-01T11:47",
-   "revive_si": "2026-12-02: si no consta la intervención de Sincronis de hoy 14:00"
+   "revive_si": "2026-12-02: si no consta la intervención de Sincronis de hoy 14:00",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8734-isaac-panel-0112-1136",
@@ -20150,7 +20274,11 @@
    "porque": "segun el tecnico va hoy",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T11:37",
-   "revive_si": "2026-12-02: si no consta la visita de Konexa"
+   "revive_si": "2026-12-02: si no consta la visita de Konexa",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8754-gonzalo-panel-0112-1043",
@@ -20164,7 +20292,11 @@
    "porque": "Dhl en estos momentos se encuentra caido",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-01T10:43",
-   "revive_si": "2026-12-02: si sigue con el tracking de LEAS-8563 (la etiqueta de la recogida es CTT, 30/11)"
+   "revive_si": "2026-12-02: si sigue con el tracking de LEAS-8563 (la etiqueta de la recogida es CTT, 30/11)",
+   "caducado": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "el tracking se corrigió el 01/12 (CTT); lo que queda sale como punto nuevo"
+   }
   },
   {
    "id": "8757-isaac-panel-0112-1118",
@@ -20374,7 +20506,25 @@
    "porque": "le pregunto a Ernesto",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T19:55",
-   "revive_si": "2026-12-02: si sigue en «Gestionado transporte» sin entrada en taller ni nota de Ernesto"
+   "revive_si": "2026-12-02: si sigue en «Gestionado transporte» sin entrada en taller ni nota de Ernesto",
+   "revivido": {
+    "fecha": "2026-12-02T09:36",
+    "motivo": "vence el 02/12 y sigue igual (sin nota de contenido posterior)"
+   }
+  },
+  {
+   "id": "8644-carlosmora-correo-0212-0930",
+   "que": "Carlos Mora: «Mañana se hará esta asistencia junto con la de Elha Sant Cugat» (correo del 01/12, 17:05)",
+   "ambito": {
+    "leas": "LEAS-8644",
+    "centro": "Elha Montcada",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Carlos Mora: «Mañana se hará esta asistencia junto con la de Elha Sant Cugat» (correo del 01/12, 17:05)",
+   "quien": "Carlos Mora (correo, vía Gonzalo)",
+   "cuando": "2026-12-02T09:30",
+   "revive_si": "2026-12-03: si no consta en el ticket que fue el 02/12"
   }
  ],
  "enlaces": [
