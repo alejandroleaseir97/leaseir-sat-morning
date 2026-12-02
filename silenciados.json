@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T16:15",
+ "actualizado": "2026-12-02T20:55",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -18782,7 +18782,11 @@
    "porque": "lo mismo",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:50",
-   "revive_si": "2026-12-03: si sigue sin fecha"
+   "revive_si": "2026-12-03: si sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-12-02T20:55",
+    "motivo": "hecho nuevo (02/12 18:33-20:44, WhatsApp Beleco): la consola reparada llegó hoy y no calibra"
+   }
   },
   {
    "id": "8576-isaac-panel-2611-1754",
@@ -20757,6 +20761,48 @@
    "quien": "Cristina (vía panel)",
    "cuando": "2026-12-02T16:13",
    "revive_si": "2026-12-04: si sigue sin fecha"
+  },
+  {
+   "id": "elha-bologna-trento-gonzalo-0212-1723",
+   "que": "Gonzalo (Incidencias Leaseir/Elha, 17:23): lo pide para que den la etiqueta mañana y llegue el viernes; correo a Sincronis a las 17:40",
+   "ambito": {
+    "leas": "",
+    "centro": "Elha Bologna Mazzini",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo (Incidencias Leaseir/Elha, 17:23): lo pide para que den la etiqueta mañana y llegue el viernes; correo a Sincronis a las 17:40",
+   "quien": "Gonzalo (WhatsApp Incidencias Leaseir/Elha)",
+   "cuando": "2026-12-02T17:23",
+   "revive_si": "2026-12-04: si no consta el movimiento"
+  },
+  {
+   "id": "8371-gonzalo-0212-1757",
+   "que": "Gonzalo (WhatsApp, 17:57) a Eva: «La recogemos, paso etiqueta»",
+   "ambito": {
+    "leas": "LEAS-8371",
+    "centro": "Dermasana Zubiarte",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo (WhatsApp, 17:57) a Eva: «La recogemos, paso etiqueta»",
+   "quien": "Gonzalo (WhatsApp Dermasana Zubiarte)",
+   "cuando": "2026-12-02T17:57",
+   "revive_si": "2026-12-04: si la caja sigue sin recoger"
+  },
+  {
+   "id": "8737-isaac-0212-1928",
+   "que": "Isaac (nota, 19:28): «segun Konexa van mañana a la clinica»",
+   "ambito": {
+    "leas": "LEAS-8737",
+    "centro": "Elha Ramón y Cajal VLC",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Isaac (nota, 19:28): «segun Konexa van mañana a la clinica»",
+   "quien": "Isaac (Jira)",
+   "cuando": "2026-12-02T19:28",
+   "revive_si": "2026-12-04: si no consta la visita de Konexa del 03/12"
   }
  ],
  "enlaces": [
