@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T15:17",
+ "actualizado": "2026-12-02T16:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -20710,7 +20710,11 @@
    "porque": "Se ha pedido con urgencia (y Sincronis mandó la etiqueta de la consola SUST90821 a las 10:37, recogida hoy)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-02T09:43",
-   "revive_si": "2026-12-03: si la consola y el manípulo no han llegado a Prato"
+   "revive_si": "2026-12-03: si la consola y el manípulo no han llegado a Prato",
+   "revivido": {
+    "fecha": "2026-12-02T16:15",
+    "motivo": "hecho nuevo (02/12 15:17-16:07): DHL no recogió la consola en Sesto Fiorentino ni el manípulo en Génova; EP reclama"
+   }
   },
   {
    "id": "8845-gonzalo-panel-0212-1013",
@@ -20725,6 +20729,34 @@
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-02T10:13",
    "revive_si": "2026-12-09: si la serie BSSUST0005 sigue sin corregir"
+  },
+  {
+   "id": "8860-gonzalo-0212-1558",
+   "que": "Gonzalo pidió las series (Telegram, 15:51) y abrió LEAS-8860 a las 15:58, enviado a técnico externo con fecha 04/12 (campo 10144)",
+   "ambito": {
+    "leas": "LEAS-8860",
+    "centro": "Centri Unico Gran Reno",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo pidió las series (Telegram, 15:51) y abrió LEAS-8860 a las 15:58, enviado a técnico externo con fecha 04/12 (campo 10144)",
+   "quien": "Gonzalo (Telegram Centri Unico Italia, 15:51)",
+   "cuando": "2026-12-02T15:58",
+   "revive_si": "2026-12-05: si la visita del 04/12 no consta en el ticket"
+  },
+  {
+   "id": "8184-cristina-panel-0212-1613",
+   "que": "Cristina (vía panel, 16:13): «Consulto con Borja para que me indique en qué punto se encuentra»",
+   "ambito": {
+    "leas": "LEAS-8184",
+    "centro": "SinVello El Pilar",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Cristina (vía panel, 16:13): «Consulto con Borja para que me indique en qué punto se encuentra»",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-02T16:13",
+   "revive_si": "2026-12-04: si sigue sin fecha"
   }
  ],
  "enlaces": [
