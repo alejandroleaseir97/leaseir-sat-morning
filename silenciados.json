@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T09:36",
+ "actualizado": "2026-12-02T12:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -20524,7 +20524,207 @@
    "porque": "Carlos Mora: «Mañana se hará esta asistencia junto con la de Elha Sant Cugat» (correo del 01/12, 17:05)",
    "quien": "Carlos Mora (correo, vía Gonzalo)",
    "cuando": "2026-12-02T09:30",
-   "revive_si": "2026-12-03: si no consta en el ticket que fue el 02/12"
+   "revive_si": "2026-12-03: si no consta en el ticket que fue el 02/12",
+   "caducado": {
+    "fecha": "2026-12-02T12:36",
+    "motivo": "Carlos Mora fue hoy a Montcada y mandó la hoja de asistencia (correo de las 12:21)"
+   }
+  },
+  {
+   "id": "8345-cristina-noaplica-0212-1135",
+   "que": "no aplica",
+   "ambito": {
+    "leas": "LEAS-8345",
+    "centro": "Leaseir SAT",
+    "cliente": "",
+    "tipo": "noaplica"
+   },
+   "porque": "no aplica",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-02T11:35",
+   "revive_si": "2026-12-07: si sigue en reparación sin fecha"
+  },
+  {
+   "id": "8371-cristina-panel-0212-1108",
+   "que": "Entregado hoy dia 2",
+   "ambito": {
+    "leas": "LEAS-8371",
+    "centro": "Dermasana Zubiarte",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Entregado hoy dia 2",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-02T11:08",
+   "revive_si": "2026-12-04: si sigue sin finalizar"
+  },
+  {
+   "id": "8389-cristina-noaplica-0212-1108",
+   "que": "No aplica",
+   "ambito": {
+    "leas": "LEAS-8389",
+    "centro": "Epil Point Roma EUR",
+    "cliente": "",
+    "tipo": "noaplica"
+   },
+   "porque": "No aplica",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-02T11:08",
+   "revive_si": "2026-12-07: si sigue en «Inspección de salida» sin la aceptación de EP"
+  },
+  {
+   "id": "8493-gonzalo-panel-0212-1004",
+   "que": "En reparación",
+   "ambito": {
+    "leas": "LEAS-8493",
+    "centro": "SinVello Zaragoza Goya",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En reparación",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:04",
+   "revive_si": "2026-12-04: si sigue sin fecha de salida"
+  },
+  {
+   "id": "8621-gonzalo-panel-0212-1004",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8621",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:04",
+   "revive_si": "2026-12-04: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8671-gonzalo-panel-0212-1004",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8671",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:04",
+   "revive_si": "2026-12-04: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8649-gonzalo-panel-0212-1004",
+   "que": "Pendiente asignar técnico",
+   "ambito": {
+    "leas": "LEAS-8649",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pendiente asignar técnico",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:04",
+   "revive_si": "2026-12-04: si sigue sin técnico"
+  },
+  {
+   "id": "8650-gonzalo-panel-0212-1004",
+   "que": "Pendiente asignar técnico",
+   "ambito": {
+    "leas": "LEAS-8650",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pendiente asignar técnico",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:04",
+   "revive_si": "2026-12-04: si sigue sin técnico"
+  },
+  {
+   "id": "8685-gonzalo-panel-0212-1018",
+   "que": "Pregunta de nuevo Borja",
+   "ambito": {
+    "leas": "LEAS-8685",
+    "centro": "Elha Cartagena",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pregunta de nuevo Borja",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:18",
+   "revive_si": "2026-12-04: si GE Electromédico sigue sin confirmar la visita"
+  },
+  {
+   "id": "8708-gonzalo-panel-0212-1018",
+   "que": "Se envia material",
+   "ambito": {
+    "leas": "LEAS-8708",
+    "centro": "Elha Av. Roma",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Se envia material",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:18",
+   "revive_si": "2026-12-04: si sigue sin asignar"
+  },
+  {
+   "id": "8796-gonzalo-panel-0212-1023",
+   "que": "Se pregunta",
+   "ambito": {
+    "leas": "LEAS-8796",
+    "centro": "Elha Betanzos",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Se pregunta",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:23",
+   "revive_si": "2026-12-04: si sigue sin fecha de recogida"
+  },
+  {
+   "id": "8829-gonzalo-panel-0212-1014",
+   "que": "La sust está en reaparto",
+   "ambito": {
+    "leas": "LEAS-8829",
+    "centro": "Clínica Otro Nivel",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "La sust está en reaparto",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:14",
+   "revive_si": "2026-12-03: si la sustitución está entregada y no se ha pedido la recogida"
+  },
+  {
+   "id": "8840-gonzalo-panel-0212-0943",
+   "que": "Se ha pedido con urgencia (y Sincronis mandó la etiqueta de la consola SUST90821 a las 10:37, recogida hoy)",
+   "ambito": {
+    "leas": "LEAS-8840",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Se ha pedido con urgencia (y Sincronis mandó la etiqueta de la consola SUST90821 a las 10:37, recogida hoy)",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T09:43",
+   "revive_si": "2026-12-03: si la consola y el manípulo no han llegado a Prato"
+  },
+  {
+   "id": "8845-gonzalo-panel-0212-1013",
+   "que": "Está bien",
+   "ambito": {
+    "leas": "LEAS-8845",
+    "centro": "Centro Unico Libia",
+    "cliente": "",
+    "tipo": "serie"
+   },
+   "porque": "Está bien",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-02T10:13",
+   "revive_si": "2026-12-09: si la serie BSSUST0005 sigue sin corregir"
   }
  ],
  "enlaces": [
