@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-02T20:55",
+ "actualizado": "2026-12-03T09:35",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -17008,7 +17008,11 @@
    "porque": "Visita acordada con Sincronis el 01/12 a las 14:00 o el 03/12 a las 10:00 (vía panel, sábado 21/11 10:27)",
    "quien": "Gonzalo",
    "cuando": "2026-11-21T10:27",
-   "revive_si": "2026-12-03: si no consta la visita"
+   "revive_si": "2026-12-03: si no consta la visita",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8530-gonzalo-2111-1034",
@@ -18556,7 +18560,11 @@
    "porque": "igual",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:50",
-   "revive_si": "2026-12-03: si sigue sin fecha"
+   "revive_si": "2026-12-03: si sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "7981-isaac-panel-2611-1759",
@@ -18768,7 +18776,11 @@
    "porque": "en este nos tendria que dar una solución I + D ya que es un laser nuevo",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-11-26T17:50",
-   "revive_si": "2026-12-03: si I+D no ha dado solución"
+   "revive_si": "2026-12-03: si I+D no ha dado solución",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8449-isaac-panel-2611-1750",
@@ -19680,7 +19692,11 @@
    "porque": "Recogida pedida",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T10:44",
-   "revive_si": "2026-12-03: si la averiada no ha llegado a taller"
+   "revive_si": "2026-12-03: si la averiada no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8796-gonzalo-panel-3011-1048",
@@ -19712,7 +19728,11 @@
    "porque": "En cola",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T12:48",
-   "revive_si": "2026-12-03: si sigue sin nota de reparación"
+   "revive_si": "2026-12-03: si sigue sin nota de reparación",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "7730-gonzalo-panel-3011-1300",
@@ -19726,7 +19746,11 @@
    "porque": "Esperando para sustituir otra incidencia",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T13:00",
-   "revive_si": "2026-12-03: si sigue en Inspección de salida sin nota"
+   "revive_si": "2026-12-03: si sigue en Inspección de salida sin nota",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8727-borja-panel-3011-1336",
@@ -19740,7 +19764,11 @@
    "porque": "Etiqueta enviada y tracking apuntado",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T13:36",
-   "revive_si": "2026-12-03: si el manípulo no ha llegado a taller"
+   "revive_si": "2026-12-03: si el manípulo no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8563-borja-panel-3011-1337",
@@ -19754,7 +19782,11 @@
    "porque": "Enviada etiqueta y listo",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T13:37",
-   "revive_si": "2026-12-03: si no consta la recogida de DHL"
+   "revive_si": "2026-12-03: si no consta la recogida de DHL",
+   "caducado": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "la recogida de DHL consta: DHL Express en tránsito, Milán 3/12, entrega prevista 3/12"
+   }
   },
   {
    "id": "8102-borja-panel-3011-1347",
@@ -19768,7 +19800,11 @@
    "porque": "Está en tránsito, BPR no da tracking",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T13:47",
-   "revive_si": "2026-12-03: si sigue en Devuelto a cliente sin finalizar"
+   "revive_si": "2026-12-03: si sigue en Devuelto a cliente sin finalizar",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8227-borja-panel-3011-1351",
@@ -19782,7 +19818,11 @@
    "porque": "Van a comprar una pieza de mano Dual por 6.000; está ultimando los detalles con Oliver",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T13:51",
-   "revive_si": "2026-12-03: si no hay respuesta al presupuesto"
+   "revive_si": "2026-12-03: si no hay respuesta al presupuesto",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8715-borja-panel-3011-1353",
@@ -19796,7 +19836,11 @@
    "porque": "En cola de momento",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T13:53",
-   "revive_si": "2026-12-03: si sigue sin presupuesto ni nota"
+   "revive_si": "2026-12-03: si sigue sin presupuesto ni nota",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8795-borja-panel-3011-1358",
@@ -19828,7 +19872,11 @@
    "porque": "Enviado",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T12:47",
-   "revive_si": "2026-12-03: si Katy dice que no le ha llegado el cable"
+   "revive_si": "2026-12-03: si Katy dice que no le ha llegado el cable",
+   "caducado": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "Katy no ha vuelto a decir nada del cable de Toulouse (último mensaje del 30/11)"
+   }
   },
   {
    "id": "unico-romaest-fecha-gonzalo-3011-1306",
@@ -19902,7 +19950,11 @@
    "porque": "Esto no aplica",
    "quien": "Cristina (vía panel)",
    "cuando": "2026-11-30T16:12",
-   "revive_si": "2026-12-03: si sigue en reparación sin nota de contenido (espera del programa de I+D)"
+   "revive_si": "2026-12-03: si sigue en reparación sin nota de contenido (espera del programa de I+D)",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8305-borja-panel-3011-1549",
@@ -19976,7 +20028,11 @@
    "porque": "Se le ha preguntado",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T17:23",
-   "revive_si": "2026-12-03: si el STOP vuelve y no se decide envío a taller ni ticket"
+   "revive_si": "2026-12-03: si el STOP vuelve y no se decide envío a taller ni ticket",
+   "caducado": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "IDEAL no ha vuelto a escribir de un STOP desde el 30/11"
+   }
   },
   {
    "id": "8800-gonzalo-panel-3011-1722",
@@ -20008,7 +20064,11 @@
    "porque": "Solucionado",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T17:25",
-   "revive_si": "2026-12-03: si sigue abierto sin nota de contenido"
+   "revive_si": "2026-12-03: si sigue abierto sin nota de contenido",
+   "caducado": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8668-gonzalo-panel-3011-1723",
@@ -20022,7 +20082,11 @@
    "porque": "En tránsito",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T17:23",
-   "revive_si": "2026-12-03: si DHL no la ha entregado en taller"
+   "revive_si": "2026-12-03: si DHL no la ha entregado en taller",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "7820-gonzalo-panel-0112-0940",
@@ -20092,7 +20156,11 @@
    "porque": "se les pregunta si se puede recoger",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T12:31",
-   "revive_si": "2026-12-03: si sigue sin recogida pedida"
+   "revive_si": "2026-12-03: si sigue sin recogida pedida",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8214-isaac-panel-0112-1142",
@@ -20204,7 +20272,11 @@
    "porque": "reclamo a dhl",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T11:27",
-   "revive_si": "2026-12-03: si DHL sigue sin recogerla"
+   "revive_si": "2026-12-03: si DHL sigue sin recogerla",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8675-gonzalo-panel-0112-0939",
@@ -20264,7 +20336,11 @@
    "porque": "va hoy el tecnico",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T11:36",
-   "revive_si": "2026-12-03: si no consta la visita (Carlos Mora dijo que va el 2/12)"
+   "revive_si": "2026-12-03: si no consta la visita (Carlos Mora dijo que va el 2/12)",
+   "caducado": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8737-isaac-panel-0112-1137",
@@ -20314,7 +20390,11 @@
    "porque": "se vuelve a preguntar si se puede recoger",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T11:18",
-   "revive_si": "2026-12-03: si sigue sin recogida pedida"
+   "revive_si": "2026-12-03: si sigue sin recogida pedida",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8783-gonzalo-panel-0112-0938",
@@ -20328,7 +20408,11 @@
    "porque": "En transito",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-01T09:38",
-   "revive_si": "2026-12-03: si la sustitución ha llegado y la averiada sigue sin recoger"
+   "revive_si": "2026-12-03: si la sustitución ha llegado y la averiada sigue sin recoger",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8607-isaac-panel-0112-1142",
@@ -20342,7 +20426,11 @@
    "porque": "en reparacion",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T11:42",
-   "revive_si": "2026-12-03: si sigue sin la aceptación apuntada"
+   "revive_si": "2026-12-03: si sigue sin la aceptación apuntada",
+   "caducado": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8710-gonzalo-panel-0112-0941",
@@ -20412,7 +20500,11 @@
    "porque": "Gonzalo contestó a Arturas a las 12:23 («let me check»)",
    "quien": "Gonzalo (WhatsApp)",
    "cuando": "2026-12-01T12:23",
-   "revive_si": "2026-12-03: si Arturas sigue sin respuesta sobre la serie"
+   "revive_si": "2026-12-03: si Arturas sigue sin respuesta sobre la serie",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8742-gonzalo-panel-0112-1242",
@@ -20700,7 +20792,11 @@
    "porque": "La sust está en reaparto",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-02T10:14",
-   "revive_si": "2026-12-03: si la sustitución está entregada y no se ha pedido la recogida"
+   "revive_si": "2026-12-03: si la sustitución está entregada y no se ha pedido la recogida",
+   "revivido": {
+    "fecha": "2026-12-03T09:35",
+    "motivo": "vence el 03/12 y sigue igual (sin nota de contenido posterior)"
+   }
   },
   {
    "id": "8840-gonzalo-panel-0212-0943",
@@ -20803,6 +20899,20 @@
    "quien": "Isaac (Jira)",
    "cuando": "2026-12-02T19:28",
    "revive_si": "2026-12-04: si no consta la visita de Konexa del 03/12"
+  },
+  {
+   "id": "joulemex-borja-correo-0312-0845",
+   "que": "Borja (correo, 08:45): «procedemos con el envío de las piezas en garantía con la proforma de 970 USD»",
+   "ambito": {
+    "leas": "",
+    "centro": "Joule Mex",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Borja (correo, 08:45): «procedemos con el envío de las piezas en garantía con la proforma de 970 USD»",
+   "quien": "Borja (correo)",
+   "cuando": "2026-12-03T08:45",
+   "revive_si": "2026-12-07: si no consta el envío a Joule Mex"
   }
  ],
  "enlaces": [
