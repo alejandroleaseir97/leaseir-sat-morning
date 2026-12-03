@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T15:15",
+ "actualizado": "2026-12-03T16:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -21155,6 +21155,132 @@
    "quien": "Cristina (WhatsApp)",
    "cuando": "2026-12-03T13:09",
    "revive_si": "2026-12-07: si EP vuelve a reclamar por la mancha"
+  },
+  {
+   "id": "7789-cristina-panel-0312-1555",
+   "que": "consulto con David cómo está el tema",
+   "ambito": {
+    "leas": "LEAS-7789",
+    "centro": "Beleco FAN Mallorca",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "consulto con David cómo está el tema",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-03T15:55",
+   "revive_si": "2026-12-08: si sigue sin respuesta del presupuesto"
+  },
+  {
+   "id": "8299-cristina-panel-0312-1556",
+   "que": "en cuanto se vayan liberando técnicos se irá asignando",
+   "ambito": {
+    "leas": "LEAS-8299",
+    "centro": "L Point",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "en cuanto se vayan liberando técnicos se irá asignando",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-03T15:56",
+   "revive_si": "2026-12-07: si sigue sin técnico ni fecha"
+  },
+  {
+   "id": "8322-cristina-panel-0312-1540",
+   "que": "en cuanto se libere un técnico se pondrá con ello",
+   "ambito": {
+    "leas": "LEAS-8322",
+    "centro": "Smart Duck Troyes",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "en cuanto se libere un técnico se pondrá con ello",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-03T15:40",
+   "revive_si": "2026-12-07: si sigue sin técnico ni fecha"
+  },
+  {
+   "id": "8595-cristina-panel-0312-1559",
+   "que": "no aplica",
+   "ambito": {
+    "leas": "LEAS-8595",
+    "centro": "Brull",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "no aplica",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-03T15:59",
+   "revive_si": "2026-12-07: si sigue en inspección de salida sin salir"
+  },
+  {
+   "id": "8657-gonzalo-panel-0312-1557",
+   "que": "recogida realizada",
+   "ambito": {
+    "leas": "LEAS-8657",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "recogida realizada",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-03T15:57",
+   "revive_si": "2026-12-07: si no ha llegado a taller"
+  },
+  {
+   "id": "8757-gonzalo-panel-0312-1556",
+   "que": "se pregunta de nuevo (WhatsApp, 15:56)",
+   "ambito": {
+    "leas": "LEAS-8757",
+    "centro": "Elha Vitoria Reina Sofía",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "se pregunta de nuevo (WhatsApp, 15:56)",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-03T15:56",
+   "revive_si": "2026-12-07: si sigue sin recoger"
+  },
+  {
+   "id": "8637-borja-wapp-0312-1547",
+   "que": "vamos a mover la C03346 a otro centro vuestro con MHR y cambiarla; si me decís a dónde, organizamos el movimiento",
+   "ambito": {
+    "leas": "LEAS-8637",
+    "centro": "Elha Jaén",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "vamos a mover la C03346 a otro centro vuestro con MHR y cambiarla; si me decís a dónde, organizamos el movimiento",
+   "quien": "Borja (WhatsApp)",
+   "cuando": "2026-12-03T15:47",
+   "revive_si": "2026-12-07: si Elha no ha dicho a dónde o sigue sin moverse"
+  },
+  {
+   "id": "8876-cristina-wapp-0312-1516",
+   "que": "Chus dejó el equipo funcionando (con Francesco); se pide a EP una prueba de 2000 disparos y vídeo; EP la pasa al centro (15:27)",
+   "ambito": {
+    "leas": "LEAS-8876",
+    "centro": "Epil Point Salerno",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Chus dejó el equipo funcionando (con Francesco); se pide a EP una prueba de 2000 disparos y vídeo; EP la pasa al centro (15:27)",
+   "quien": "Cristina (WhatsApp)",
+   "cuando": "2026-12-03T15:16",
+   "revive_si": "2026-12-04: si EP manda el resultado de la prueba y nadie contesta"
+  },
+  {
+   "id": "8585-gonzalo-tg-0312-1550",
+   "que": "recogida en Rende pedida para mañana (etiqueta en SRF unico italia)",
+   "ambito": {
+    "leas": "LEAS-8585",
+    "centro": "Centro Unico Rende",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "recogida en Rende pedida para mañana (etiqueta en SRF unico italia)",
+   "quien": "Gonzalo (Telegram)",
+   "cuando": "2026-12-03T15:50",
+   "revive_si": "2026-12-07: si sigue sin recoger"
   }
  ],
  "enlaces": [
