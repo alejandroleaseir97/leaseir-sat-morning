@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T09:35",
+ "actualizado": "2026-12-03T12:35",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -20913,6 +20913,160 @@
    "quien": "Borja (correo)",
    "cuando": "2026-12-03T08:45",
    "revive_si": "2026-12-07: si no consta el envío a Joule Mex"
+  },
+  {
+   "id": "8546-isaac-panel-0312-1053",
+   "que": "falta de mandar una sustitución",
+   "ambito": {
+    "leas": "LEAS-8546",
+    "centro": "SinVello Alicante Gran Vía",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "falta de mandar una sustitución",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T10:53",
+   "revive_si": "2026-12-04: si la sustitución LEAS-8584 sigue sin salir"
+  },
+  {
+   "id": "8727-isaac-panel-0312-1053",
+   "que": "ha llegado hoy a taller, falta hacer la entrada",
+   "ambito": {
+    "leas": "LEAS-8727",
+    "centro": "Elha Santos Justo y Pastor",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "ha llegado hoy a taller, falta hacer la entrada",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T10:53",
+   "revive_si": "2026-12-04: si sigue en «Gestionado transporte»"
+  },
+  {
+   "id": "8679-isaac-panel-0312-1129",
+   "que": "asigno al técnico",
+   "ambito": {
+    "leas": "LEAS-8679",
+    "centro": "Centri Unico Campania",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "asigno al técnico",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T11:29",
+   "revive_si": "2026-12-07: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8804-isaac-panel-0312-1135",
+   "que": "nos comenta Sincronis que van mañana a las 13:00",
+   "ambito": {
+    "leas": "LEAS-8804",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "nos comenta Sincronis que van mañana a las 13:00",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T11:35",
+   "revive_si": "2026-12-07: si no consta el resultado de la visita del 04/12"
+  },
+  {
+   "id": "8488-isaac-panel-0312-1136",
+   "que": "están en la clínica los técnicos (Sincronis: los dos láseres bien, 11:48)",
+   "ambito": {
+    "leas": "LEAS-8488",
+    "centro": "Centro Unico Roma Est",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "están en la clínica los técnicos (Sincronis: los dos láseres bien, 11:48)",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T11:36",
+   "revive_si": "2026-12-07: si sigue abierto sin el resultado apuntado"
+  },
+  {
+   "id": "8793-cristina-jira-0312-1152",
+   "que": "Sincronis se quedó sin material; se manda a su sede y hasta que llegue no pueden ir (Gonzalo lo mandó por Express, 12:24)",
+   "ambito": {
+    "leas": "LEAS-8793",
+    "centro": "Epil Point Milano Meravigli",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Sincronis se quedó sin material; se manda a su sede y hasta que llegue no pueden ir (Gonzalo lo mandó por Express, 12:24)",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-03T11:52",
+   "revive_si": "2026-12-07: si sigue sin fecha de visita"
+  },
+  {
+   "id": "8840-cristina-noaplica-0312-1220",
+   "que": "Se informa que las sustituciones serán entregadas hoy según nos informa la empresa de transporte",
+   "ambito": {
+    "leas": "LEAS-8840",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "noaplica"
+   },
+   "porque": "Se informa que las sustituciones serán entregadas hoy según nos informa la empresa de transporte",
+   "quien": "Cristina (vía panel)",
+   "cuando": "2026-12-03T12:20",
+   "revive_si": "2026-12-04: si el manípulo o la consola no han llegado a Prato"
+  },
+  {
+   "id": "8851-isaac-panel-0312-1146",
+   "que": "se ha reclamado a Sincronis (10144: 04/12)",
+   "ambito": {
+    "leas": "LEAS-8851",
+    "centro": "Epil Point Bergamo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "se ha reclamado a Sincronis (10144: 04/12)",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T11:46",
+   "revive_si": "2026-12-04: si Sincronis no confirma la visita"
+  },
+  {
+   "id": "8591-isaac-panel-0312-1149",
+   "que": "vamos a mirar si entró a taller y hacemos la entrada",
+   "ambito": {
+    "leas": "LEAS-8591",
+    "centro": "Centro Unico Roma Est",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "vamos a mirar si entró a taller y hacemos la entrada",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T11:49",
+   "revive_si": "2026-12-04: si sigue en «Gestionado transporte»"
+  },
+  {
+   "id": "8587-isaac-panel-0312-1155",
+   "que": "pasado a reparación (ya en «Inspección de salida»)",
+   "ambito": {
+    "leas": "LEAS-8587",
+    "centro": "Centro Unico Roma Est",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "pasado a reparación (ya en «Inspección de salida»)",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T11:55",
+   "revive_si": "2026-12-07: si sigue sin devolver"
+  },
+  {
+   "id": "splau-isaac-jira-0312-1021",
+   "que": "abierto LEAS-8867 y pedida la sustitución LEAS-8869",
+   "ambito": {
+    "leas": "LEAS-8867",
+    "centro": "Med Splau Barcelona",
+    "cliente": "",
+    "tipo": "telegram sin-ticket"
+   },
+   "porque": "abierto LEAS-8867 y pedida la sustitución LEAS-8869",
+   "quien": "Isaac (Jira)",
+   "cuando": "2026-12-03T10:21",
+   "revive_si": "2026-12-07: si la sustitución sigue sin salir"
   }
  ],
  "enlaces": [
