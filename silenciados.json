@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-03T12:35",
+ "actualizado": "2026-12-03T15:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -20968,7 +20968,11 @@
    "porque": "nos comenta Sincronis que van mañana a las 13:00",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-03T11:35",
-   "revive_si": "2026-12-07: si no consta el resultado de la visita del 04/12"
+   "revive_si": "2026-12-07: si no consta el resultado de la visita del 04/12",
+   "revivido": {
+    "fecha": "2026-12-03T15:15",
+    "motivo": "el técnico de Sincronis fue hoy (13:36) y pregunta sin respuesta desde las 14:22"
+   }
   },
   {
    "id": "8488-isaac-panel-0312-1136",
@@ -21067,6 +21071,90 @@
    "quien": "Isaac (Jira)",
    "cuando": "2026-12-03T10:21",
    "revive_si": "2026-12-07: si la sustitución sigue sin salir"
+  },
+  {
+   "id": "8625-isaac-panel-0312-1421",
+   "que": "le comento a Sin Vello si hay problema con la recogida para volver a hacer una nueva (nueva recogida CTT, 14:56)",
+   "ambito": {
+    "leas": "LEAS-8625",
+    "centro": "SinVello Elche",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "le comento a Sin Vello si hay problema con la recogida para volver a hacer una nueva (nueva recogida CTT, 14:56)",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T14:21",
+   "revive_si": "2026-12-04: si sigue sin recoger"
+  },
+  {
+   "id": "8783-isaac-panel-0312-1420",
+   "que": "está en reparto la sustitución",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "está en reparto la sustitución",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T14:20",
+   "revive_si": "2026-12-04: si la sustitución llegó y la averiada sigue sin recogida pedida"
+  },
+  {
+   "id": "8848-isaac-panel-0312-1422",
+   "que": "hoy se manda la sustitución; cuando llegue se pide la recogida",
+   "ambito": {
+    "leas": "LEAS-8848",
+    "centro": "SinVello Madrid Hortaleza",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "hoy se manda la sustitución; cuando llegue se pide la recogida",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-03T14:22",
+   "revive_si": "2026-12-04: si la sustitución LEAS-8858 sigue sin salir"
+  },
+  {
+   "id": "h00144-isaac-jira-0312-1341",
+   "que": "abierto LEAS-8881 para el H00144",
+   "ambito": {
+    "leas": "LEAS-8881",
+    "centro": "Brull",
+    "cliente": "",
+    "tipo": "telegram sin-ticket"
+   },
+   "porque": "abierto LEAS-8881 para el H00144",
+   "quien": "Isaac (Jira)",
+   "cuando": "2026-12-03T13:41",
+   "revive_si": "2026-12-07: si sigue sin asignar"
+  },
+  {
+   "id": "miguelparra-borja-wapp-0312-1427",
+   "que": "estamos haciendo las últimas comprobaciones y ya le pasamos a Carlos todo",
+   "ambito": {
+    "leas": "",
+    "centro": "SAT Miguel Parra",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "estamos haciendo las últimas comprobaciones y ya le pasamos a Carlos todo",
+   "quien": "Borja (WhatsApp)",
+   "cuando": "2026-12-03T14:27",
+   "revive_si": "2026-12-07: si Miguel vuelve a preguntar"
+  },
+  {
+   "id": "romalibia-cristina-wapp-0312-1309",
+   "que": "consultado con la especialista óptica: no es nada raro, pueden trabajar con normalidad",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Roma Viale Libia",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "consultado con la especialista óptica: no es nada raro, pueden trabajar con normalidad",
+   "quien": "Cristina (WhatsApp)",
+   "cuando": "2026-12-03T13:09",
+   "revive_si": "2026-12-07: si EP vuelve a reclamar por la mancha"
   }
  ],
  "enlaces": [
