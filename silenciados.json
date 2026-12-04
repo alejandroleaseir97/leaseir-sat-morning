@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T09:36",
+ "actualizado": "2026-12-04T12:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -21450,6 +21450,10 @@
    "revivido": {
     "fecha": "2026-12-03T20:14",
     "motivo": "EP mandó vídeo y fluencia (17:27-17:32) y a las 18:15 pide la solución hoy, sin respuesta"
+   },
+   "caducado": {
+    "fecha": "2026-12-04T12:36",
+    "motivo": "EP confirma hoy (12:25) que los dos láseres de Salerno funcionan (parámetros mal puestos)"
    }
   },
   {
@@ -21525,6 +21529,62 @@
    "quien": "pasada 9:30 (DHL)",
    "cuando": "2026-12-04T09:30",
    "revive_si": "2026-12-07: si la sustitución llegó y no se pidió la recogida"
+  },
+  {
+   "id": "8546-isaac-panel-0412-1035",
+   "que": "aun no hemos mandado sustitución, no es urgente",
+   "ambito": {
+    "leas": "LEAS-8546",
+    "centro": "SinVello Alicante Gran Vía",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "aun no hemos mandado sustitución, no es urgente",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-04T10:35",
+   "revive_si": "2026-12-09: si la sustitución LEAS-8584 sigue sin salir"
+  },
+  {
+   "id": "8802-gonzalo-panel-0412-1125",
+   "que": "Se ha hablado con Borja por email, se le pregunta el martes, cuando vuelva de vacaciones",
+   "ambito": {
+    "leas": "LEAS-8802",
+    "centro": "Elha Novara",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Se ha hablado con Borja por email, se le pregunta el martes, cuando vuelva de vacaciones",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-04T11:25",
+   "revive_si": "2026-12-09: si sigue sin el resultado del interlock"
+  },
+  {
+   "id": "8783-isaac-jira-0412-1041",
+   "que": "están probando la consola de sustitución para ver si no da stop 6 (SinVello: se puede recoger la sustitución anterior)",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "están probando la consola de sustitución para ver si no da stop 6 (SinVello: se puede recoger la sustitución anterior)",
+   "quien": "Isaac (Jira)",
+   "cuando": "2026-12-04T10:41",
+   "revive_si": "2026-12-07: si no se ha pedido la recogida"
+  },
+  {
+   "id": "8876-chus-wapp-0412-1225",
+   "que": "videollamada de Chus: los dos láseres funcionan, eran los parámetros (EP lo confirma a las 12:25)",
+   "ambito": {
+    "leas": "LEAS-8876",
+    "centro": "Epil Point Salerno",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "videollamada de Chus: los dos láseres funcionan, eran los parámetros (EP lo confirma a las 12:25)",
+   "quien": "Chus (WhatsApp)",
+   "cuando": "2026-12-04T12:25",
+   "revive_si": "2026-12-09: si EP vuelve a decir que falla o el ticket sigue abierto sin nota"
   }
  ],
  "enlaces": [
