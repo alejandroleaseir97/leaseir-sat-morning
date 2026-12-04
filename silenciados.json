@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T18:14",
+ "actualizado": "2026-12-04T20:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -21655,6 +21655,48 @@
    "quien": "Gonzalo (Telegram)",
    "cuando": "2026-12-04T15:38",
    "revive_si": "2026-12-10: si Libia dice que no le ha llegado"
+  },
+  {
+   "id": "8727-isaac-panel-0412-1838",
+   "que": "le comento a ernesto que lo mire el miercoles xq me aparce entregada y no esta metido en jira.",
+   "ambito": {
+    "leas": "LEAS-8727",
+    "centro": "Elha Santos Justo y Pastor",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "le comento a ernesto que lo mire el miercoles xq me aparce entregada y no esta metido en jira.",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-04T18:38",
+   "revive_si": "2026-12-09: si sigue sin entrada en taller"
+  },
+  {
+   "id": "7824-isaac-panel-0412-1840",
+   "que": "esta en transito el envio",
+   "ambito": {
+    "leas": "LEAS-7824",
+    "centro": "Elha Obispo",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "esta en transito el envio",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-04T18:40",
+   "revive_si": "2026-12-09: si sigue sin finalizar"
+  },
+  {
+   "id": "8643-isaac-panel-0412-1841",
+   "que": "esta Ivan con ello",
+   "ambito": {
+    "leas": "LEAS-8643",
+    "centro": "Elha Rocafort",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "esta Ivan con ello",
+   "quien": "Isaac (vía panel)",
+   "cuando": "2026-12-04T18:41",
+   "revive_si": "2026-12-09: si sigue sin presupuesto"
   }
  ],
  "enlaces": [
