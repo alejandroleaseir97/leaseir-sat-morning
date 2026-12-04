@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T12:39",
+ "actualizado": "2026-12-04T16:43",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -21585,6 +21585,76 @@
    "quien": "Chus (WhatsApp)",
    "cuando": "2026-12-04T12:25",
    "revive_si": "2026-12-09: si EP vuelve a decir que falla o el ticket sigue abierto sin nota"
+  },
+  {
+   "id": "8753-gonzalo-panel-0412-1608",
+   "que": "La caja tiene que ir primero a a Elha Concepción Arenal , en camino",
+   "ambito": {
+    "leas": "LEAS-8753",
+    "centro": "Elha Juan de Austria",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "La caja tiene que ir primero a a Elha Concepción Arenal , en camino",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-04T16:08",
+   "revive_si": "2026-12-09: si sigue sin recogida pedida"
+  },
+  {
+   "id": "8839-gonzalo-panel-0412-1610",
+   "que": "Se pregunta de nuevo (Gonzalo lo pregunta en el grupo de Elha a las 16:09)",
+   "ambito": {
+    "leas": "LEAS-8839",
+    "centro": "Elha Alcalde Porqueres",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Se pregunta de nuevo (Gonzalo lo pregunta en el grupo de Elha a las 16:09)",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-04T16:10",
+   "revive_si": "2026-12-09: si sigue sin recogida pedida"
+  },
+  {
+   "id": "8548-isaac-correo-0412-1324",
+   "que": "Isaac mandó por correo (13:24) el presupuesto E262416 que pedía SinVello",
+   "ambito": {
+    "leas": "LEAS-8548",
+    "centro": "SinVello Torrejón de Ardoz",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Isaac mandó por correo (13:24) el presupuesto E262416 que pedía SinVello",
+   "quien": "Isaac (correo)",
+   "cuando": "2026-12-04T13:24",
+   "revive_si": "2026-12-10: si SinVello sigue sin contestar al presupuesto"
+  },
+  {
+   "id": "sabadell-gonzalo-envios-0412-1603",
+   "que": "Gonzalo pidió a Ernesto el soporte nuevo para el umbilical (ENVIOS SAT LEASEIR, 16:03)",
+   "ambito": {
+    "leas": "",
+    "centro": "Elha Sabadell (Av. Matadepera)",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo pidió a Ernesto el soporte nuevo para el umbilical (ENVIOS SAT LEASEIR, 16:03)",
+   "quien": "Gonzalo (Telegram)",
+   "cuando": "2026-12-04T16:03",
+   "revive_si": "2026-12-09: si Elha dice que no le ha llegado"
+  },
+  {
+   "id": "libia-gonzalo-tg-0412-1538",
+   "que": "Gonzalo (15:38): se envió un manípulo a Libia el martes, y pasa el tracking (15:39)",
+   "ambito": {
+    "leas": "LEAS-8814",
+    "centro": "Centro Unico Libia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (15:38): se envió un manípulo a Libia el martes, y pasa el tracking (15:39)",
+   "quien": "Gonzalo (Telegram)",
+   "cuando": "2026-12-04T15:38",
+   "revive_si": "2026-12-10: si Libia dice que no le ha llegado"
   }
  ],
  "enlaces": [
