@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T18:15",
+ "actualizado": "2026-12-09T20:16",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22427,6 +22427,496 @@
    "quien": "Isaac (Jira)",
    "cuando": "2026-12-09T16:51",
    "revive_si": "2026-12-16: si sigue sin presupuesto"
+  },
+  {
+   "id": "8554-gonzalo-panel-0912-1931",
+   "que": "Gonzalo (vía panel, 19:31): Se pregunta a Ernesto para saber si se ha recibido o no",
+   "ambito": {
+    "leas": "LEAS-8554",
+    "centro": "SinVello Écija",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 19:31): Se pregunta a Ernesto para saber si se ha recibido o no",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:31",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8796-gonzalo-panel-0912-1828",
+   "que": "Gonzalo (vía panel, 18:28): Recogida de madrid, sale de madrid",
+   "ambito": {
+    "leas": "LEAS-8796",
+    "centro": "Elha Betanzos",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 18:28): Recogida de madrid, sale de madrid",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T18:28",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8757-gonzalo-panel-0912-1827",
+   "que": "Gonzalo (vía panel, 18:27): Ha salido hoy de madrid",
+   "ambito": {
+    "leas": "LEAS-8757",
+    "centro": "Elha Vitoria Reina Sofía",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 18:27): Ha salido hoy de madrid",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T18:27",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8783-gonzalo-panel-0912-1930",
+   "que": "Gonzalo (vía panel, 19:30): Se les pregunta de nuevo",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 19:30): Se les pregunta de nuevo",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:30",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8906-gonzalo-panel-0912-1933",
+   "que": "Gonzalo (vía panel, 19:33): Tiene que llegar la sust en cuanto llegue se recoge",
+   "ambito": {
+    "leas": "LEAS-8906",
+    "centro": "SinVello Alcalá de Henares",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 19:33): Tiene que llegar la sust en cuanto llegue se recoge",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:33",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8839-gonzalo-panel-0912-1827",
+   "que": "Gonzalo (vía panel, 18:27): Está en camino, POR FAVOR REVISA EL CTT EXPRESS",
+   "ambito": {
+    "leas": "LEAS-8839",
+    "centro": "Elha Alcalde Porqueres",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 18:27): Está en camino, POR FAVOR REVISA EL CTT EXPRESS",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T18:27",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8204-gonzalo-panel-0912-1933",
+   "que": "Gonzalo (vía panel, 19:33): Se pregunta de nuevo",
+   "ambito": {
+    "leas": "LEAS-8204",
+    "centro": "SinVello Arrecife",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 19:33): Se pregunta de nuevo",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:33",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8895-gonzalo-panel-0912-1937",
+   "que": "Gonzalo (vía panel, 19:37): Se pregunta, se ve algo raro con el contrato de mantenimiento",
+   "ambito": {
+    "leas": "LEAS-8895",
+    "centro": "SinVello Fuengirola",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 19:37): Se pregunta, se ve algo raro con el contrato de mantenimiento",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:37",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8753-gonzalo-panel-0912-1929",
+   "que": "Gonzalo (vía panel, 19:29): Reclamado",
+   "ambito": {
+    "leas": "LEAS-8753",
+    "centro": "Elha Juan de Austria",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 19:29): Reclamado",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:29",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8199-gonzalo-panel-0912-1909",
+   "que": "Gonzalo (vía panel, 19:09): a LA ESPERA",
+   "ambito": {
+    "leas": "LEAS-8199",
+    "centro": "Centro Unico Libia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 19:09): a LA ESPERA",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:09",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8860-gonzalo-panel-0912-1910",
+   "que": "Gonzalo (vía panel, 19:10): Hubo un problema, se recoge aquí: LEAS-8941 (nota de Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8860",
+    "centro": "Centro Unico Reno",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 19:10): Hubo un problema, se recoge aquí: LEAS-8941 (nota de Gonzalo)",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:10",
+   "revive_si": "2026-12-11: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8679-gonzalo-panel-0912-1940",
+   "que": "Gonzalo (vía panel, 19:40): En cola",
+   "ambito": {
+    "leas": "LEAS-8679",
+    "centro": "Centri Unico Campania",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 19:40): En cola",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:40",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8920-gonzalo-panel-0912-1940",
+   "que": "Gonzalo (vía panel, 19:40): Se pregunta a oscar (y en SRF unico italia 19:40: si llegó la H00476 para preparar la recogida)",
+   "ambito": {
+    "leas": "LEAS-8920",
+    "centro": "Centro Unico Porte dell'Adige",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 19:40): Se pregunta a oscar (y en SRF unico italia 19:40: si llegó la H00476 para preparar la recogida)",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:40",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8403-gonzalo-panel-0912-1902",
+   "que": "Gonzalo (vía panel, 19:02): En cola",
+   "ambito": {
+    "leas": "LEAS-8403",
+    "centro": "Elha Niza",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:02): En cola",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:02",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8749-gonzalo-panel-0912-1941",
+   "que": "Gonzalo (vía panel, 19:41): En cola",
+   "ambito": {
+    "leas": "LEAS-8749",
+    "centro": "Zurimed Los Fresnos",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:41): En cola",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:41",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8299-gonzalo-panel-0912-1941",
+   "que": "Gonzalo (vía panel, 19:41): En cola",
+   "ambito": {
+    "leas": "LEAS-8299",
+    "centro": "L Point",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:41): En cola",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:41",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8322-gonzalo-panel-0912-1941",
+   "que": "Gonzalo (vía panel, 19:41): En cola",
+   "ambito": {
+    "leas": "LEAS-8322",
+    "centro": "Smart Duck Troyes",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:41): En cola",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:41",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8668-gonzalo-panel-0912-1941",
+   "que": "Gonzalo (vía panel, 19:41): En cola",
+   "ambito": {
+    "leas": "LEAS-8668",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:41): En cola",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:41",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8625-gonzalo-panel-0912-1941",
+   "que": "Gonzalo (vía panel, 19:41): En cola",
+   "ambito": {
+    "leas": "LEAS-8625",
+    "centro": "SinVello Elche",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:41): En cola",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:41",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8829-gonzalo-panel-0912-1941",
+   "que": "Gonzalo (vía panel, 19:41): En cola, ha llegado hoy",
+   "ambito": {
+    "leas": "LEAS-8829",
+    "centro": "Clínica Otro Nivel",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:41): En cola, ha llegado hoy",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:41",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8102-gonzalo-panel-0912-1957",
+   "que": "Gonzalo (vía panel, 19:57): BPR: ya ha llegado a Tenerife y ha dado orden de entrega; mañana confirma (nota de Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8102",
+    "centro": "Pro Laser Tenerife",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 19:57): BPR: ya ha llegado a Tenerife y ha dado orden de entrega; mañana confirma (nota de Gonzalo)",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:57",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8394-gonzalo-panel-0912-1923",
+   "que": "Gonzalo (vía panel, 19:23): En manos de oliver",
+   "ambito": {
+    "leas": "LEAS-8394",
+    "centro": "Brull",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 19:23): En manos de oliver",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:23",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8710-gonzalo-panel-0912-1952",
+   "que": "Gonzalo (vía panel, 19:52): Se ha devuelto, tiene que llegar todavía ha salido hoy",
+   "ambito": {
+    "leas": "LEAS-8710",
+    "centro": "Daniel Jaramillo",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 19:52): Se ha devuelto, tiene que llegar todavía ha salido hoy",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:52",
+   "revive_si": "2026-12-11: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8721-gonzalo-panel-0912-1952",
+   "que": "Gonzalo (vía panel, 19:52): No enviar el dual de momento",
+   "ambito": {
+    "leas": "LEAS-8721",
+    "centro": "Daniel Jaramillo",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 19:52): No enviar el dual de momento",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:52",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "7820-gonzalo-panel-0912-1924",
+   "que": "Gonzalo (vía panel, 19:24): Se le pregunta de nuevo",
+   "ambito": {
+    "leas": "LEAS-7820",
+    "centro": "Juan Casasnovas Florida",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Gonzalo (vía panel, 19:24): Se le pregunta de nuevo",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:24",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8802-gonzalo-panel-0912-1903",
+   "que": "Gonzalo (vía panel, 19:03): Técnico se envia",
+   "ambito": {
+    "leas": "LEAS-8802",
+    "centro": "Elha Novara",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Gonzalo (vía panel, 19:03): Técnico se envia",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:03",
+   "revive_si": "2026-12-11: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8890-gonzalo-panel-0912-1904",
+   "que": "Gonzalo (vía panel, 19:04): Se recuerda a sincronis (correo «Any news?» 19:03)",
+   "ambito": {
+    "leas": "LEAS-8890",
+    "centro": "Elha Firenze",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Gonzalo (vía panel, 19:04): Se recuerda a sincronis (correo «Any news?» 19:03)",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:04",
+   "revive_si": "2026-12-11: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8891-gonzalo-panel-0912-1946",
+   "que": "Gonzalo (vía panel, 19:46): Se les pregunta a Elha, para recoger",
+   "ambito": {
+    "leas": "LEAS-8891",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Gonzalo (vía panel, 19:46): Se les pregunta a Elha, para recoger",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:46",
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8532-gonzalo-panel-0912-1955",
+   "que": "Gonzalo (vía panel, 19:55): Pdt de confirmación de presupuesto",
+   "ambito": {
+    "leas": "LEAS-8532",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "Gonzalo (vía panel, 19:55): Pdt de confirmación de presupuesto",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:55",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "8862-gonzalo-panel-0912-1955",
+   "que": "Gonzalo (vía panel, 19:55): Se pregunta de nuevo a Gee que estaba pendiente",
+   "ambito": {
+    "leas": "LEAS-8862",
+    "centro": "SinVello Las Palmas",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "Gonzalo (vía panel, 19:55): Se pregunta de nuevo a Gee que estaba pendiente",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:55",
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+  },
+  {
+   "id": "dermasana-cab11-ticket-0912-1859",
+   "que": "Gonzalo (vía panel, 18:59): el punto va con LEAS-8944",
+   "ambito": {
+    "leas": "LEAS-8944",
+    "centro": "Dermasana cabina 11",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo (vía panel, 18:59): el punto va con LEAS-8944",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T18:59",
+   "revive_si": "2026-12-14: si LEAS-8944 sigue sin nota"
+  },
+  {
+   "id": "bologna-ticket-0912-1856",
+   "que": "Gonzalo (vía panel, 18:56): el punto va con LEAS-8941",
+   "ambito": {
+    "leas": "LEAS-8941",
+    "centro": "Centro Unico Bologna",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo (vía panel, 18:56): el punto va con LEAS-8941",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T18:56",
+   "revive_si": "2026-12-11: si LEAS-8941 sigue sin nota"
+  },
+  {
+   "id": "valleaurelia-ticket-0912-1923",
+   "que": "Gonzalo (vía panel, 19:23): el punto va con LEAS-8949",
+   "ambito": {
+    "leas": "LEAS-8949",
+    "centro": "Epil Point Valle Aurelia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 19:23): el punto va con LEAS-8949",
+   "quien": "Gonzalo (panel)",
+   "cuando": "2026-12-09T19:23",
+   "revive_si": "2026-12-11: si LEAS-8949 sigue sin nota"
+  },
+  {
+   "id": "ideal-gonzalo-0912-1914",
+   "que": "Gonzalo (WhatsApp 19:14): las consolas 91110 y 90214 mejor verlas en taller; lo comenta mañana con el equipo",
+   "ambito": {
+    "leas": "",
+    "centro": "IDEAL LEASEIR (Italia)",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo (WhatsApp 19:14): las consolas 91110 y 90214 mejor verlas en taller; lo comenta mañana con el equipo",
+   "quien": "Gonzalo (IDEAL LEASEIR)",
+   "cuando": "2026-12-09T19:14",
+   "revive_si": "2026-12-11: si sigue sin ticket ni respuesta a Alessandra"
+  },
+  {
+   "id": "lecce-ep-0912-1942",
+   "que": "EP (WhatsApp 19:42): no hay ninguna avería de láser abierta en Lecce; los episodios de interlock de octubre se cerraron",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Lecce",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "EP (WhatsApp 19:42): no hay ninguna avería de láser abierta en Lecce; los episodios de interlock de octubre se cerraron",
+   "quien": "Fabio Formisano (EPIL POINT LASER SUPPORT)",
+   "cuando": "2026-12-09T19:42",
+   "revive_si": "2026-12-16: si EP vuelve a avisar de Lecce"
   }
  ],
  "enlaces": [
