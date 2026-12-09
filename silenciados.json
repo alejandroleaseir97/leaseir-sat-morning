@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-07T10:39",
+ "actualizado": "2026-12-09T09:39",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -19082,7 +19082,11 @@
    "porque": "no aplica",
    "quien": "Cristina (vía panel, sin ticket)",
    "cuando": "2026-11-27T11:58",
-   "revive_si": "2026-12-04: si la revisión sigue sin fecha"
+   "revive_si": "2026-12-04: si la revisión sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "la revisión sigue sin fecha (09/12)"
+   }
   },
   {
    "id": "7420-isaac-2711-1041",
@@ -19936,7 +19940,11 @@
    "porque": "Vamos a instalar el EVO después de hablar con Oliver",
    "quien": "Borja (vía panel)",
    "cuando": "2026-11-30T14:29",
-   "revive_si": "2026-12-07: si no consta la instalación del EVO"
+   "revive_si": "2026-12-07: si no consta la instalación del EVO",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "no consta la instalación del EVO (09/12)"
+   }
   },
   {
    "id": "skinnovation-noaplica-borja-3011-1431",
@@ -20046,7 +20054,11 @@
    "porque": "La tiene que enviar ellos",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-11-30T17:22",
-   "revive_si": "2026-12-07: si el aplicador sigue sin enviarse ni ticket abierto"
+   "revive_si": "2026-12-07: si el aplicador sigue sin enviarse ni ticket abierto",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "el aplicador sigue sin enviarse ni ticket abierto (09/12)"
+   }
   },
   {
    "id": "ideal-gonzalo-3011-1723",
@@ -20132,7 +20144,11 @@
    "porque": "NO DAN DATOS BANCARIOS",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-01T09:40",
-   "revive_si": "2026-12-08: si siguen sin datos bancarios, decidir si se cierra"
+   "revive_si": "2026-12-08: si siguen sin datos bancarios, decidir si se cierra",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sigue sin datos bancarios ni decisión (09/12)"
+   }
   },
   {
    "id": "8095-gonzalo-panel-0112-1118",
@@ -20182,7 +20198,11 @@
    "porque": "seguimos esperando respuesta del cliente",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-01T11:34",
-   "revive_si": "2026-12-08: si sigue sin respuesta de SinVello"
+   "revive_si": "2026-12-08: si sigue sin respuesta de SinVello",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sigue sin respuesta de SinVello (09/12)"
+   }
   },
   {
    "id": "8211-isaac-panel-0112-1231",
@@ -20304,7 +20324,11 @@
    "porque": "A la espera de calidad",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-01T09:41",
-   "revive_si": "2026-12-08: si calidad sigue sin decidir"
+   "revive_si": "2026-12-08: si calidad sigue sin decidir",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "calidad sigue sin decidir (09/12)"
+   }
   },
   {
    "id": "8629-gonzalo-panel-0112-0939",
@@ -20984,7 +21008,11 @@
    "porque": "Está bien",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-02T10:13",
-   "revive_si": "2026-12-09: si la serie BSSUST0005 sigue sin corregir"
+   "revive_si": "2026-12-09: si la serie BSSUST0005 sigue sin corregir",
+   "caducado": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "la serie BSSUST0005 va a «Airtable · para revisar tú» (reporte de Alejandro)"
+   }
   },
   {
    "id": "8860-gonzalo-0212-1558",
@@ -21034,7 +21062,11 @@
    "porque": "Gonzalo (Incidencias Leaseir/Elha, 17:23): lo pide para que den la etiqueta mañana y llegue el viernes; correo a Sincronis a las 17:40",
    "quien": "Gonzalo (WhatsApp Incidencias Leaseir/Elha)",
    "cuando": "2026-12-02T17:23",
-   "revive_si": "2026-12-04: si no consta el movimiento"
+   "revive_si": "2026-12-04: si no consta el movimiento",
+   "caducado": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "no ha vuelto a salir en el grupo de Elha (09/12)"
+   }
   },
   {
    "id": "8371-gonzalo-0212-1757",
@@ -21408,7 +21440,11 @@
    "porque": "consulto con David cómo está el tema",
    "quien": "Cristina (vía panel)",
    "cuando": "2026-12-03T15:55",
-   "revive_si": "2026-12-08: si sigue sin respuesta del presupuesto"
+   "revive_si": "2026-12-08: si sigue sin respuesta del presupuesto",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sin respuesta apuntada (09/12)"
+   }
   },
   {
    "id": "8299-cristina-panel-0312-1556",
@@ -21642,7 +21678,11 @@
    "porque": "aun no hemos mandado sustitución, no es urgente",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-04T10:35",
-   "revive_si": "2026-12-09: si la sustitución LEAS-8584 sigue sin salir"
+   "revive_si": "2026-12-09: si la sustitución LEAS-8584 sigue sin salir",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "la sustitución LEAS-8584 sigue sin salir (09/12)"
+   }
   },
   {
    "id": "8802-gonzalo-panel-0412-1125",
@@ -21656,7 +21696,11 @@
    "porque": "Se ha hablado con Borja por email, se le pregunta el martes, cuando vuelva de vacaciones",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-04T11:25",
-   "revive_si": "2026-12-09: si sigue sin el resultado del interlock"
+   "revive_si": "2026-12-09: si sigue sin el resultado del interlock",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sin nota nueva tras el martes (09/12)"
+   }
   },
   {
    "id": "8783-isaac-jira-0412-1041",
@@ -21688,7 +21732,11 @@
    "porque": "videollamada de Chus: los dos láseres funcionan, eran los parámetros (EP lo confirma a las 12:25)",
    "quien": "Chus (WhatsApp)",
    "cuando": "2026-12-04T12:25",
-   "revive_si": "2026-12-09: si EP vuelve a decir que falla o el ticket sigue abierto sin nota"
+   "revive_si": "2026-12-09: si EP vuelve a decir que falla o el ticket sigue abierto sin nota",
+   "caducado": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "LEAS-8876 cerrado"
+   }
   },
   {
    "id": "8753-gonzalo-panel-0412-1608",
@@ -21702,7 +21750,11 @@
    "porque": "La caja tiene que ir primero a a Elha Concepción Arenal , en camino",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-04T16:08",
-   "revive_si": "2026-12-09: si sigue sin recogida pedida"
+   "revive_si": "2026-12-09: si sigue sin recogida pedida",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sigue sin recogida pedida y Elha pregunta hoy (09:12)"
+   }
   },
   {
    "id": "8839-gonzalo-panel-0412-1610",
@@ -21716,7 +21768,11 @@
    "porque": "Se pregunta de nuevo (Gonzalo lo pregunta en el grupo de Elha a las 16:09)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-04T16:10",
-   "revive_si": "2026-12-09: si sigue sin recogida pedida"
+   "revive_si": "2026-12-09: si sigue sin recogida pedida",
+   "caducado": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "Elha confirmó la recogida y se mandó la etiqueta (07/12 15:01-15:05); sale en ruta"
+   }
   },
   {
    "id": "8548-isaac-correo-0412-1324",
@@ -21744,7 +21800,11 @@
    "porque": "Gonzalo pidió a Ernesto el soporte nuevo para el umbilical (ENVIOS SAT LEASEIR, 16:03)",
    "quien": "Gonzalo (Telegram)",
    "cuando": "2026-12-04T16:03",
-   "revive_si": "2026-12-09: si Elha dice que no le ha llegado"
+   "revive_si": "2026-12-09: si Elha dice que no le ha llegado",
+   "caducado": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "Elha no ha dicho que no le haya llegado (09/12)"
+   }
   },
   {
    "id": "libia-gonzalo-tg-0412-1538",
@@ -21776,7 +21836,11 @@
    "porque": "le comento a ernesto que lo mire el miercoles xq me aparce entregada y no esta metido en jira.",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-04T18:38",
-   "revive_si": "2026-12-09: si sigue sin entrada en taller"
+   "revive_si": "2026-12-09: si sigue sin entrada en taller",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sigue sin entrada en taller (09/12)"
+   }
   },
   {
    "id": "7824-isaac-panel-0412-1840",
@@ -21790,7 +21854,11 @@
    "porque": "esta en transito el envio",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-04T18:40",
-   "revive_si": "2026-12-09: si sigue sin finalizar"
+   "revive_si": "2026-12-09: si sigue sin finalizar",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sigue sin finalizar (09/12)"
+   }
   },
   {
    "id": "8643-isaac-panel-0412-1841",
@@ -21804,7 +21872,11 @@
    "porque": "esta Ivan con ello",
    "quien": "Isaac (vía panel)",
    "cuando": "2026-12-04T18:41",
-   "revive_si": "2026-12-09: si sigue sin presupuesto"
+   "revive_si": "2026-12-09: si sigue sin presupuesto",
+   "revivido": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "sigue sin presupuesto (09/12)"
+   }
   },
   {
    "id": "7420-gonzalo-panel-0512-1038",
@@ -21986,7 +22058,207 @@
    "porque": "EP reparó el láser con su técnico (05/12 13:31); Gonzalo anuló el traslado y Zipmend confirmó la cancelación (06/12 10:31)",
    "quien": "Gonzalo (EPIL POINT LASER SUPPORT y correo)",
    "cuando": "2026-12-06T10:31",
-   "revive_si": "2026-12-09: si Zipmend factura el traslado"
+   "revive_si": "2026-12-09: si Zipmend factura el traslado",
+   "caducado": {
+    "fecha": "2026-12-09T09:39",
+    "motivo": "LEAS-8840 cerrado y sin factura del traslado"
+   }
+  },
+  {
+   "id": "8184-gonzalo-panel-0812-1837",
+   "que": "Esperandi aprobación presupuestp",
+   "ambito": {
+    "leas": "LEAS-8184",
+    "centro": "SinVello El Pilar",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Esperandi aprobación presupuestp",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:37",
+   "revive_si": "2026-12-14: si sigue sin aprobación ni nota nueva"
+  },
+  {
+   "id": "8591-gonzalo-panel-0812-1837",
+   "que": "Esperando la entrada",
+   "ambito": {
+    "leas": "LEAS-8591",
+    "centro": "Centro Unico Roma Est",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Esperando la entrada",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:37",
+   "revive_si": "2026-12-11: si sigue sin entrada"
+  },
+  {
+   "id": "8754-gonzalo-panel-0812-1837",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8754",
+    "centro": "Elha Sant Boi de Llobregat",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:37",
+   "revive_si": "2026-12-14: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8863-gonzalo-panel-0812-1837",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8863",
+    "centro": "Elha Joan Güell",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:37",
+   "revive_si": "2026-12-14: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8881-gonzalo-panel-0812-1837",
+   "que": "En cola",
+   "ambito": {
+    "leas": "LEAS-8881",
+    "centro": "Brull",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "En cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:37",
+   "revive_si": "2026-12-14: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8806-gonzalo-panel-0812-1838",
+   "que": "Es nuestro, no corre prisa",
+   "ambito": {
+    "leas": "LEAS-8806",
+    "centro": "Leaseir SAT",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Es nuestro, no corre prisa",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:38",
+   "revive_si": "2026-12-16: si sigue sin técnico"
+  },
+  {
+   "id": "8601-gonzalo-panel-0812-1843",
+   "que": "Sin plan",
+   "ambito": {
+    "leas": "LEAS-8601",
+    "centro": "L Medical G-Point Bulgaria",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "Sin plan",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:43",
+   "revive_si": "2026-12-11: si sigue sin asignar ni plan"
+  },
+  {
+   "id": "8547-gonzalo-panel-0812-1847",
+   "que": "Se ha aceptado está en cola",
+   "ambito": {
+    "leas": "LEAS-8547",
+    "centro": "SinVello Valladolid",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Se ha aceptado está en cola",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:47",
+   "revive_si": "2026-12-14: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8621-gonzalo-panel-0812-1847",
+   "que": "En colaaaa",
+   "ambito": {
+    "leas": "LEAS-8621",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "En colaaaa",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:47",
+   "revive_si": "2026-12-14: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8671-gonzalo-panel-0812-1847",
+   "que": "En colaaa",
+   "ambito": {
+    "leas": "LEAS-8671",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "En colaaa",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T18:47",
+   "revive_si": "2026-12-14: si sigue en cola sin fecha"
+  },
+  {
+   "id": "8866-gonzalo-panel-0812-1912",
+   "que": "Se pregunta si se puede recoger (también en el grupo de Elha, 08/12 19:11)",
+   "ambito": {
+    "leas": "LEAS-8866",
+    "centro": "Elha Reina María Mallorca",
+    "cliente": "",
+    "tipo": "medias"
+   },
+   "porque": "Se pregunta si se puede recoger (también en el grupo de Elha, 08/12 19:11)",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T19:12",
+   "revive_si": "2026-12-11: si sigue sin recogida"
+  },
+  {
+   "id": "8867-gonzalo-panel-0812-1454",
+   "que": "Recogida pedida (CTT 0033260080539700028085)",
+   "ambito": {
+    "leas": "LEAS-8867",
+    "centro": "Med Splau Barcelona",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Recogida pedida (CTT 0033260080539700028085)",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-08T14:54",
+   "revive_si": "2026-12-11: si no ha llegado a taller"
+  },
+  {
+   "id": "8637-elha-wapp-0712-1502",
+   "que": "Elha: «os diré a finales de semana con qué máquina la intercambiamos» (Incidencias Leaseir/Elha, 07/12 15:02)",
+   "ambito": {
+    "leas": "LEAS-8637",
+    "centro": "Elha Jaén",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Elha: «os diré a finales de semana con qué máquina la intercambiamos» (Incidencias Leaseir/Elha, 07/12 15:02)",
+   "quien": "Elha (Incidencias Leaseir/Elha)",
+   "cuando": "2026-12-07T15:02",
+   "revive_si": "2026-12-14: si Elha no ha dicho con qué máquina"
+  },
+  {
+   "id": "8803-isaac-wapp-0712-1605",
+   "que": "Isaac mandó la etiqueta de recogida PRG261208742290 (Smart Duck, 07/12 16:05)",
+   "ambito": {
+    "leas": "LEAS-8803",
+    "centro": "Smart Duck Ferney-Voltaire",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Isaac mandó la etiqueta de recogida PRG261208742290 (Smart Duck, 07/12 16:05)",
+   "quien": "Isaac (Smart Duck Technical Service)",
+   "cuando": "2026-12-07T16:05",
+   "revive_si": "2026-12-11: si no ha llegado a taller"
   }
  ],
  "enlaces": [
