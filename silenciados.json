@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T09:39",
+ "actualizado": "2026-12-09T12:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22259,6 +22259,62 @@
    "quien": "Isaac (Smart Duck Technical Service)",
    "cuando": "2026-12-07T16:05",
    "revive_si": "2026-12-11: si no ha llegado a taller"
+  },
+  {
+   "id": "8787-gonzalo-panel-0912-1211",
+   "que": "Se va a enviar un equipo completo",
+   "ambito": {
+    "leas": "LEAS-8787",
+    "centro": "Smart Duck Rennes",
+    "cliente": "",
+    "tipo": "telegram"
+   },
+   "porque": "Se va a enviar un equipo completo",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-09T12:11",
+   "revive_si": "2026-12-11: si no ha salido el equipo para Rennes"
+  },
+  {
+   "id": "8166-borja-correo-0912-1159",
+   "que": "Abierto LEAS-8935 (11:10) con sustitución LEAS-8936; Borja cancela el traslado de la C03258 a Rennes (correo 11:59)",
+   "ambito": {
+    "leas": "LEAS-8166",
+    "centro": "Smart Duck Cannes",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Abierto LEAS-8935 (11:10) con sustitución LEAS-8936; Borja cancela el traslado de la C03258 a Rennes (correo 11:59)",
+   "quien": "Borja (correo)",
+   "cuando": "2026-12-09T11:59",
+   "revive_si": "2026-12-14: si LEAS-8935 sigue sin recogida"
+  },
+  {
+   "id": "8848-isaac-wapp-0912-1104",
+   "que": "Isaac mandó la etiqueta de recogida (svhortaleza.pdf, INCIDENCIAS (FOTOS Y VIDEOS), 11:04)",
+   "ambito": {
+    "leas": "LEAS-8848",
+    "centro": "SinVello Madrid - Hortaleza",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Isaac mandó la etiqueta de recogida (svhortaleza.pdf, INCIDENCIAS (FOTOS Y VIDEOS), 11:04)",
+   "quien": "Isaac (INCIDENCIAS (FOTOS Y VIDEOS))",
+   "cuando": "2026-12-09T11:04",
+   "revive_si": "2026-12-11: si no ha llegado a taller"
+  },
+  {
+   "id": "tegemed-3354-gonzalo-tg-0912-1234",
+   "que": "Gonzalo le dio a Timur el código mensual de la 3354 (12:34): de momento solo mensual",
+   "ambito": {
+    "leas": "",
+    "centro": "SAT Tegemed Leaseir Turkey",
+    "cliente": "",
+    "tipo": "telegram"
+   },
+   "porque": "Gonzalo le dio a Timur el código mensual de la 3354 (12:34): de momento solo mensual",
+   "quien": "Gonzalo (SAT Tegemed Leaseir Turkey)",
+   "cuando": "2026-12-09T12:34",
+   "revive_si": "2027-01-04: si Timur vuelve a pedir el definitivo"
   }
  ],
  "enlaces": [
