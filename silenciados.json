@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T16:14",
+ "actualizado": "2026-12-09T18:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22371,6 +22371,62 @@
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-09T15:51",
    "revive_si": "2026-12-16: si Sincronis sigue sin fecha"
+  },
+  {
+   "id": "prato91351-isaac-0912-1809",
+   "que": "Isaac (WhatsApp 17:18 y 18:08-18:09): el STOP 6 puede ser de las conexiones internas; pide probar el manípulo en otra consola y un vídeo de los ruidos",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Isaac (WhatsApp 17:18 y 18:08-18:09): el STOP 6 puede ser de las conexiones internas; pide probar el manípulo en otra consola y un vídeo de los ruidos",
+   "quien": "Isaac (EPIL POINT LASER SUPPORT)",
+   "cuando": "2026-12-09T18:09",
+   "revive_si": "2026-12-11: si sigue sin ticket y EP no ha mandado el vídeo"
+  },
+  {
+   "id": "prato90821-isaac-0912-1811",
+   "que": "Isaac (WhatsApp 18:11): si solo está suelta la carcasa de la pantalla no debería haber problema para trabajar",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Isaac (WhatsApp 18:11): si solo está suelta la carcasa de la pantalla no debería haber problema para trabajar",
+   "quien": "Isaac (EPIL POINT LASER SUPPORT)",
+   "cuando": "2026-12-09T18:11",
+   "revive_si": "2026-12-11: si EP insiste en la pantalla rota y no hay ticket"
+  },
+  {
+   "id": "laserfactory-isaac-0912-1700",
+   "que": "Isaac (WhatsApp 16:29-17:00): llamará a Granollers mañana sobre las 12:00 por el caliport y mandó la etiqueta de CTT para recoger en Santa Coloma",
+   "ambito": {
+    "leas": "",
+    "centro": "Laser Factory Granollers / Santa Coloma",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Isaac (WhatsApp 16:29-17:00): llamará a Granollers mañana sobre las 12:00 por el caliport y mandó la etiqueta de CTT para recoger en Santa Coloma",
+   "quien": "Isaac (Sat Laser Factory)",
+   "cuando": "2026-12-09T17:00",
+   "revive_si": "2026-12-11: si no consta la llamada ni la recogida"
+  },
+  {
+   "id": "8459-isaac-nota-0912-1651",
+   "que": "Isaac (nota 16:51): «nos pide cambiar el sensor del TIP»",
+   "ambito": {
+    "leas": "LEAS-8459",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "Isaac (nota 16:51): «nos pide cambiar el sensor del TIP»",
+   "quien": "Isaac (Jira)",
+   "cuando": "2026-12-09T16:51",
+   "revive_si": "2026-12-16: si sigue sin presupuesto"
   }
  ],
  "enlaces": [
