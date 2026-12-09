@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T15:16",
+ "actualizado": "2026-12-09T16:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22329,6 +22329,48 @@
    "quien": "Gonzalo (Smart Duck Technical Service)",
    "cuando": "2026-12-09T14:45",
    "revive_si": "2026-12-14: si Katy dice que no ha llegado"
+  },
+  {
+   "id": "8187-isaac-panel-0912-1530",
+   "que": "Isaac (vía panel 15:30 y WhatsApp 15:34): la sustitución sigue en Jaén porque dicen que quema y el vídeo muestra que depilan mal; informado Oliver. Elha dirá entre hoy y mañana dónde va el fijo (15:45)",
+   "ambito": {
+    "leas": "LEAS-8187",
+    "centro": "Elha Jaén",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Isaac (vía panel 15:30 y WhatsApp 15:34): la sustitución sigue en Jaén porque dicen que quema y el vídeo muestra que depilan mal; informado Oliver. Elha dirá entre hoy y mañana dónde va el fijo (15:45)",
+   "quien": "Isaac (vía panel / Incidencias Leaseir/Elha)",
+   "cuando": "2026-12-09T15:30",
+   "revive_si": "2026-12-11: si Elha no ha dicho dónde va el equipo"
+  },
+  {
+   "id": "8828-cristina-nota-0912-1550",
+   "que": "Cristina: «Reclamamos la asistencia técnica ya que no nos han dicho cuándo podrán ir» (nota 15:50)",
+   "ambito": {
+    "leas": "LEAS-8828",
+    "centro": "Epil Point Piacenza",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Cristina: «Reclamamos la asistencia técnica ya que no nos han dicho cuándo podrán ir» (nota 15:50)",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-09T15:50",
+   "revive_si": "2026-12-16: si Sincronis sigue sin fecha"
+  },
+  {
+   "id": "8838-cristina-nota-0912-1551",
+   "que": "Cristina: «Reclamamos la asistencia técnica ya que no nos han dicho cuándo podrán ir» (nota 15:51)",
+   "ambito": {
+    "leas": "LEAS-8838",
+    "centro": "Epil Point Taranto",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Cristina: «Reclamamos la asistencia técnica ya que no nos han dicho cuándo podrán ir» (nota 15:51)",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-09T15:51",
+   "revive_si": "2026-12-16: si Sincronis sigue sin fecha"
   }
  ],
  "enlaces": [
