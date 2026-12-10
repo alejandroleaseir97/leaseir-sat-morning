@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-10T09:36",
+ "actualizado": "2026-12-10T12:37",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -23023,6 +23023,272 @@
    "quien": "Elha / Borja (Incidencias Leaseir/Elha)",
    "cuando": "2026-12-10T09:29",
    "revive_si": "2026-12-14: si no consta recogido"
+  },
+  {
+   "id": "8796-gonzalo-panel-1012-0950",
+   "que": "En asturias",
+   "ambito": {
+    "leas": "LEAS-8796",
+    "centro": "Elha Betanzos",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "En asturias",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-10T09:50",
+   "revive_si": "2026-12-11: si no se ha hecho la entrada"
+  },
+  {
+   "id": "8757-gonzalo-panel-1012-0950",
+   "que": "En asturias",
+   "ambito": {
+    "leas": "LEAS-8757",
+    "centro": "Elha Vitoria Reina Sofía",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "En asturias",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-10T09:50",
+   "revive_si": "2026-12-11: si no se ha hecho la entrada"
+  },
+  {
+   "id": "8839-gonzalo-panel-1012-0950",
+   "que": "En reparto (CTT lo da por entregado en Gijón el 10/12)",
+   "ambito": {
+    "leas": "LEAS-8839",
+    "centro": "Elha Alcalde Porqueres",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "En reparto (CTT lo da por entregado en Gijón el 10/12)",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-10T09:50",
+   "revive_si": "2026-12-11: si no se ha hecho la entrada"
+  },
+  {
+   "id": "8102-gonzalo-panel-1012-0954",
+   "que": "ENVIO JUEVES",
+   "ambito": {
+    "leas": "LEAS-8102",
+    "centro": "Pro Laser Tenerife",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "ENVIO JUEVES",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-10T09:54",
+   "revive_si": "2026-12-11: si no consta entregado ni pedida la recogida de LEAS-8104"
+  },
+  {
+   "id": "8494-gonzalo-panel-1012-1126",
+   "que": "ESTÁ EN ESPERA PORQUE NO RESPONDEN EL CHAT Y NO SE PUEDE ENVIAR MATERIAL SIN ELLO",
+   "ambito": {
+    "leas": "LEAS-8494",
+    "centro": "Kevin Corpodem USA",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "ESTÁ EN ESPERA PORQUE NO RESPONDEN EL CHAT Y NO SE PUEDE ENVIAR MATERIAL SIN ELLO",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-10T11:26",
+   "revive_si": "2026-12-17: espera de cliente, 5 días laborables"
+  },
+  {
+   "id": "8851-cristina-nota-1012-1117",
+   "que": "Nota de Cristina (11:17): «Nos informan que se asistirá el Lunes 14 de diciembre»",
+   "ambito": {
+    "leas": "LEAS-8851",
+    "centro": "Epil Point Bergamo",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Nota de Cristina (11:17): «Nos informan que se asistirá el Lunes 14 de diciembre»",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-10T11:17",
+   "revive_si": "2026-12-15: si no consta la visita del 14/12"
+  },
+  {
+   "id": "8917-cristina-nota-1012-1137",
+   "que": "Nota de Cristina (11:37): «Intervención programada para el lunes 14 por la mañana»",
+   "ambito": {
+    "leas": "LEAS-8917",
+    "centro": "Centro Unico Vercelli",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Nota de Cristina (11:37): «Intervención programada para el lunes 14 por la mañana»",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-10T11:37",
+   "revive_si": "2026-12-15: si no consta la visita del 14/12"
+  },
+  {
+   "id": "8920-gonzalo-nota-1012-1139",
+   "que": "Nota de Gonzalo (11:39): «Recogida pedida» (DHL Express grabado en Verona el 10/12)",
+   "ambito": {
+    "leas": "LEAS-8920",
+    "centro": "Centro Unico Porte dell'Adige",
+    "cliente": "",
+    "tipo": "epil ruta"
+   },
+   "porque": "Nota de Gonzalo (11:39): «Recogida pedida» (DHL Express grabado en Verona el 10/12)",
+   "quien": "Gonzalo (Jira)",
+   "cuando": "2026-12-10T11:39",
+   "revive_si": "2026-12-14: si no consta recogido"
+  },
+  {
+   "id": "8398-ep-espera-1012-1154",
+   "que": "EP (Fabio, 11:44, apuntado por Cristina 11:54): no organizar todavía la recogida del 40330, lo valoran ellos",
+   "ambito": {
+    "leas": "LEAS-8398",
+    "centro": "Epil Point Formia",
+    "cliente": "",
+    "tipo": "epil ruta"
+   },
+   "porque": "EP (Fabio, 11:44, apuntado por Cristina 11:54): no organizar todavía la recogida del 40330, lo valoran ellos",
+   "quien": "Cristina (Jira) / EP",
+   "cuando": "2026-12-10T11:54",
+   "revive_si": "2026-12-17: espera de EP, 5 días laborables"
+  },
+  {
+   "id": "8887-cristina-nota-1012-1132",
+   "que": "Nota de Cristina (11:32): se escribe a Innet para que diga cuándo interviene (10144 al 14/12)",
+   "ambito": {
+    "leas": "LEAS-8887",
+    "centro": "Dermasana Princesa",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Nota de Cristina (11:32): se escribe a Innet para que diga cuándo interviene (10144 al 14/12)",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-10T11:32",
+   "revive_si": "2026-12-15: si Innet no ha dado fecha"
+  },
+  {
+   "id": "8898-isaac-exec-1012-1115",
+   "que": "Pasó a «Enviado a técnico externo» (11:15); Isaac pide la carcasa frontal en ENVIOS (11:14): gestionada",
+   "ambito": {
+    "leas": "LEAS-8898",
+    "centro": "Elha Joan Güell",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Pasó a «Enviado a técnico externo» (11:15); Isaac pide la carcasa frontal en ENVIOS (11:14): gestionada",
+   "quien": "Isaac",
+   "cuando": "2026-12-10T11:15",
+   "revive_si": "2026-12-15: si no hay nota de la intervención"
+  },
+  {
+   "id": "8893-cristina-nota-1012-1116",
+   "que": "Nota de Cristina (11:16): se reclama a GEE; el técnico busca a la clínica (Chus 10:18) y SinVello da otro contacto (10:27)",
+   "ambito": {
+    "leas": "LEAS-8893",
+    "centro": "SinVello Mallorca Son Dameto",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Nota de Cristina (11:16): se reclama a GEE; el técnico busca a la clínica (Chus 10:18) y SinVello da otro contacto (10:27)",
+   "quien": "Cristina (Jira) / Chus",
+   "cuando": "2026-12-10T11:16",
+   "revive_si": "2026-12-14: si no hay fecha de visita"
+  },
+  {
+   "id": "8900-cristina-nota-1012-1115",
+   "que": "Nota de Cristina (11:15): se reclama a Carlos Mora; Mora (correo 09:04) prevé montar el umbilical esta tarde en Elha Girona",
+   "ambito": {
+    "leas": "LEAS-8900",
+    "centro": "Elha C/Bcn (Girona)",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Nota de Cristina (11:15): se reclama a Carlos Mora; Mora (correo 09:04) prevé montar el umbilical esta tarde en Elha Girona",
+   "quien": "Cristina (Jira) / Carlos Mora",
+   "cuando": "2026-12-10T11:15",
+   "revive_si": "2026-12-11: si no consta la visita de Mora"
+  },
+  {
+   "id": "8907-cristina-nota-1012-1134",
+   "que": "Nota de Cristina (11:34): se escribe a Innet para que diga cuándo interviene",
+   "ambito": {
+    "leas": "LEAS-8907",
+    "centro": "Dermasana Alcalá",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Nota de Cristina (11:34): se escribe a Innet para que diga cuándo interviene",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-10T11:34",
+   "revive_si": "2026-12-15: si Innet no ha dado fecha"
+  },
+  {
+   "id": "8862-cristina-nota-1012-1059",
+   "que": "Nota de Cristina (10:59): GEE no tiene técnico en la zona, se pasa a Elitio (Criselisoft); ya en «Enviado a técnico externo»",
+   "ambito": {
+    "leas": "LEAS-8862",
+    "centro": "SinVello Las Palmas",
+    "cliente": "",
+    "tipo": "externo presu"
+   },
+   "porque": "Nota de Cristina (10:59): GEE no tiene técnico en la zona, se pasa a Elitio (Criselisoft); ya en «Enviado a técnico externo»",
+   "quien": "Cristina (Jira)",
+   "cuando": "2026-12-10T10:59",
+   "revive_si": "2026-12-15: si no hay fecha de visita"
+  },
+  {
+   "id": "otronivel-isaac-wapp-1012-1038",
+   "que": "Isaac (10:38): «tenemos que enviarte otra» (la sustitución da error 3); Gonzalo (11:24): parece la pieza de mano",
+   "ambito": {
+    "leas": "LEAS-8830",
+    "centro": "Clínica Otro Nivel",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Isaac (10:38): «tenemos que enviarte otra» (la sustitución da error 3); Gonzalo (11:24): parece la pieza de mano",
+   "quien": "Isaac / Gonzalo (LEASEIR SAT Clinica OTRO NIVEL)",
+   "cuando": "2026-12-10T11:24",
+   "revive_si": "2026-12-11: si no consta enviada otra sustitución"
+  },
+  {
+   "id": "8807-brull-wapp-1012-1231",
+   "que": "Borja (12:23) «listo para recoger»; Francesc pidió la etiqueta (12:31) para H00138 y H00144",
+   "ambito": {
+    "leas": "LEAS-8807",
+    "centro": "Brull",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Borja (12:23) «listo para recoger»; Francesc pidió la etiqueta (12:31) para H00138 y H00144",
+   "quien": "Borja / Francesc (SAT BRull)",
+   "cuando": "2026-12-10T12:31",
+   "revive_si": "2026-12-14: si no consta recogido y finalizado"
+  },
+  {
+   "id": "matera-ep-wapp-1012-1016",
+   "que": "Fabio (10:16): la cabina 2 vuelve a funcionar y llega a 0 °C",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Matera",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Fabio (10:16): la cabina 2 vuelve a funcionar y llega a 0 °C",
+   "quien": "EP (EPIL POINT LASER SUPPORT)",
+   "cuando": "2026-12-10T10:16",
+   "revive_si": "2026-12-17: si vuelve a pararse"
+  },
+  {
+   "id": "meravigli-ep-wapp-1012-1009",
+   "que": "EP (10:09): resuelto, el láser funciona y han cerrado su ticket",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Milano Meravigli",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "EP (10:09): resuelto, el láser funciona y han cerrado su ticket",
+   "quien": "EP (EPIL POINT LASER SUPPORT)",
+   "cuando": "2026-12-10T10:09",
+   "revive_si": "2026-12-31: si vuelve a fallar"
   }
  ],
  "enlaces": [
