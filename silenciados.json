@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-09T20:16",
+ "actualizado": "2026-12-10T09:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -21786,7 +21786,11 @@
    "porque": "Isaac mandó por correo (13:24) el presupuesto E262416 que pedía SinVello",
    "quien": "Isaac (correo)",
    "cuando": "2026-12-04T13:24",
-   "revive_si": "2026-12-10: si SinVello sigue sin contestar al presupuesto"
+   "revive_si": "2026-12-10: si SinVello sigue sin contestar al presupuesto",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "sabadell-gonzalo-envios-0412-1603",
@@ -21890,7 +21894,11 @@
    "porque": "PDt de pago",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:38",
-   "revive_si": "2026-12-10: si sigue sin pago ni nota nueva"
+   "revive_si": "2026-12-10: si sigue sin pago ni nota nueva",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "7923-gonzalo-panel-0512-1024",
@@ -21904,7 +21912,11 @@
    "porque": "Es como si fuera nuestra",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:24",
-   "revive_si": "2026-12-10: si sigue en reparación sin fecha"
+   "revive_si": "2026-12-10: si sigue en reparación sin fecha",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8347-gonzalo-panel-0512-1024",
@@ -21932,7 +21944,11 @@
    "porque": "En reparación",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:25",
-   "revive_si": "2026-12-10: si sigue sin fecha"
+   "revive_si": "2026-12-10: si sigue sin fecha",
+   "caducado": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "nota de contenido de Francisco el 09/12 (12:45)"
+   }
   },
   {
    "id": "8517-gonzalo-panel-0512-1019",
@@ -21946,7 +21962,11 @@
    "porque": "En cola",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:19",
-   "revive_si": "2026-12-10: si sigue sin técnico ni fecha"
+   "revive_si": "2026-12-10: si sigue sin técnico ni fecha",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8632-gonzalo-panel-0512-1019",
@@ -21960,7 +21980,11 @@
    "porque": "En cola",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:19",
-   "revive_si": "2026-12-10: si sigue sin fecha"
+   "revive_si": "2026-12-10: si sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8807-gonzalo-panel-0512-1024",
@@ -21974,7 +21998,11 @@
    "porque": "En cola",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:24",
-   "revive_si": "2026-12-10: si sigue sin fecha"
+   "revive_si": "2026-12-10: si sigue sin fecha",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8641-gonzalo-panel-0512-1022",
@@ -21988,7 +22016,11 @@
    "porque": "Ayer ha salido de madrid",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:22",
-   "revive_si": "2026-12-10: si no ha llegado a taller"
+   "revive_si": "2026-12-10: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8803-gonzalo-panel-0512-1022",
@@ -22002,7 +22034,11 @@
    "porque": "En transito",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:22",
-   "revive_si": "2026-12-10: si sigue sin recoger"
+   "revive_si": "2026-12-10: si sigue sin recoger",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8675-gonzalo-panel-0512-1025",
@@ -22016,7 +22052,11 @@
    "porque": "Se prepara SSD para enviar",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:25",
-   "revive_si": "2026-12-10: si no consta el envío del SSD"
+   "revive_si": "2026-12-10: si no consta el envío del SSD",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8838-gonzalo-panel-0512-1023",
@@ -22044,7 +22084,11 @@
    "porque": "Avisado (en el grupo, 05/12 10:21: los técnicos irán el miércoles; Vercelli cierra lunes y martes)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:21",
-   "revive_si": "2026-12-10: si Sincronis no ha ido"
+   "revive_si": "2026-12-10: si Sincronis no ha ido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "epprato-zipmend-0612",
@@ -22440,7 +22484,11 @@
    "porque": "Gonzalo (vía panel, 19:31): Se pregunta a Ernesto para saber si se ha recibido o no",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:31",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8796-gonzalo-panel-0912-1828",
@@ -22454,7 +22502,11 @@
    "porque": "Gonzalo (vía panel, 18:28): Recogida de madrid, sale de madrid",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T18:28",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8757-gonzalo-panel-0912-1827",
@@ -22468,7 +22520,11 @@
    "porque": "Gonzalo (vía panel, 18:27): Ha salido hoy de madrid",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T18:27",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8783-gonzalo-panel-0912-1930",
@@ -22482,7 +22538,11 @@
    "porque": "Gonzalo (vía panel, 19:30): Se les pregunta de nuevo",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:30",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8906-gonzalo-panel-0912-1933",
@@ -22496,7 +22556,11 @@
    "porque": "Gonzalo (vía panel, 19:33): Tiene que llegar la sust en cuanto llegue se recoge",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:33",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8839-gonzalo-panel-0912-1827",
@@ -22510,7 +22574,11 @@
    "porque": "Gonzalo (vía panel, 18:27): Está en camino, POR FAVOR REVISA EL CTT EXPRESS",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T18:27",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8204-gonzalo-panel-0912-1933",
@@ -22524,7 +22592,11 @@
    "porque": "Gonzalo (vía panel, 19:33): Se pregunta de nuevo",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:33",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8895-gonzalo-panel-0912-1937",
@@ -22552,7 +22624,11 @@
    "porque": "Gonzalo (vía panel, 19:29): Reclamado",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:29",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8199-gonzalo-panel-0912-1909",
@@ -22608,7 +22684,11 @@
    "porque": "Gonzalo (vía panel, 19:40): Se pregunta a oscar (y en SRF unico italia 19:40: si llegó la H00476 para preparar la recogida)",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:40",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8403-gonzalo-panel-0912-1902",
@@ -22720,7 +22800,11 @@
    "porque": "Gonzalo (vía panel, 19:57): BPR: ya ha llegado a Tenerife y ha dado orden de entrega; mañana confirma (nota de Gonzalo)",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:57",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "revive_si vencido hoy 10/12 sin nota nueva de contenido: el punto vuelve"
+   }
   },
   {
    "id": "8394-gonzalo-panel-0912-1923",
@@ -22818,7 +22902,11 @@
    "porque": "Gonzalo (vía panel, 19:46): Se les pregunta a Elha, para recoger",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:46",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "caducado": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "Elha confirmó la recogida hoy (09:23) y se mandó la etiqueta (09:29)"
+   }
   },
   {
    "id": "8532-gonzalo-panel-0912-1955",
@@ -22846,7 +22934,11 @@
    "porque": "Gonzalo (vía panel, 19:55): Se pregunta de nuevo a Gee que estaba pendiente",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:55",
-   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-10T09:36",
+    "motivo": "hecho nuevo: GEE contesta el 10/12 (08:08) que no tiene técnico en Las Palmas"
+   }
   },
   {
    "id": "dermasana-cab11-ticket-0912-1859",
@@ -22917,6 +23009,20 @@
    "quien": "Fabio Formisano (EPIL POINT LASER SUPPORT)",
    "cuando": "2026-12-09T19:42",
    "revive_si": "2026-12-16: si EP vuelve a avisar de Lecce"
+  },
+  {
+   "id": "8891-elha-recogida-1012-0923",
+   "que": "Elha (WhatsApp 09:23): «LEAS-8891 podéis recoger»; Borja mandó la etiqueta a las 09:29",
+   "ambito": {
+    "leas": "LEAS-8891",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Elha (WhatsApp 09:23): «LEAS-8891 podéis recoger»; Borja mandó la etiqueta a las 09:29",
+   "quien": "Elha / Borja (Incidencias Leaseir/Elha)",
+   "cuando": "2026-12-10T09:29",
+   "revive_si": "2026-12-14: si no consta recogido"
   }
  ],
  "enlaces": [
