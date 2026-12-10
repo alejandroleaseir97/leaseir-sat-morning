@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-10T12:37",
+ "actualizado": "2026-12-10T15:16",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -23289,6 +23289,48 @@
    "quien": "EP (EPIL POINT LASER SUPPORT)",
    "cuando": "2026-12-10T10:09",
    "revive_si": "2026-12-31: si vuelve a fallar"
+  },
+  {
+   "id": "8848-gonzalo-panel-1012-1409",
+   "que": "Gonzalo (vía panel, 14:09): «Van los técnicos se le ha dicho» (la franquiciada no deja llevarse su equipo; visita de LEAS-8959)",
+   "ambito": {
+    "leas": "LEAS-8848",
+    "centro": "SinVello Hortaleza",
+    "cliente": "",
+    "tipo": "wapp ruta"
+   },
+   "porque": "Gonzalo (vía panel, 14:09): «Van los técnicos se le ha dicho» (la franquiciada no deja llevarse su equipo; visita de LEAS-8959)",
+   "quien": "Gonzalo (vía panel)",
+   "cuando": "2026-12-10T14:09",
+   "revive_si": "2026-12-15: si no consta la visita ni decidida la recogida"
+  },
+  {
+   "id": "8675-gonzalo-envios-1012-1501",
+   "que": "Gonzalo (ENVIOS SAT LEASEIR, 15:01): «ELHA INTERVENCIÓN ELHA SANT BOI LEAS-8675 MHR90431 x1 SSD+ CONTROL»",
+   "ambito": {
+    "leas": "LEAS-8675",
+    "centro": "Elha Sant Boi de Llobregat",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Gonzalo (ENVIOS SAT LEASEIR, 15:01): «ELHA INTERVENCIÓN ELHA SANT BOI LEAS-8675 MHR90431 x1 SSD+ CONTROL»",
+   "quien": "Gonzalo (ENVIOS)",
+   "cuando": "2026-12-10T15:01",
+   "revive_si": "2026-12-15: si no consta la intervención"
+  },
+  {
+   "id": "laserfactory-caliport-isaac-1012-1301",
+   "que": "Isaac (Sat Laser Factory, 13:01): caliport solucionado; pide recogida del viejo por MRW (correo 14:02)",
+   "ambito": {
+    "leas": "",
+    "centro": "Laser Factory Granollers",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Isaac (Sat Laser Factory, 13:01): caliport solucionado; pide recogida del viejo por MRW (correo 14:02)",
+   "quien": "Isaac (Sat Laser Factory)",
+   "cuando": "2026-12-10T13:01",
+   "revive_si": "2026-12-17: si no consta recogido"
   }
  ],
  "enlaces": [
