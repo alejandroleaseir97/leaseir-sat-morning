@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-10T18:14",
+ "actualizado": "2026-12-10T20:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -23363,6 +23363,62 @@
    "quien": "Isaac",
    "cuando": "2026-12-10T17:14",
    "revive_si": "2026-12-15 si no hay fecha del técnico"
+  },
+  {
+   "id": "8641-encola-gonzalo-1012-2010",
+   "que": "Gonzalo (vía panel, 19:21): «En cola»",
+   "ambito": {
+    "leas": "LEAS-8641",
+    "centro": "Dermasana Alcalá",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:21): «En cola»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-10T19:21",
+   "revive_si": "2026-12-15 si sigue sin técnico"
+  },
+  {
+   "id": "8727-encola-gonzalo-1012-2010",
+   "que": "Gonzalo (vía panel, 19:21): «En cola»",
+   "ambito": {
+    "leas": "LEAS-8727",
+    "centro": "Elha Santos Justo y Pastor",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 19:21): «En cola»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-10T19:21",
+   "revive_si": "2026-12-15 si sigue sin técnico"
+  },
+  {
+   "id": "8643-vistobueno-gonzalo-1012-2010",
+   "que": "Gonzalo (vía panel, 19:22): «Esperando visto bueno»",
+   "ambito": {
+    "leas": "LEAS-8643",
+    "centro": "Elha Rocafort",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 19:22): «Esperando visto bueno»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-10T19:22",
+   "revive_si": "2026-12-15 si sigue sin finalizar"
+  },
+  {
+   "id": "8903-encola-gonzalo-1012-2010",
+   "que": "Gonzalo (vía panel, 19:21): «En cola»",
+   "ambito": {
+    "leas": "LEAS-8903",
+    "centro": "MP Esthetic",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 19:21): «En cola»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-10T19:21",
+   "revive_si": "2026-12-15 si sigue sin finalizar"
   }
  ],
  "enlaces": [
