@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-10T16:15",
+ "actualizado": "2026-12-10T18:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -23335,6 +23335,34 @@
    "quien": "Isaac (Sat Laser Factory)",
    "cuando": "2026-12-10T13:01",
    "revive_si": "2026-12-17: si no consta recogido"
+  },
+  {
+   "id": "8921-etiqueta-isaac-1012-1810",
+   "que": "Isaac mandó a las 17:47 la etiqueta de recogida en Tiburtina del manípulo para Porte (Centri Unico Italia); Óscar 17:49 «Muchas gracias»",
+   "ambito": {
+    "leas": "LEAS-8921",
+    "centro": "Centro Unico Porte dell'Adige",
+    "cliente": "",
+    "tipo": "transporte"
+   },
+   "porque": "Isaac mandó a las 17:47 la etiqueta de recogida en Tiburtina del manípulo para Porte (Centri Unico Italia); Óscar 17:49 «Muchas gracias»",
+   "quien": "Isaac",
+   "cuando": "2026-12-10T17:47",
+   "revive_si": "2026-12-11 si el H00368 no ha salido de Tiburtina"
+  },
+  {
+   "id": "avanti-realejos-8975-1012-1810",
+   "que": "Abierto LEAS-8975; Isaac avisó al técnico GEE por correo (17:14) y al grupo (17:03: «os llamará él para la cita»)",
+   "ambito": {
+    "leas": "LEAS-8975",
+    "centro": "Avanti Los Realejos",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Abierto LEAS-8975; Isaac avisó al técnico GEE por correo (17:14) y al grupo (17:03: «os llamará él para la cita»)",
+   "quien": "Isaac",
+   "cuando": "2026-12-10T17:14",
+   "revive_si": "2026-12-15 si no hay fecha del técnico"
   }
  ],
  "enlaces": [
