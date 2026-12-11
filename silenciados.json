@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-11T09:36",
+ "actualizado": "2026-12-11T10:24",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -4329,7 +4329,11 @@
    "porque": "el ticket esta cancelado: tenia resolucion del 27/04 y Borja lo ha vuelto a cerrar hoy",
    "quien": "Borja",
    "cuando": "2026-09-18T15:00",
-   "revive_si": "Nunca por esto: un ticket cancelado no vuelve al panel. Si reaparece como abierto, es un fallo de la pasada y hay que mirarlo."
+   "revive_si": "Nunca por esto: un ticket cancelado no vuelve al panel. Si reaparece como abierto, es un fallo de la pasada y hay que mirarlo.",
+   "revivido": {
+    "fecha": "2026-12-11T10:24",
+    "motivo": "hecho nuevo: el ticket se reabrió hoy a las 10:18 («Presupuesto preparado pendiente de enviar»)"
+   }
   },
   {
    "id": "7677-caliport-recalibrado-18",
@@ -22072,7 +22076,7 @@
    "cuando": "2026-12-05T10:23",
    "revive_si": "2026-12-11: si no consta la visita del 11/12",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "nota de Cristina el 10/12 (11:43) y EP confirma la intervención (10/12 10:10): nuevo silencio hasta el 14/12"
    }
   },
@@ -22140,7 +22144,7 @@
    "cuando": "2026-12-08T18:37",
    "revive_si": "2026-12-11: si sigue sin entrada",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22214,7 +22218,7 @@
    "cuando": "2026-12-08T18:43",
    "revive_si": "2026-12-11: si sigue sin asignar ni plan",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22274,7 +22278,7 @@
    "cuando": "2026-12-08T19:12",
    "revive_si": "2026-12-11: si sigue sin recogida",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22292,7 +22296,7 @@
    "cuando": "2026-12-08T14:54",
    "revive_si": "2026-12-11: si no ha llegado a taller",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22324,7 +22328,7 @@
    "cuando": "2026-12-07T16:05",
    "revive_si": "2026-12-11: si no ha llegado a taller",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22342,7 +22346,7 @@
    "cuando": "2026-12-09T12:11",
    "revive_si": "2026-12-11: si no ha salido el equipo para Rennes",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "la sustitución LEAS-8957 tiene etiqueta de DHL Parcel del 10/12: nuevo silencio"
    }
   },
@@ -22416,7 +22420,7 @@
    "cuando": "2026-12-09T15:30",
    "revive_si": "2026-12-11: si Elha no ha dicho dónde va el equipo",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22462,7 +22466,7 @@
    "cuando": "2026-12-09T18:09",
    "revive_si": "2026-12-11: si sigue sin ticket y EP no ha mandado el vídeo",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "ya tiene ticket: LEAS-8971 (manípulo 40635 de Prato, En cola taller; Fabio 10/12 16:29)"
    }
   },
@@ -22498,7 +22502,7 @@
    "cuando": "2026-12-09T17:00",
    "revive_si": "2026-12-11: si no consta la llamada ni la recogida",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "Isaac pidió la recogida de Granollers a MRW por correo el 10/12"
    }
   },
@@ -22656,7 +22660,7 @@
    "cuando": "2026-12-09T19:37",
    "revive_si": "2026-12-10: si no hay nota nueva de contenido",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22882,7 +22886,7 @@
    "cuando": "2026-12-09T19:52",
    "revive_si": "2026-12-11: si no hay nota nueva de contenido",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22928,7 +22932,7 @@
    "cuando": "2026-12-09T19:03",
    "revive_si": "2026-12-11: si no hay nota nueva de contenido",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -22946,7 +22950,7 @@
    "cuando": "2026-12-09T19:04",
    "revive_si": "2026-12-11: si no hay nota nueva de contenido",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "nota de contenido de Cristina el 10/12 (11:35) y respuesta de Sincronis por correo el 10/12"
    }
   },
@@ -23028,7 +23032,7 @@
    "cuando": "2026-12-09T18:56",
    "revive_si": "2026-12-11: si LEAS-8941 sigue sin nota",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -23046,7 +23050,7 @@
    "cuando": "2026-12-09T19:23",
    "revive_si": "2026-12-11: si LEAS-8949 sigue sin nota",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "nota de contenido de Cristina el 10/12 (11:45); EP (17:56): el mensajero recogió el manípulo en Pomezia para Aurelia"
    }
   },
@@ -23064,7 +23068,7 @@
    "cuando": "2026-12-09T19:14",
    "revive_si": "2026-12-11: si sigue sin ticket ni respuesta a Alessandra",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -23110,7 +23114,7 @@
    "cuando": "2026-12-10T09:50",
    "revive_si": "2026-12-11: si no se ha hecho la entrada",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -23128,7 +23132,7 @@
    "cuando": "2026-12-10T09:50",
    "revive_si": "2026-12-11: si no se ha hecho la entrada",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -23146,7 +23150,7 @@
    "cuando": "2026-12-10T09:50",
    "revive_si": "2026-12-11: si no se ha hecho la entrada",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "hecha la entrada: pasó a «Pendiente asignar técnico»"
    }
   },
@@ -23164,7 +23168,7 @@
    "cuando": "2026-12-10T09:54",
    "revive_si": "2026-12-11: si no consta entregado ni pedida la recogida de LEAS-8104",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -23294,7 +23298,7 @@
    "cuando": "2026-12-10T11:15",
    "revive_si": "2026-12-11: si no consta la visita de Mora",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "Mora mandó la hoja de asistencia el 10/12 (correo 17:47): el punto pasa a pedir que se apunte"
    }
   },
@@ -23340,7 +23344,7 @@
    "cuando": "2026-12-10T11:24",
    "revive_si": "2026-12-11: si no consta enviada otra sustitución",
    "revivido": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
    }
   },
@@ -23442,7 +23446,7 @@
    "cuando": "2026-12-10T17:47",
    "revive_si": "2026-12-11 si el H00368 no ha salido de Tiburtina",
    "caducado": {
-    "fecha": "2026-12-11T09:36",
+    "fecha": "2026-12-11T10:24",
     "motivo": "Óscar (10/12 15:12-15:13): el mensajero pasó sin etiquetas y vuelve hoy 11/12: nuevo silencio"
    }
   },
@@ -23557,6 +23561,90 @@
    "quien": "Óscar (Centri Unico)",
    "cuando": "2026-12-10T15:13",
    "revive_si": "2026-12-14: si el H00368 no ha salido de Tiburtina"
+  },
+  {
+   "id": "r24-lugo-codigo-1112-1000",
+   "que": "Regla 24.2: el código sale con bloqueo de administración (07/12); decide administración, va al reporte de Alejandro",
+   "ambito": {
+    "leas": "",
+    "centro": "Unico Lugo",
+    "cliente": "",
+    "tipo": "sin-ticket"
+   },
+   "porque": "Regla 24.2: el código sale con bloqueo de administración (07/12); decide administración, va al reporte de Alejandro",
+   "quien": "Regla 24 (Gonzalo / Alejandro)",
+   "cuando": "2026-12-11T10:00",
+   "revive_si": "2026-12-31: si el centro vuelve a pedirlo sin respuesta"
+  },
+  {
+   "id": "r24-portugal-interruptor-1112-1000",
+   "que": "Regla 24.2: material para la oficina, sin equipo parado",
+   "ambito": {
+    "leas": "",
+    "centro": "SAT Portugal",
+    "cliente": "",
+    "tipo": "sin-ticket"
+   },
+   "porque": "Regla 24.2: material para la oficina, sin equipo parado",
+   "quien": "Regla 24 (Gonzalo / Alejandro)",
+   "cuando": "2026-12-11T10:00",
+   "revive_si": "2026-12-31: si el cliente lo reclama"
+  },
+  {
+   "id": "r24-ep90939-1112-1000",
+   "que": "Regla 24.2: consulta de inventario (en qué centro está el 90939), sin equipo que mover",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Regla 24.2: consulta de inventario (en qué centro está el 90939), sin equipo que mover",
+   "quien": "Regla 24 (Gonzalo / Alejandro)",
+   "cuando": "2026-12-11T10:00",
+   "revive_si": "2026-12-31: si EP lo vuelve a preguntar"
+  },
+  {
+   "id": "r24-desinfectante-1112-1000",
+   "que": "Regla 24.2: pedidos de desinfectante (material), no son avería; van al reporte",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Ancona / Siena",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Regla 24.2: pedidos de desinfectante (material), no son avería; van al reporte",
+   "quien": "Regla 24 (Gonzalo / Alejandro)",
+   "cuando": "2026-12-11T10:00",
+   "revive_si": "2026-12-31: si EP lo reclama"
+  },
+  {
+   "id": "r24-informe-mant-1112-1000",
+   "que": "Regla 24.2: el informe del mantenimiento de noviembre es administrativo; lo lleva Alejandro con Arturo (correo 11/12 08:08)",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Regla 24.2: el informe del mantenimiento de noviembre es administrativo; lo lleva Alejandro con Arturo (correo 11/12 08:08)",
+   "quien": "Regla 24 (Gonzalo / Alejandro)",
+   "cuando": "2026-12-11T10:00",
+   "revive_si": "2026-12-31: si Alejandro lo devuelve al SAT"
+  },
+  {
+   "id": "r24-video-codigos-1112-1000",
+   "que": "Regla 24.2: los códigos V2 ya funcionan (09/12); el vídeo prometido por Isaac va al reporte",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Regla 24.2: los códigos V2 ya funcionan (09/12); el vídeo prometido por Isaac va al reporte",
+   "quien": "Regla 24 (Gonzalo / Alejandro)",
+   "cuando": "2026-12-11T10:00",
+   "revive_si": "2026-12-15: si Isaac no lo ha mandado al volver"
   }
  ],
  "enlaces": [
