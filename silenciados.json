@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-10T20:14",
+ "actualizado": "2026-12-11T09:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22070,7 +22070,11 @@
    "porque": "Aceptado y se ha dado la orden de enviar al técnico",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-05T10:23",
-   "revive_si": "2026-12-11: si no consta la visita del 11/12"
+   "revive_si": "2026-12-11: si no consta la visita del 11/12",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "nota de Cristina el 10/12 (11:43) y EP confirma la intervención (10/12 10:10): nuevo silencio hasta el 14/12"
+   }
   },
   {
    "id": "8917-gonzalo-panel-0512-1021",
@@ -22134,7 +22138,11 @@
    "porque": "Esperando la entrada",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-08T18:37",
-   "revive_si": "2026-12-11: si sigue sin entrada"
+   "revive_si": "2026-12-11: si sigue sin entrada",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8754-gonzalo-panel-0812-1837",
@@ -22204,7 +22212,11 @@
    "porque": "Sin plan",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-08T18:43",
-   "revive_si": "2026-12-11: si sigue sin asignar ni plan"
+   "revive_si": "2026-12-11: si sigue sin asignar ni plan",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8547-gonzalo-panel-0812-1847",
@@ -22260,7 +22272,11 @@
    "porque": "Se pregunta si se puede recoger (también en el grupo de Elha, 08/12 19:11)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-08T19:12",
-   "revive_si": "2026-12-11: si sigue sin recogida"
+   "revive_si": "2026-12-11: si sigue sin recogida",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8867-gonzalo-panel-0812-1454",
@@ -22274,7 +22290,11 @@
    "porque": "Recogida pedida (CTT 0033260080539700028085)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-08T14:54",
-   "revive_si": "2026-12-11: si no ha llegado a taller"
+   "revive_si": "2026-12-11: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8637-elha-wapp-0712-1502",
@@ -22302,7 +22322,11 @@
    "porque": "Isaac mandó la etiqueta de recogida PRG261208742290 (Smart Duck, 07/12 16:05)",
    "quien": "Isaac (Smart Duck Technical Service)",
    "cuando": "2026-12-07T16:05",
-   "revive_si": "2026-12-11: si no ha llegado a taller"
+   "revive_si": "2026-12-11: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8787-gonzalo-panel-0912-1211",
@@ -22316,7 +22340,11 @@
    "porque": "Se va a enviar un equipo completo",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-09T12:11",
-   "revive_si": "2026-12-11: si no ha salido el equipo para Rennes"
+   "revive_si": "2026-12-11: si no ha salido el equipo para Rennes",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "la sustitución LEAS-8957 tiene etiqueta de DHL Parcel del 10/12: nuevo silencio"
+   }
   },
   {
    "id": "8166-borja-correo-0912-1159",
@@ -22386,7 +22414,11 @@
    "porque": "Isaac (vía panel 15:30 y WhatsApp 15:34): la sustitución sigue en Jaén porque dicen que quema y el vídeo muestra que depilan mal; informado Oliver. Elha dirá entre hoy y mañana dónde va el fijo (15:45)",
    "quien": "Isaac (vía panel / Incidencias Leaseir/Elha)",
    "cuando": "2026-12-09T15:30",
-   "revive_si": "2026-12-11: si Elha no ha dicho dónde va el equipo"
+   "revive_si": "2026-12-11: si Elha no ha dicho dónde va el equipo",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8828-cristina-nota-0912-1550",
@@ -22428,7 +22460,11 @@
    "porque": "Isaac (WhatsApp 17:18 y 18:08-18:09): el STOP 6 puede ser de las conexiones internas; pide probar el manípulo en otra consola y un vídeo de los ruidos",
    "quien": "Isaac (EPIL POINT LASER SUPPORT)",
    "cuando": "2026-12-09T18:09",
-   "revive_si": "2026-12-11: si sigue sin ticket y EP no ha mandado el vídeo"
+   "revive_si": "2026-12-11: si sigue sin ticket y EP no ha mandado el vídeo",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "ya tiene ticket: LEAS-8971 (manípulo 40635 de Prato, En cola taller; Fabio 10/12 16:29)"
+   }
   },
   {
    "id": "prato90821-isaac-0912-1811",
@@ -22460,7 +22496,11 @@
    "porque": "Isaac (WhatsApp 16:29-17:00): llamará a Granollers mañana sobre las 12:00 por el caliport y mandó la etiqueta de CTT para recoger en Santa Coloma",
    "quien": "Isaac (Sat Laser Factory)",
    "cuando": "2026-12-09T17:00",
-   "revive_si": "2026-12-11: si no consta la llamada ni la recogida"
+   "revive_si": "2026-12-11: si no consta la llamada ni la recogida",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "Isaac pidió la recogida de Granollers a MRW por correo el 10/12"
+   }
   },
   {
    "id": "8459-isaac-nota-0912-1651",
@@ -22614,7 +22654,11 @@
    "porque": "Gonzalo (vía panel, 19:37): Se pregunta, se ve algo raro con el contrato de mantenimiento",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:37",
-   "revive_si": "2026-12-10: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-10: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8753-gonzalo-panel-0912-1929",
@@ -22836,7 +22880,11 @@
    "porque": "Gonzalo (vía panel, 19:52): Se ha devuelto, tiene que llegar todavía ha salido hoy",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:52",
-   "revive_si": "2026-12-11: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-11: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8721-gonzalo-panel-0912-1952",
@@ -22878,7 +22926,11 @@
    "porque": "Gonzalo (vía panel, 19:03): Técnico se envia",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:03",
-   "revive_si": "2026-12-11: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-11: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8890-gonzalo-panel-0912-1904",
@@ -22892,7 +22944,11 @@
    "porque": "Gonzalo (vía panel, 19:04): Se recuerda a sincronis (correo «Any news?» 19:03)",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:04",
-   "revive_si": "2026-12-11: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-11: si no hay nota nueva de contenido",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "nota de contenido de Cristina el 10/12 (11:35) y respuesta de Sincronis por correo el 10/12"
+   }
   },
   {
    "id": "8891-gonzalo-panel-0912-1946",
@@ -22970,7 +23026,11 @@
    "porque": "Gonzalo (vía panel, 18:56): el punto va con LEAS-8941",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T18:56",
-   "revive_si": "2026-12-11: si LEAS-8941 sigue sin nota"
+   "revive_si": "2026-12-11: si LEAS-8941 sigue sin nota",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "valleaurelia-ticket-0912-1923",
@@ -22984,7 +23044,11 @@
    "porque": "Gonzalo (vía panel, 19:23): el punto va con LEAS-8949",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:23",
-   "revive_si": "2026-12-11: si LEAS-8949 sigue sin nota"
+   "revive_si": "2026-12-11: si LEAS-8949 sigue sin nota",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "nota de contenido de Cristina el 10/12 (11:45); EP (17:56): el mensajero recogió el manípulo en Pomezia para Aurelia"
+   }
   },
   {
    "id": "ideal-gonzalo-0912-1914",
@@ -22998,7 +23062,11 @@
    "porque": "Gonzalo (WhatsApp 19:14): las consolas 91110 y 90214 mejor verlas en taller; lo comenta mañana con el equipo",
    "quien": "Gonzalo (IDEAL LEASEIR)",
    "cuando": "2026-12-09T19:14",
-   "revive_si": "2026-12-11: si sigue sin ticket ni respuesta a Alessandra"
+   "revive_si": "2026-12-11: si sigue sin ticket ni respuesta a Alessandra",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "lecce-ep-0912-1942",
@@ -23040,7 +23108,11 @@
    "porque": "En asturias",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-10T09:50",
-   "revive_si": "2026-12-11: si no se ha hecho la entrada"
+   "revive_si": "2026-12-11: si no se ha hecho la entrada",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8757-gonzalo-panel-1012-0950",
@@ -23054,7 +23126,11 @@
    "porque": "En asturias",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-10T09:50",
-   "revive_si": "2026-12-11: si no se ha hecho la entrada"
+   "revive_si": "2026-12-11: si no se ha hecho la entrada",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8839-gonzalo-panel-1012-0950",
@@ -23068,7 +23144,11 @@
    "porque": "En reparto (CTT lo da por entregado en Gijón el 10/12)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-10T09:50",
-   "revive_si": "2026-12-11: si no se ha hecho la entrada"
+   "revive_si": "2026-12-11: si no se ha hecho la entrada",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "hecha la entrada: pasó a «Pendiente asignar técnico»"
+   }
   },
   {
    "id": "8102-gonzalo-panel-1012-0954",
@@ -23082,7 +23162,11 @@
    "porque": "ENVIO JUEVES",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-10T09:54",
-   "revive_si": "2026-12-11: si no consta entregado ni pedida la recogida de LEAS-8104"
+   "revive_si": "2026-12-11: si no consta entregado ni pedida la recogida de LEAS-8104",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8494-gonzalo-panel-1012-1126",
@@ -23208,7 +23292,11 @@
    "porque": "Nota de Cristina (11:15): se reclama a Carlos Mora; Mora (correo 09:04) prevé montar el umbilical esta tarde en Elha Girona",
    "quien": "Cristina (Jira) / Carlos Mora",
    "cuando": "2026-12-10T11:15",
-   "revive_si": "2026-12-11: si no consta la visita de Mora"
+   "revive_si": "2026-12-11: si no consta la visita de Mora",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "Mora mandó la hoja de asistencia el 10/12 (correo 17:47): el punto pasa a pedir que se apunte"
+   }
   },
   {
    "id": "8907-cristina-nota-1012-1134",
@@ -23250,7 +23338,11 @@
    "porque": "Isaac (10:38): «tenemos que enviarte otra» (la sustitución da error 3); Gonzalo (11:24): parece la pieza de mano",
    "quien": "Isaac / Gonzalo (LEASEIR SAT Clinica OTRO NIVEL)",
    "cuando": "2026-12-10T11:24",
-   "revive_si": "2026-12-11: si no consta enviada otra sustitución"
+   "revive_si": "2026-12-11: si no consta enviada otra sustitución",
+   "revivido": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "revive_si vencido hoy 11/12 sin el hecho que esperaba: el punto vuelve"
+   }
   },
   {
    "id": "8807-brull-wapp-1012-1231",
@@ -23348,7 +23440,11 @@
    "porque": "Isaac mandó a las 17:47 la etiqueta de recogida en Tiburtina del manípulo para Porte (Centri Unico Italia); Óscar 17:49 «Muchas gracias»",
    "quien": "Isaac",
    "cuando": "2026-12-10T17:47",
-   "revive_si": "2026-12-11 si el H00368 no ha salido de Tiburtina"
+   "revive_si": "2026-12-11 si el H00368 no ha salido de Tiburtina",
+   "caducado": {
+    "fecha": "2026-12-11T09:36",
+    "motivo": "Óscar (10/12 15:12-15:13): el mensajero pasó sin etiquetas y vuelve hoy 11/12: nuevo silencio"
+   }
   },
   {
    "id": "avanti-realejos-8975-1012-1810",
@@ -23419,6 +23515,48 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-10T19:21",
    "revive_si": "2026-12-15 si sigue sin finalizar"
+  },
+  {
+   "id": "8838-ep-visita-1112-0930",
+   "que": "EP (WhatsApp 10/12 10:10): el técnico de Taranto confirmó la intervención; nota de Cristina 10/12 11:43",
+   "ambito": {
+    "leas": "LEAS-8838",
+    "centro": "Epil Point Taranto",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "EP (WhatsApp 10/12 10:10): el técnico de Taranto confirmó la intervención; nota de Cristina 10/12 11:43",
+   "quien": "EP / Cristina",
+   "cuando": "2026-12-10T11:43",
+   "revive_si": "2026-12-14: si no consta la visita"
+  },
+  {
+   "id": "8787-sust-etiqueta-1112-0930",
+   "que": "La sustitución LEAS-8957 (C03175) tiene etiqueta de DHL Parcel del 10/12 en Asturias («grabado, sin recoger»)",
+   "ambito": {
+    "leas": "LEAS-8787",
+    "centro": "Smart Duck Rennes",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "La sustitución LEAS-8957 (C03175) tiene etiqueta de DHL Parcel del 10/12 en Asturias («grabado, sin recoger»)",
+   "quien": "MCP SAT estado_transportes",
+   "cuando": "2026-12-10T18:00",
+   "revive_si": "2026-12-14: si la sustitución no ha salido"
+  },
+  {
+   "id": "8921-mensajero-1112-0930",
+   "que": "Óscar (SAT Centri Unico, 10/12 15:12-15:13): el mensajero pasó sin etiquetas y vuelve hoy",
+   "ambito": {
+    "leas": "LEAS-8921",
+    "centro": "Centri Unico Tiburtina",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Óscar (SAT Centri Unico, 10/12 15:12-15:13): el mensajero pasó sin etiquetas y vuelve hoy",
+   "quien": "Óscar (Centri Unico)",
+   "cuando": "2026-12-10T15:13",
+   "revive_si": "2026-12-14: si el H00368 no ha salido de Tiburtina"
   }
  ],
  "enlaces": [
