@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-11T12:37",
+ "actualizado": "2026-12-11T12:40",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -23995,6 +23995,62 @@
    "quien": "Jira (Borja asignando, Taller 12:06)",
    "cuando": "2026-12-11T12:12",
    "revive_si": "2026-12-16: si sigue sin nota de contenido ni fecha"
+  },
+  {
+   "id": "zambrano-gonzalo-nota-1112-1055",
+   "que": "Gonzalo (nota del panel, 10:55): «lo abrirán ellos» (el LEAS)",
+   "ambito": {
+    "leas": "",
+    "centro": "Elha María Zambrano",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Gonzalo (nota del panel, 10:55): «lo abrirán ellos» (el LEAS)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T10:55",
+   "revive_si": "2026-12-16: si Elha no ha abierto el ticket"
+  },
+  {
+   "id": "reze-borja-noaplica-1112-1119",
+   "que": "Borja (no aplica, 11:19): «solucionado en el mismo chat sin necesidad de abrir caso»",
+   "ambito": {
+    "leas": "",
+    "centro": "Smart Duck Reze",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Borja (no aplica, 11:19): «solucionado en el mismo chat sin necesidad de abrir caso»",
+   "quien": "Borja",
+   "cuando": "2026-12-11T11:19",
+   "revive_si": "2026-12-31: si Reze vuelve a avisar"
+  },
+  {
+   "id": "miguelparra-borja-nota-1112-1124",
+   "que": "Borja (nota del panel, 11:24): «se mandan hoy dos unidades a falta de que nos digan dónde los pondrán»",
+   "ambito": {
+    "leas": "",
+    "centro": "Miguel Parra",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Borja (nota del panel, 11:24): «se mandan hoy dos unidades a falta de que nos digan dónde los pondrán»",
+   "quien": "Borja",
+   "cuando": "2026-12-11T11:24",
+   "revive_si": "2026-12-16: si no consta el envío"
+  },
+  {
+   "id": "arenella-cristina-nota-1112-1058",
+   "que": "Cristina (nota del panel, 10:58): «no tenemos previsión todavía»",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Arenella",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Cristina (nota del panel, 10:58): «no tenemos previsión todavía»",
+   "quien": "Cristina",
+   "cuando": "2026-12-11T10:58",
+   "revive_si": "2026-12-18: si sigue sin fecha"
   }
  ],
  "enlaces": [
