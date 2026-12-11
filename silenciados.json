@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-11T10:24",
+ "actualizado": "2026-12-11T12:37",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -23645,6 +23645,356 @@
    "quien": "Regla 24 (Gonzalo / Alejandro)",
    "cuando": "2026-12-11T10:00",
    "revive_si": "2026-12-15: si Isaac no lo ha mandado al volver"
+  },
+  {
+   "id": "deseja-resuelto-1112-1201",
+   "que": "Gonzalo (vía panel, 12:01): «ESTÁ RESUELTO»; LEAS-8946 resuelto",
+   "ambito": {
+    "leas": "LEAS-8946",
+    "centro": "Deseja",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Gonzalo (vía panel, 12:01): «ESTÁ RESUELTO»; LEAS-8946 resuelto",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T12:01",
+   "revive_si": "2026-12-31: si Deseja vuelve a preguntar por el diodo"
+  },
+  {
+   "id": "8935-gonzalo-panel-1112-1059",
+   "que": "Gonzalo (vía panel, 10:59): «Ya se pregunta»; Katy pidió la etiqueta (11:11) y Gonzalo contestó «okey» (12:22)",
+   "ambito": {
+    "leas": "LEAS-8935",
+    "centro": "Smart Duck Cannes",
+    "cliente": "",
+    "tipo": "wapp ruta"
+   },
+   "porque": "Gonzalo (vía panel, 10:59): «Ya se pregunta»; Katy pidió la etiqueta (11:11) y Gonzalo contestó «okey» (12:22)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T10:59",
+   "revive_si": "2026-12-15: si no consta la etiqueta de recogida"
+  },
+  {
+   "id": "8830-gonzalo-panel-1112-1100",
+   "que": "Gonzalo (vía panel, 11:00): «Se ha enviado la sust, y se está esperando»; DHL Parcel (10:42), llega el lunes",
+   "ambito": {
+    "leas": "LEAS-8830",
+    "centro": "Clinica Otro Nivel",
+    "cliente": "",
+    "tipo": "wapp ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:00): «Se ha enviado la sust, y se está esperando»; DHL Parcel (10:42), llega el lunes",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:00",
+   "revive_si": "2026-12-15: si la sustitución no ha llegado"
+  },
+  {
+   "id": "8585-borja-panel-1112-1227",
+   "que": "Borja (vía panel, 12:27): «apuntada»; DHL Express en tránsito en Gijón el 11/12",
+   "ambito": {
+    "leas": "LEAS-8585",
+    "centro": "Centro Unico Rende",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Borja (vía panel, 12:27): «apuntada»; DHL Express en tránsito en Gijón el 11/12",
+   "quien": "Borja",
+   "cuando": "2026-12-11T12:27",
+   "revive_si": "2026-12-15: si no ha llegado a taller"
+  },
+  {
+   "id": "8657-gonzalo-panel-1112-1205",
+   "que": "Gonzalo (vía panel, 12:05): «Se reclama la recogida a Elha y DHL»",
+   "ambito": {
+    "leas": "LEAS-8657",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 12:05): «Se reclama la recogida a Elha y DHL»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T12:05",
+   "revive_si": "2026-12-15: si sigue sin recoger"
+  },
+  {
+   "id": "8546-gonzalo-panel-1112-1124",
+   "que": "Gonzalo (vía panel, 11:24): «Sustitución enviada»; LEAS-8584 en «Equipo enviado» (CTT, 11:27)",
+   "ambito": {
+    "leas": "LEAS-8546",
+    "centro": "SinVello Alicante Gran Vía",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:24): «Sustitución enviada»; LEAS-8584 en «Equipo enviado» (CTT, 11:27)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:24",
+   "revive_si": "2026-12-16: si la sustitución no ha llegado o no se ha pedido la recogida"
+  },
+  {
+   "id": "8889-gonzalo-panel-1112-1139",
+   "que": "Gonzalo (vía panel, 11:39): «Tiene que llegar la sust a Cáceres»",
+   "ambito": {
+    "leas": "LEAS-8889",
+    "centro": "Belladonna Cáceres",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:39): «Tiene que llegar la sust a Cáceres»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:39",
+   "revive_si": "2026-12-15: si no se ha pedido la recogida"
+  },
+  {
+   "id": "8554-gonzalo-panel-1112-1107",
+   "que": "Gonzalo (vía panel, 11:07): «En reparto»",
+   "ambito": {
+    "leas": "LEAS-8554",
+    "centro": "SinVello Écija",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:07): «En reparto»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:07",
+   "revive_si": "2026-12-15: si el 30206 no ha llegado a taller"
+  },
+  {
+   "id": "8783-gonzalo-panel-1112-1105",
+   "que": "Gonzalo (vía panel, 11:05): «Pedida de nuevo la recogida»; en «Gestionado transporte» (11:14), DHL Parcel 11/12",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:05): «Pedida de nuevo la recogida»; en «Gestionado transporte» (11:14), DHL Parcel 11/12",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:05",
+   "revive_si": "2026-12-16: si no ha llegado a taller"
+  },
+  {
+   "id": "8906-gonzalo-panel-1112-1110",
+   "que": "Gonzalo (vía panel, 11:10): «Se recoge la pieza de mano»; CTT la recogió el 11/12",
+   "ambito": {
+    "leas": "LEAS-8906",
+    "centro": "SinVello Alcalá de Henares",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:10): «Se recoge la pieza de mano»; CTT la recogió el 11/12",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:10",
+   "revive_si": "2026-12-16: si no ha llegado a taller"
+  },
+  {
+   "id": "8803-gonzalo-panel-1112-1208",
+   "que": "Gonzalo (vía panel, 12:08): «Se reclama» a DHL",
+   "ambito": {
+    "leas": "LEAS-8803",
+    "centro": "Smart Duck Ferney-Voltaire",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 12:08): «Se reclama» a DHL",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T12:08",
+   "revive_si": "2026-12-15: si DHL sigue sin recogerlo"
+  },
+  {
+   "id": "8591-borja-panel-1112-1227",
+   "que": "Borja (vía panel, 12:27): «aclarado: la SUS21 funciona, devuelven la BSSUST007»",
+   "ambito": {
+    "leas": "LEAS-8591",
+    "centro": "Centro Unico Roma Est",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Borja (vía panel, 12:27): «aclarado: la SUS21 funciona, devuelven la BSSUST007»",
+   "quien": "Borja",
+   "cuando": "2026-12-11T12:27",
+   "revive_si": "2026-12-15: si no se ha hecho la entrada"
+  },
+  {
+   "id": "8796-gonzalo-panel-1112-1202",
+   "que": "Gonzalo (vía panel, 12:02): «Tiene que llegar» (el tracking es el mismo que LEAS-8757: va en ese punto)",
+   "ambito": {
+    "leas": "LEAS-8796",
+    "centro": "Elha Betanzos",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 12:02): «Tiene que llegar» (el tracking es el mismo que LEAS-8757: va en ese punto)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T12:02",
+   "revive_si": "2026-12-15: si no ha llegado"
+  },
+  {
+   "id": "8866-gonzalo-panel-1112-1118",
+   "que": "Gonzalo (vía panel, 11:18): «Reclamada a DHL»; Elha (10:40): «se puede recoger»",
+   "ambito": {
+    "leas": "LEAS-8866",
+    "centro": "Elha Reina María Mallorca",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:18): «Reclamada a DHL»; Elha (10:40): «se puede recoger»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:18",
+   "revive_si": "2026-12-15: si DHL sigue sin recogerlo"
+  },
+  {
+   "id": "8895-gonzalo-panel-1112-1138",
+   "que": "Gonzalo (vía panel, 11:38): «A la espera de sust»",
+   "ambito": {
+    "leas": "LEAS-8895",
+    "centro": "SinVello Fuengirola",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:38): «A la espera de sust»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:38",
+   "revive_si": "2026-12-18: si la sustitución LEAS-8951 sigue sin salir"
+  },
+  {
+   "id": "8615-gonzalo-panel-1112-1150",
+   "que": "Gonzalo (vía panel, 11:50): «A la espera de calidad»",
+   "ambito": {
+    "leas": "LEAS-8615",
+    "centro": "Smart Duck Caen",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "Gonzalo (vía panel, 11:50): «A la espera de calidad»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:50",
+   "revive_si": "2026-12-18: si calidad no ha contestado"
+  },
+  {
+   "id": "8814-gonzalo-panel-1112-1230",
+   "que": "Gonzalo (vía panel, 12:30): «Envío entregado el miércoles 9»",
+   "ambito": {
+    "leas": "LEAS-8814",
+    "centro": "Centro Unico Libia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 12:30): «Envío entregado el miércoles 9»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T12:30",
+   "revive_si": "2026-12-16: si no se ha pedido la recogida"
+  },
+  {
+   "id": "8941-gonzalo-panel-1112-1151",
+   "que": "Gonzalo (vía panel, 11:51): «Se recoge»; en «Gestionado transporte» con DHL Express (11:51)",
+   "ambito": {
+    "leas": "LEAS-8941",
+    "centro": "Centro Unico Bologna",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 11:51): «Se recoge»; en «Gestionado transporte» con DHL Express (11:51)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:51",
+   "revive_si": "2026-12-16: si no ha llegado a taller"
+  },
+  {
+   "id": "8187-gonzalo-panel-1112-1152",
+   "que": "Gonzalo (vía panel, 11:52): «En manos de Oliver»",
+   "ambito": {
+    "leas": "LEAS-8187",
+    "centro": "Elha Jaén",
+    "cliente": "",
+    "tipo": "prestamo"
+   },
+   "porque": "Gonzalo (vía panel, 11:52): «En manos de Oliver»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:52",
+   "revive_si": "2026-12-18: si no hay decisión apuntada"
+  },
+  {
+   "id": "8538-gonzalo-panel-1112-1158",
+   "que": "Gonzalo (vía panel, 11:58): «Esperando para enviarlas en grupo»",
+   "ambito": {
+    "leas": "LEAS-8538",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 11:58): «Esperando para enviarlas en grupo»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:58",
+   "revive_si": "2026-12-18: si no han salido"
+  },
+  {
+   "id": "7824-gonzalo-panel-1112-1158",
+   "que": "Gonzalo (vía panel, 11:58): «Dicen que tiene que grabar un vídeo» (Elha 11:55: la suya va mal)",
+   "ambito": {
+    "leas": "LEAS-7824",
+    "centro": "Elha Obispo",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 11:58): «Dicen que tiene que grabar un vídeo» (Elha 11:55: la suya va mal)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T11:58",
+   "revive_si": "2026-12-15: si no hay vídeo ni decisión"
+  },
+  {
+   "id": "7420-gonzalo-panel-1112-1229",
+   "que": "Gonzalo (vía panel, 12:29): «pdt de pago»",
+   "ambito": {
+    "leas": "LEAS-7420",
+    "centro": "Medical & Aesthetics Panamá",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 12:29): «pdt de pago»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T12:29",
+   "revive_si": "2026-12-18: si sigue sin pagar"
+  },
+  {
+   "id": "8802-cristina-nota-1112-1113",
+   "que": "Cristina (nota 11:13): la intervención es la semana que viene, entre el jueves y el viernes",
+   "ambito": {
+    "leas": "LEAS-8802",
+    "centro": "Elha Novara",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Cristina (nota 11:13): la intervención es la semana que viene, entre el jueves y el viernes",
+   "quien": "Cristina",
+   "cuando": "2026-12-11T11:13",
+   "revive_si": "2026-12-18: si no consta la visita"
+  },
+  {
+   "id": "4443-reabierto-1112-1043",
+   "que": "Reabierto a propósito: «Esperando inicio reparación» con Iván y nota de Borja (10:43)",
+   "ambito": {
+    "leas": "LEAS-4443",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "Reabierto a propósito: «Esperando inicio reparación» con Iván y nota de Borja (10:43)",
+   "quien": "Borja",
+   "cuando": "2026-12-11T10:43",
+   "revive_si": "2026-12-16: si sigue sin nota de contenido"
+  },
+  {
+   "id": "8517-asignado-1112-1212",
+   "que": "Asignado hoy a Jonathan y en «En cola taller» (12:12): ya tiene técnico",
+   "ambito": {
+    "leas": "LEAS-8517",
+    "centro": "Helena Cordero",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Asignado hoy a Jonathan y en «En cola taller» (12:12): ya tiene técnico",
+   "quien": "Jira (Borja asignando, Taller 12:06)",
+   "cuando": "2026-12-11T12:12",
+   "revive_si": "2026-12-16: si sigue sin nota de contenido ni fecha"
   }
  ],
  "enlaces": [
