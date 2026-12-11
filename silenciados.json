@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-11T12:40",
+ "actualizado": "2026-12-11T15:16",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24051,6 +24051,62 @@
    "quien": "Cristina",
    "cuando": "2026-12-11T10:58",
    "revive_si": "2026-12-18: si sigue sin fecha"
+  },
+  {
+   "id": "7923-cristina-noaplica-1112-1340",
+   "que": "Cristina (vía panel, 13:40): no aplica",
+   "ambito": {
+    "leas": "LEAS-7923",
+    "centro": "Clínica Tres Palacios",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Cristina (vía panel, 13:40): no aplica",
+   "quien": "Cristina",
+   "cuando": "2026-12-11T13:40",
+   "revive_si": "2026-12-18: si sigue sin fecha ni nota de contenido"
+  },
+  {
+   "id": "8548-cristina-panel-1112-1308",
+   "que": "Cristina (vía panel, 13:08): «Se reclamó el 10/12 a la espera de respuesta por parte del cliente»",
+   "ambito": {
+    "leas": "LEAS-8548",
+    "centro": "SinVello Torrejón de Ardoz",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "Cristina (vía panel, 13:08): «Se reclamó el 10/12 a la espera de respuesta por parte del cliente»",
+   "quien": "Cristina",
+   "cuando": "2026-12-11T13:08",
+   "revive_si": "2026-12-16: si el cliente sigue sin contestar al presupuesto"
+  },
+  {
+   "id": "7789-cristina-panel-1112-1307",
+   "que": "Cristina (vía panel, 13:07): «está en manos de David»",
+   "ambito": {
+    "leas": "LEAS-7789",
+    "centro": "Beleco FAN Mallorca",
+    "cliente": "",
+    "tipo": "presu"
+   },
+   "porque": "Cristina (vía panel, 13:07): «está en manos de David»",
+   "quien": "Cristina",
+   "cuando": "2026-12-11T13:07",
+   "revive_si": "2026-12-16: si no hay respuesta apuntada"
+  },
+  {
+   "id": "prato-cristina-nota-1112-1307",
+   "que": "Cristina (nota del panel, 13:07): «en gestión» (carcasa de la pantalla del láser 90821)",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Cristina (nota del panel, 13:07): «en gestión» (carcasa de la pantalla del láser 90821)",
+   "quien": "Cristina",
+   "cuando": "2026-12-11T13:07",
+   "revive_si": "2026-12-16: si EP vuelve a preguntar o no consta la pieza o la visita"
   }
  ],
  "enlaces": [
