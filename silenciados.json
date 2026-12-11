@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-11T16:15",
+ "actualizado": "2026-12-11T18:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24111,6 +24111,76 @@
    "quien": "Cristina",
    "cuando": "2026-12-11T13:07",
    "revive_si": "2026-12-16: si EP vuelve a preguntar o no consta la pieza o la visita"
+  },
+  {
+   "id": "laserfactory-evo-gonzalo-nota-1112-1632",
+   "que": "Gonzalo (nota del panel, 16:32): «Pendiente, no puedo decir mucho más» (instalación del EVO en Hospitalet y Terrassa)",
+   "ambito": {
+    "leas": "",
+    "centro": "Sat Laser Factory",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Gonzalo (nota del panel, 16:32): «Pendiente, no puedo decir mucho más» (instalación del EVO en Hospitalet y Terrassa)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T16:32",
+   "revive_si": "2026-12-18: si la instalación sigue sin constar hecha"
+  },
+  {
+   "id": "ideal-gonzalo-videollamada-1112-1621",
+   "que": "Gonzalo (WhatsApp IDEAL LEASEIR, 16:21): videollamada el lunes por la mañana para ver el termostato de las dos consolas; la clienta (16:22) da la hora",
+   "ambito": {
+    "leas": "",
+    "centro": "IDEAL LEASEIR",
+    "cliente": "",
+    "tipo": "wapp sin-ticket"
+   },
+   "porque": "Gonzalo (WhatsApp IDEAL LEASEIR, 16:21): videollamada el lunes por la mañana para ver el termostato de las dos consolas; la clienta (16:22) da la hora",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T16:21",
+   "revive_si": "2026-12-14: si no consta la videollamada o la clienta vuelve a preguntar"
+  },
+  {
+   "id": "messina-gonzalo-1112-1657",
+   "que": "Gonzalo (EPIL POINT LASER SUPPORT, 16:57): se mira un porte directo el lunes y se pide al técnico; EP (17:10) queda a la espera",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Messina",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Gonzalo (EPIL POINT LASER SUPPORT, 16:57): se mira un porte directo el lunes y se pide al técnico; EP (17:10) queda a la espera",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T16:57",
+   "revive_si": "2026-12-14: si el backup de Messina sigue sin salida"
+  },
+  {
+   "id": "portaromana-gonzalo-1112-1648",
+   "que": "Gonzalo (SAT Centri Unico, 16:48): «estoy con ellas, en cuanto me respondan lo solucionamos» (Caliport caducado)",
+   "ambito": {
+    "leas": "",
+    "centro": "Centri Unico Porta Romana",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Gonzalo (SAT Centri Unico, 16:48): «estoy con ellas, en cuanto me respondan lo solucionamos» (Caliport caducado)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T16:48",
+   "revive_si": "2026-12-14: si siguen paradas por el Caliport"
+  },
+  {
+   "id": "8921-lunes-1112-1653",
+   "que": "Óscar (SAT Centri Unico, 16:53): el H00368 se recogió en Tiburtina y no es exprés, se entrega el lunes; Gonzalo escribió al centro en privado (16:23)",
+   "ambito": {
+    "leas": "LEAS-8921",
+    "centro": "Centri Unico Porte dell'Adige",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Óscar (SAT Centri Unico, 16:53): el H00368 se recogió en Tiburtina y no es exprés, se entrega el lunes; Gonzalo escribió al centro en privado (16:23)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T16:53",
+   "revive_si": "2026-12-14: si el lunes no ha llegado"
   }
  ],
  "enlaces": [
