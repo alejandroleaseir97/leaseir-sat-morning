@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-11T18:15",
+ "actualizado": "2026-12-11T20:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24181,6 +24181,20 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-11T16:53",
    "revive_si": "2026-12-14: si el lunes no ha llegado"
+  },
+  {
+   "id": "euroma2-sust013-gonzalo-1112-1816",
+   "que": "Gonzalo (SRF unico italia, 18:16): se manda una sustitución del SRF cuerpo SUST013 que sale el lunes; ENVIOS 19:51 «Enviar a centro Unico Euroma 2 SUSTBS»; Euroma2 (19:44) «ok grazie»",
+   "ambito": {
+    "leas": "",
+    "centro": "Centro Unico Euroma2",
+    "cliente": "",
+    "tipo": "epil sin-ticket"
+   },
+   "porque": "Gonzalo (SRF unico italia, 18:16): se manda una sustitución del SRF cuerpo SUST013 que sale el lunes; ENVIOS 19:51 «Enviar a centro Unico Euroma 2 SUSTBS»; Euroma2 (19:44) «ok grazie»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-11T18:16",
+   "revive_si": "2026-12-15: si la sustitución no consta enviada"
   }
  ],
  "enlaces": [
