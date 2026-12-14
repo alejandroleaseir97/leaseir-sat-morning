@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-14T09:36",
+ "actualizado": "2026-12-14T12:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22862,7 +22862,11 @@
    "porque": "Gonzalo (vía panel, 19:41): En cola, ha llegado hoy",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:41",
-   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-14T12:36",
+    "motivo": "vence el 14/12 sin nota nueva; CTT marca incidencia en el reparto el 14/12"
+   }
   },
   {
    "id": "8102-gonzalo-panel-0912-1957",
@@ -23312,7 +23316,11 @@
    "porque": "Pasó a «Enviado a técnico externo» (11:15); Isaac pide la carcasa frontal en ENVIOS (11:14): gestionada",
    "quien": "Isaac",
    "cuando": "2026-12-10T11:15",
-   "revive_si": "2026-12-15: si no hay nota de la intervención"
+   "revive_si": "2026-12-15: si no hay nota de la intervención",
+   "revivido": {
+    "fecha": "2026-12-14T12:36",
+    "motivo": "hecho nuevo el 14/12: Mora fue a Joan Güell y la máquina está en Vic (centro mal en el ticket)"
+   }
   },
   {
    "id": "8893-cristina-nota-1012-1116",
@@ -24286,7 +24294,53 @@
    "porque": "Óscar (11/12 16:09): el H00368 se entrega el lunes 14/12; a las 9:30 aún no consta",
    "quien": "Óscar",
    "cuando": "2026-12-11T16:09",
-   "revive_si": "2026-12-15: si el H00368 no consta entregado"
+   "revive_si": "2026-12-15: si el H00368 no consta entregado",
+   "caducado": {
+    "fecha": "2026-12-14T12:36",
+    "motivo": "Porte dell'Adige recibió el manípulo el 14/12 (10:34) y Gonzalo dio el código (10:37-10:40)"
+   }
+  },
+  {
+   "id": "cassino-cristina-1412-1029",
+   "que": "Cristina contestó la duda del pedal (EPIL POINT LASER SUPPORT 14/12 10:29)",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Cassino",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Cristina contestó la duda del pedal (EPIL POINT LASER SUPPORT 14/12 10:29)",
+   "quien": "Cristina",
+   "cuando": "2026-12-14T10:29",
+   "revive_si": "2026-12-16: si EP vuelve a preguntar por el pedal de Cassino"
+  },
+  {
+   "id": "messina-cristina-1412-1029",
+   "que": "Cristina (14/12 10:29): la entrega de Messina se hace el martes 15",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Messina",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Cristina (14/12 10:29): la entrega de Messina se hace el martes 15",
+   "quien": "Cristina",
+   "cuando": "2026-12-14T10:29",
+   "revive_si": "2026-12-16: si no consta la entrega del 15/12"
+  },
+  {
+   "id": "orio-borja-1412-0958",
+   "que": "Borja (09:58): avisado el técnico; LEAS-8995 con Sincronis (correo 10:10)",
+   "ambito": {
+    "leas": "LEAS-8995",
+    "centro": "Centro Unico Orio",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Borja (09:58): avisado el técnico; LEAS-8995 con Sincronis (correo 10:10)",
+   "quien": "Borja",
+   "cuando": "2026-12-14T09:58",
+   "revive_si": "2026-12-16: si no consta la visita de Sincronis"
   }
  ],
  "enlaces": [
