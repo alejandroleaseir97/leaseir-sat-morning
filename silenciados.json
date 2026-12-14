@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-14T16:15",
+ "actualizado": "2026-12-14T18:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24513,6 +24513,104 @@
    "quien": "Borja",
    "cuando": "2026-12-14T16:07",
    "revive_si": "2026-12-17: si DHL sigue sin recoger"
+  },
+  {
+   "id": "ideal-gonzalo-1412-1732",
+   "que": "Gonzalo contestó (WhatsApp 14/12 17:32 y 17:45): sonda/termostato del 91110 y posible unidad de frío del 0369; pide fototipos y propone taller o técnico",
+   "ambito": {
+    "leas": "",
+    "centro": "IDEAL LEASEIR (91110, AHR 0369)",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo contestó (WhatsApp 14/12 17:32 y 17:45): sonda/termostato del 91110 y posible unidad de frío del 0369; pide fototipos y propone taller o técnico",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T17:32",
+   "revive_si": "2026-12-16: si la clienta contesta y no hay plan"
+  },
+  {
+   "id": "8753-etiquetas-gonzalo-1412-1712",
+   "que": "Gonzalo (vía panel 14/12 17:12): etiquetas enviadas para el movimiento; son consolas de Elha y no se meten en Jira",
+   "ambito": {
+    "leas": "LEAS-8753",
+    "centro": "Elha Juan de Austria",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel 14/12 17:12): etiquetas enviadas para el movimiento; son consolas de Elha y no se meten en Jira",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T17:12",
+   "revive_si": "2026-12-17: si sigue en «Pendiente recogida» sin recoger"
+  },
+  {
+   "id": "8231-maps-gonzalo-1412-1715",
+   "que": "Gonzalo (vía panel 14/12 17:15): la recogida de la sustitución no necesita link de ubicación",
+   "ambito": {
+    "leas": "LEAS-8231",
+    "centro": "SinVello Badajoz",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel 14/12 17:15): la recogida de la sustitución no necesita link de ubicación",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T17:15",
+   "revive_si": "2026-12-17: si sigue sin recoger"
+  },
+  {
+   "id": "8552-recogida-gonzalo-1412-1717",
+   "que": "Gonzalo (vía panel 14/12 17:17): recogida pedida hoy, aún no han pasado",
+   "ambito": {
+    "leas": "LEAS-8552",
+    "centro": "SinVello Valladolid",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel 14/12 17:17): recogida pedida hoy, aún no han pasado",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T17:17",
+   "revive_si": "2026-12-16: si sigue sin recoger"
+  },
+  {
+   "id": "8650-ssd-gonzalo-1412-1711",
+   "que": "Gonzalo (vía panel 14/12 17:11): enviados los SSD y la pieza de mano",
+   "ambito": {
+    "leas": "LEAS-8650",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel 14/12 17:11): enviados los SSD y la pieza de mano",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T17:11",
+   "revive_si": "2026-12-16: si sigue en «Devuelto a cliente» sin finalizar"
+  },
+  {
+   "id": "9001-sin-garantia-cristina-1412-1621",
+   "que": "Cristina (vía panel 14/12 16:21): sin garantía, lo gestionan ellos con Francesco",
+   "ambito": {
+    "leas": "LEAS-9001",
+    "centro": "Epil Point Roma Appia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Cristina (vía panel 14/12 16:21): sin garantía, lo gestionan ellos con Francesco",
+   "quien": "Cristina",
+   "cuando": "2026-12-14T16:21",
+   "revive_si": "2026-12-17: si EP vuelve a pedirlo a Leaseir"
+  },
+  {
+   "id": "messina-arturo-1412-1810",
+   "que": "EP insiste (17:29-18:10) en un manípulo de backup nuevo desde España; Gonzalo (17:54-18:11) responde y la recogida del roto es mañana; Arturo (18:09-18:10) pide mandarlo exprés desde España: decisión de Alejandro",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Messina",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "EP insiste (17:29-18:10) en un manípulo de backup nuevo desde España; Gonzalo (17:54-18:11) responde y la recogida del roto es mañana; Arturo (18:09-18:10) pide mandarlo exprés desde España: decisión de Alejandro",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T18:11",
+   "revive_si": "2026-12-15: si mañana no hay respuesta a EP"
   }
  ],
  "enlaces": [
