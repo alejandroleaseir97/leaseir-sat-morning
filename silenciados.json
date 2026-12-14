@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-14T15:16",
+ "actualizado": "2026-12-14T16:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24280,7 +24280,11 @@
    "porque": "Videollamada fijada hoy 14/12 a las 11:30 con Gonzalo (clienta 12/12 15:09; Borja 09:17 «a Gonzalo»)",
    "quien": "Borja",
    "cuando": "2026-12-14T09:17",
-   "revive_si": "2026-12-15: si no consta la videollamada o la clienta vuelve a preguntar"
+   "revive_si": "2026-12-15: si no consta la videollamada o la clienta vuelve a preguntar",
+   "revivido": {
+    "fecha": "2026-12-14T16:15",
+    "motivo": "la clienta vuelve a preguntar (15:20-15:21: qué botones; el 0369 se bloquea con 16/30) sin respuesta"
+   }
   },
   {
    "id": "8921-entrega-1412-0930",
@@ -24453,6 +24457,62 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-14T14:02",
    "revive_si": "2026-12-16: si no consta la visita en Vic"
+  },
+  {
+   "id": "smartduck-katy-borja-1412-1523",
+   "que": "Borja contestó a Katy punto por punto (WhatsApp 14/12 15:23) y mandó la etiqueta de Cannes (15:26)",
+   "ambito": {
+    "leas": "",
+    "centro": "Smart Duck (Bourgoin, Le Havre, Brest, Courbevoie, Cannes, Rennes)",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Borja contestó a Katy punto por punto (WhatsApp 14/12 15:23) y mandó la etiqueta de Cannes (15:26)",
+   "quien": "Borja",
+   "cuando": "2026-12-14T15:23",
+   "revive_si": "2026-12-16: si Katy vuelve a preguntar sin respuesta"
+  },
+  {
+   "id": "ep-manutenzione-codigo-1412-1605",
+   "que": "Cristina le dio los códigos (WhatsApp 14/12 16:05-16:08)",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point (Manutenzione)",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Cristina le dio los códigos (WhatsApp 14/12 16:05-16:08)",
+   "quien": "Cristina",
+   "cuando": "2026-12-14T16:05",
+   "revive_si": "2026-12-15: si vuelve a pedir código sin respuesta"
+  },
+  {
+   "id": "8984-sincronis-1412-1600",
+   "que": "Sincronis (correo 14/12 16:00): técnico en Pavia mañana 15/12 a las 14:30 (Orio 9:00, Piacenza 11:30)",
+   "ambito": {
+    "leas": "LEAS-8984",
+    "centro": "Epil Point Pavia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Sincronis (correo 14/12 16:00): técnico en Pavia mañana 15/12 a las 14:30 (Orio 9:00, Piacenza 11:30)",
+   "quien": "Sincronis",
+   "cuando": "2026-12-14T16:00",
+   "revive_si": "2026-12-16: si no consta la visita del 15/12"
+  },
+  {
+   "id": "romaest-fs00023-9010-1412-1607",
+   "que": "LEAS-9010 abierto (16:07) en «Gestionado transporte»; Borja mandó la etiqueta (SRF unico italia 15:58), DHL Express grabado",
+   "ambito": {
+    "leas": "LEAS-9010",
+    "centro": "Centri Unico Roma Est",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "LEAS-9010 abierto (16:07) en «Gestionado transporte»; Borja mandó la etiqueta (SRF unico italia 15:58), DHL Express grabado",
+   "quien": "Borja",
+   "cuando": "2026-12-14T16:07",
+   "revive_si": "2026-12-17: si DHL sigue sin recoger"
   }
  ],
  "enlaces": [
