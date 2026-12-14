@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-14T18:14",
+ "actualizado": "2026-12-14T20:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24611,6 +24611,146 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-14T18:11",
    "revive_si": "2026-12-15: si mañana no hay respuesta a EP"
+  },
+  {
+   "id": "8927-maps-gonzalo-1412-1834",
+   "que": "Gonzalo (vía panel 14/12 18:34): se ha puesto el link de ubicación",
+   "ambito": {
+    "leas": "LEAS-8927",
+    "centro": "Laser Factory",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel 14/12 18:34): se ha puesto el link de ubicación",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T18:34",
+   "revive_si": "2026-12-17: si sigue sin recoger"
+  },
+  {
+   "id": "8345-nuestro-gonzalo-1412-1835",
+   "que": "Gonzalo (vía panel 14/12 18:35): es nuestro, no corre prisa",
+   "ambito": {
+    "leas": "LEAS-8345",
+    "centro": "Leaseir SAT MHR91138",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel 14/12 18:35): es nuestro, no corre prisa",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T18:35",
+   "revive_si": "2026-12-21: si sigue sin fecha"
+  },
+  {
+   "id": "8916-innet-gonzalo-1412-1837",
+   "que": "Gonzalo (vía panel 14/12 18:37): se les recuerda a Innet; correo 18:44 con la carcasa a cambiar",
+   "ambito": {
+    "leas": "LEAS-8916",
+    "centro": "Dermasana Alonso Martínez",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Gonzalo (vía panel 14/12 18:37): se les recuerda a Innet; correo 18:44 con la carcasa a cambiar",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T18:37",
+   "revive_si": "2026-12-21: si Innet sigue sin fecha"
+  },
+  {
+   "id": "8857-borja-gonzalo-1412-1838",
+   "que": "Gonzalo (vía panel 14/12 18:38): se pregunta a Borja",
+   "ambito": {
+    "leas": "LEAS-8857",
+    "centro": "Elha Obispo",
+    "cliente": "",
+    "tipo": "medias"
+   },
+   "porque": "Gonzalo (vía panel 14/12 18:38): se pregunta a Borja",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T18:38",
+   "revive_si": "2026-12-16: si sigue sin nota de contenido"
+  },
+  {
+   "id": "8601-manana-gonzalo-1412-1838",
+   "que": "Gonzalo (vía panel 14/12 18:38): se habla mañana para ver cómo se gestiona",
+   "ambito": {
+    "leas": "LEAS-8601",
+    "centro": "L Medical (G-Point)",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "Gonzalo (vía panel 14/12 18:38): se habla mañana para ver cómo se gestiona",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T18:38",
+   "revive_si": "2026-12-16: si sigue sin plan"
+  },
+  {
+   "id": "8637-leon-gonzalo-1412-1900",
+   "que": "Gonzalo (vía panel 14/12 19:00): ha llegado a Elha León (traslado)",
+   "ambito": {
+    "leas": "LEAS-8637",
+    "centro": "Elha Jaén",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel 14/12 19:00): ha llegado a Elha León (traslado)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T19:00",
+   "revive_si": "2026-12-17: si sigue en «Gestionado transporte»"
+  },
+  {
+   "id": "8949-recogida-gonzalo-1412-1903",
+   "que": "Gonzalo (vía panel 14/12 19:03): ya está pedida la recogida",
+   "ambito": {
+    "leas": "LEAS-8949",
+    "centro": "Epil Point Valle Aurelia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel 14/12 19:03): ya está pedida la recogida",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T19:03",
+   "revive_si": "2026-12-16: si no se ha recogido"
+  },
+  {
+   "id": "7820-corpoderm-gonzalo-1412-1923",
+   "que": "Gonzalo (vía panel 14/12 19:23): dirección de Corpoderm (Texas) para mandar el material",
+   "ambito": {
+    "leas": "LEAS-7820",
+    "centro": "Juan Casasnovas Florida",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Gonzalo (vía panel 14/12 19:23): dirección de Corpoderm (Texas) para mandar el material",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T19:23",
+   "revive_si": "2026-12-21: si no consta el envío"
+  },
+  {
+   "id": "messina-hp-espana-1412-1815",
+   "que": "Arturo y Gonzalo (WhatsApp 14/12 18:15-18:21) se comprometen a mandar mañana desde España un manípulo LM dual exprés compatible con la SUSTMHR009, con tracking",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Messina",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Arturo y Gonzalo (WhatsApp 14/12 18:15-18:21) se comprometen a mandar mañana desde España un manípulo LM dual exprés compatible con la SUSTMHR009, con tracking",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T18:15",
+   "revive_si": "2026-12-15: si mañana no sale o no se da el tracking"
+  },
+  {
+   "id": "elha-santboi-recogida-1412-1919",
+   "que": "Elha (19:07) confirma y Gonzalo (19:19) pide la recogida tras la entrega CTT en dirección equivocada",
+   "ambito": {
+    "leas": "",
+    "centro": "Elha Sant Boi (Eusebi Güell)",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Elha (19:07) confirma y Gonzalo (19:19) pide la recogida tras la entrega CTT en dirección equivocada",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-14T19:19",
+   "revive_si": "2026-12-16: si no se ha recogido"
   }
  ],
  "enlaces": [
