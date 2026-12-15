@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-14T20:14",
+ "actualizado": "2026-12-15T22:37",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22132,7 +22132,11 @@
    "porque": "Esperandi aprobación presupuestp",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-08T18:37",
-   "revive_si": "2026-12-14: si sigue sin aprobación ni nota nueva"
+   "revive_si": "2026-12-14: si sigue sin aprobación ni nota nueva",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "revive_si 14/12 vencido sin aprobación ni nota nueva"
+   }
   },
   {
    "id": "8591-gonzalo-panel-0812-1837",
@@ -22384,7 +22388,11 @@
    "porque": "Isaac mandó la etiqueta de recogida (svhortaleza.pdf, INCIDENCIAS (FOTOS Y VIDEOS), 11:04)",
    "quien": "Isaac (INCIDENCIAS (FOTOS Y VIDEOS))",
    "cuando": "2026-12-09T11:04",
-   "revive_si": "2026-12-11: si no ha llegado a taller"
+   "revive_si": "2026-12-11: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "revive_si 11/12 vencido"
+   }
   },
   {
    "id": "tegemed-3354-gonzalo-tg-0912-1234",
@@ -23274,7 +23282,11 @@
    "porque": "Nota de Gonzalo (11:39): «Recogida pedida» (DHL Express grabado en Verona el 10/12)",
    "quien": "Gonzalo (Jira)",
    "cuando": "2026-12-10T11:39",
-   "revive_si": "2026-12-14: si no consta recogido"
+   "revive_si": "2026-12-14: si no consta recogido",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "revive_si 14/12 vencido: sigue sin recoger"
+   }
   },
   {
    "id": "8398-ep-espera-1012-1154",
@@ -23454,7 +23466,11 @@
    "porque": "Gonzalo (vía panel, 14:09): «Van los técnicos se le ha dicho» (la franquiciada no deja llevarse su equipo; visita de LEAS-8959)",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-10T14:09",
-   "revive_si": "2026-12-15: si no consta la visita ni decidida la recogida"
+   "revive_si": "2026-12-15: si no consta la visita ni decidida la recogida",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "hecho nuevo 15/12 18:25: sustitución completa LEAS-9042"
+   }
   },
   {
    "id": "8675-gonzalo-envios-1012-1501",
@@ -23528,7 +23544,11 @@
    "porque": "Gonzalo (vía panel, 19:21): «En cola»",
    "quien": "Gonzalo",
    "cuando": "2026-12-10T19:21",
-   "revive_si": "2026-12-15 si sigue sin técnico"
+   "revive_si": "2026-12-15 si sigue sin técnico",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "revive_si 15/12: sigue sin técnico"
+   }
   },
   {
    "id": "8727-encola-gonzalo-1012-2010",
@@ -23598,7 +23618,11 @@
    "porque": "La sustitución LEAS-8957 (C03175) tiene etiqueta de DHL Parcel del 10/12 en Asturias («grabado, sin recoger»)",
    "quien": "MCP SAT estado_transportes",
    "cuando": "2026-12-10T18:00",
-   "revive_si": "2026-12-14: si la sustitución no ha salido"
+   "revive_si": "2026-12-14: si la sustitución no ha salido",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "revive_si 14/12 vencido: sigue en recogida"
+   }
   },
   {
    "id": "8921-mensajero-1112-0930",
@@ -24414,7 +24438,11 @@
    "porque": "Borja (vía panel, 14:59): consultado con Elha por qué DHL anuló la recogida (WhatsApp 14:57)",
    "quien": "Borja",
    "cuando": "2026-12-14T14:59",
-   "revive_si": "2026-12-16: si sigue sin nueva recogida"
+   "revive_si": "2026-12-16: si sigue sin nueva recogida",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "hecho nuevo 15/12 19:56: Elha dice que siguen sin recogerse"
+   }
   },
   {
    "id": "portaromana-1412-1440",
@@ -24596,7 +24624,11 @@
    "porque": "Cristina (vía panel 14/12 16:21): sin garantía, lo gestionan ellos con Francesco",
    "quien": "Cristina",
    "cuando": "2026-12-14T16:21",
-   "revive_si": "2026-12-17: si EP vuelve a pedirlo a Leaseir"
+   "revive_si": "2026-12-17: si EP vuelve a pedirlo a Leaseir",
+   "revivido": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "hecho nuevo 15/12 15:41-15:52: EP pide que lo haga Leaseir con presupuesto (Francesco no va)"
+   }
   },
   {
    "id": "messina-arturo-1412-1810",
@@ -24736,7 +24768,11 @@
    "porque": "Arturo y Gonzalo (WhatsApp 14/12 18:15-18:21) se comprometen a mandar mañana desde España un manípulo LM dual exprés compatible con la SUSTMHR009, con tracking",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T18:15",
-   "revive_si": "2026-12-15: si mañana no sale o no se da el tracking"
+   "revive_si": "2026-12-15: si mañana no sale o no se da el tracking",
+   "caducado": {
+    "fecha": "2026-12-15T22:37",
+    "motivo": "SUSTDUAL022 salió por DHL Express el 15/12 (ENVIOS 14:06)"
+   }
   },
   {
    "id": "elha-santboi-recogida-1412-1919",
@@ -24751,6 +24787,34 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-14T19:19",
    "revive_si": "2026-12-16: si no se ha recogido"
+  },
+  {
+   "id": "oscar-c00677-borja-1512-1154",
+   "que": "Borja (Telegram 15/12 11:54): el C00677/H00282 salió ayer reparado de taller",
+   "ambito": {
+    "leas": "",
+    "centro": "SAT Centri Unico · Óscar (Roma)",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Borja (Telegram 15/12 11:54): el C00677/H00282 salió ayer reparado de taller",
+   "quien": "Borja",
+   "cuando": "2026-12-15T11:54",
+   "revive_si": "2026-12-17: si Óscar vuelve a preguntar sin respuesta"
+  },
+  {
+   "id": "8721-reparacion-ernesto-1512-1209",
+   "que": "Ernesto (Jira 15/12 12:09): vuelve a reparación, umbilical rajado en el casquillo",
+   "ambito": {
+    "leas": "LEAS-8721",
+    "centro": "Daniel Jaramillo",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Ernesto (Jira 15/12 12:09): vuelve a reparación, umbilical rajado en el casquillo",
+   "quien": "Ernesto",
+   "cuando": "2026-12-15T12:09",
+   "revive_si": "2026-12-18: si sigue sin nota"
   }
  ],
  "enlaces": [
