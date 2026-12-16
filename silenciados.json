@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T09:36",
+ "actualizado": "2026-12-16T12:40",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25051,6 +25051,188 @@
    "quien": "Ernesto",
    "cuando": "2026-12-15T12:09",
    "revive_si": "2026-12-18: si sigue sin nota"
+  },
+  {
+   "id": "joulemex-gonzalo-1612-0956",
+   "que": "Gonzalo (panel 09:56): «Lo envían ellos si quieren, no vuelvas a preguntar esto a menos que lo mencionen»",
+   "ambito": {
+    "leas": "",
+    "centro": "SAT Joule Mex",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 09:56): «Lo envían ellos si quieren, no vuelvas a preguntar esto a menos que lo mencionen»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T09:56",
+   "revive_si": "si Joule Mex vuelve a mencionarlo"
+  },
+  {
+   "id": "zurimed-gonzalo-1612-0955",
+   "que": "Gonzalo (panel 09:55): «No han enviado foto, a la espera»",
+   "ambito": {
+    "leas": "",
+    "centro": "Zurimed Parque Principado",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 09:55): «No han enviado foto, a la espera»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T09:55",
+   "revive_si": "2026-12-18: si siguen sin foto ni plan"
+  },
+  {
+   "id": "8977-gonzalo-1612-1005",
+   "que": "Gonzalo (Jira 10:05): «Caja en tránsito»",
+   "ambito": {
+    "leas": "LEAS-8977",
+    "centro": "Elha Vic",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:05): «Caja en tránsito»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:05",
+   "revive_si": "2026-12-18: si sigue sin recoger"
+  },
+  {
+   "id": "9014-gonzalo-1612-1032",
+   "que": "Gonzalo (Jira 10:32): «Tiene que llegar»",
+   "ambito": {
+    "leas": "LEAS-9014",
+    "centro": "Centros Unico Euroma2",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:32): «Tiene que llegar»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:32",
+   "revive_si": "2026-12-18: si sigue sin recoger"
+  },
+  {
+   "id": "9019-gonzalo-1612-1004",
+   "que": "Gonzalo (Jira 10:04): «Gestionado transporte» (DHL Express en tránsito, entrega 21/12)",
+   "ambito": {
+    "leas": "LEAS-9019",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:04): «Gestionado transporte» (DHL Express en tránsito, entrega 21/12)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:04",
+   "revive_si": "2026-12-22: si no ha llegado"
+  },
+  {
+   "id": "8866-gonzalo-1612-1015",
+   "que": "Gonzalo (Jira 10:15): «En tránsito»",
+   "ambito": {
+    "leas": "LEAS-8866",
+    "centro": "Elha Reina María Mallorca",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:15): «En tránsito»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:15",
+   "revive_si": "2026-12-17: si no ha llegado"
+  },
+  {
+   "id": "8979-gonzalo-1612-1011",
+   "que": "Gonzalo (Jira 10:11): «Se pidió ayer tienen que recoger hoy»",
+   "ambito": {
+    "leas": "LEAS-8979",
+    "centro": "Elha Pintor Gisbert",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:11): «Se pidió ayer tienen que recoger hoy»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:11",
+   "revive_si": "2026-12-17: si no consta recogido"
+  },
+  {
+   "id": "8554-gonzalo-1612-1041",
+   "que": "Gonzalo (Jira 10:41): «Se ha reclamado»",
+   "ambito": {
+    "leas": "LEAS-8554",
+    "centro": "SinVello Écija",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:41): «Se ha reclamado»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:41",
+   "revive_si": "2026-12-18: si sigue sin entrada"
+  },
+  {
+   "id": "8895-gonzalo-1612-1025",
+   "que": "Gonzalo (Jira 10:25): «Se entrega hoy que no significa que esté entregado»",
+   "ambito": {
+    "leas": "LEAS-8895",
+    "centro": "SinVello Fuengirola",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:25): «Se entrega hoy que no significa que esté entregado»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:25",
+   "revive_si": "2026-12-17: si sigue sin recogida pedida"
+  },
+  {
+   "id": "8796-gonzalo-1612-1011",
+   "que": "Gonzalo (Jira 10:11): «Se ha enviado la consola de vuelta para recoger la suya»",
+   "ambito": {
+    "leas": "LEAS-8796",
+    "centro": "Elha Betanzos",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Jira 10:11): «Se ha enviado la consola de vuelta para recoger la suya»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T10:11",
+   "revive_si": "2026-12-18: si sigue sin entrada"
+  },
+  {
+   "id": "9001-cristina-1612-1229",
+   "que": "Cristina (Jira 12:29): «Finalmente realizamos la intervención nosotros, se les va a pasar presupuesto»",
+   "ambito": {
+    "leas": "LEAS-9001",
+    "centro": "Epil Point Roma Appia",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Cristina (Jira 12:29): «Finalmente realizamos la intervención nosotros, se les va a pasar presupuesto»",
+   "quien": "Cristina",
+   "cuando": "2026-12-16T12:29",
+   "revive_si": "2026-12-18: si no consta el presupuesto enviado"
+  },
+  {
+   "id": "lucca-gonzalo-1612-1206",
+   "que": "resuelto por videollamada de Gonzalo (12:06): interlock, operativo",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Lucca",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "resuelto por videollamada de Gonzalo (12:06): interlock, operativo",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T12:06",
+   "revive_si": "si EP vuelve a avisar de Lucca"
+  },
+  {
+   "id": "8949-transito-1612-1240",
+   "que": "DHL Express en tránsito en Milán sin incidencia, entrega prevista 17/12 (MCP 12:3x)",
+   "ambito": {
+    "leas": "LEAS-8949",
+    "centro": "Epil Point Valle Aurelia",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Express en tránsito en Milán sin incidencia, entrega prevista 17/12 (MCP 12:3x)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T12:40",
+   "revive_si": "2026-12-17: si no se ha entregado"
   }
  ],
  "enlaces": [
