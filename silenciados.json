@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-15T22:37",
+ "actualizado": "2026-12-16T09:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22210,7 +22210,11 @@
    "porque": "Es nuestro, no corre prisa",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-08T18:38",
-   "revive_si": "2026-12-16: si sigue sin técnico"
+   "revive_si": "2026-12-16: si sigue sin técnico",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: sigue sin técnico"
+   }
   },
   {
    "id": "8601-gonzalo-panel-0812-1843",
@@ -22452,7 +22456,11 @@
    "porque": "Cristina: «Reclamamos la asistencia técnica ya que no nos han dicho cuándo podrán ir» (nota 15:50)",
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-09T15:50",
-   "revive_si": "2026-12-16: si Sincronis sigue sin fecha"
+   "revive_si": "2026-12-16: si Sincronis sigue sin fecha",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "Sincronis intervino el 15/12 (nota de Cristina)"
+   }
   },
   {
    "id": "8838-cristina-nota-0912-1551",
@@ -22466,7 +22474,11 @@
    "porque": "Cristina: «Reclamamos la asistencia técnica ya que no nos han dicho cuándo podrán ir» (nota 15:51)",
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-09T15:51",
-   "revive_si": "2026-12-16: si Sincronis sigue sin fecha"
+   "revive_si": "2026-12-16: si Sincronis sigue sin fecha",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "intervención el 15/12 (nota de Cristina)"
+   }
   },
   {
    "id": "prato91351-isaac-0912-1809",
@@ -22534,7 +22546,11 @@
    "porque": "Isaac (nota 16:51): «nos pide cambiar el sensor del TIP»",
    "quien": "Isaac (Jira)",
    "cuando": "2026-12-09T16:51",
-   "revive_si": "2026-12-16: si sigue sin presupuesto"
+   "revive_si": "2026-12-16: si sigue sin presupuesto",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "pasó a «Devuelto a cliente»"
+   }
   },
   {
    "id": "8554-gonzalo-panel-0912-1931",
@@ -23136,7 +23152,11 @@
    "porque": "EP (WhatsApp 19:42): no hay ninguna avería de láser abierta en Lecce; los episodios de interlock de octubre se cerraron",
    "quien": "Fabio Formisano (EPIL POINT LASER SUPPORT)",
    "cuando": "2026-12-09T19:42",
-   "revive_si": "2026-12-16: si EP vuelve a avisar de Lecce"
+   "revive_si": "2026-12-16: si EP vuelve a avisar de Lecce",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "EP no ha vuelto a avisar de Lecce"
+   }
   },
   {
    "id": "8891-elha-recogida-1012-0923",
@@ -23254,7 +23274,11 @@
    "porque": "Nota de Cristina (11:17): «Nos informan que se asistirá el Lunes 14 de diciembre»",
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-10T11:17",
-   "revive_si": "2026-12-15: si no consta la visita del 14/12"
+   "revive_si": "2026-12-15: si no consta la visita del 14/12",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8917-cristina-nota-1012-1137",
@@ -23268,7 +23292,11 @@
    "porque": "Nota de Cristina (11:37): «Intervención programada para el lunes 14 por la mañana»",
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-10T11:37",
-   "revive_si": "2026-12-15: si no consta la visita del 14/12"
+   "revive_si": "2026-12-15: si no consta la visita del 14/12",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "Sincronis mandó el parte el 15/12"
+   }
   },
   {
    "id": "8920-gonzalo-nota-1012-1139",
@@ -23314,7 +23342,11 @@
    "porque": "Nota de Cristina (11:32): se escribe a Innet para que diga cuándo interviene (10144 al 14/12)",
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-10T11:32",
-   "revive_si": "2026-12-15: si Innet no ha dado fecha"
+   "revive_si": "2026-12-15: si Innet no ha dado fecha",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8898-isaac-exec-1012-1115",
@@ -23378,7 +23410,11 @@
    "porque": "Nota de Cristina (11:34): se escribe a Innet para que diga cuándo interviene",
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-10T11:34",
-   "revive_si": "2026-12-15: si Innet no ha dado fecha"
+   "revive_si": "2026-12-15: si Innet no ha dado fecha",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "8862-cristina-nota-1012-1059",
@@ -23392,7 +23428,11 @@
    "porque": "Nota de Cristina (10:59): GEE no tiene técnico en la zona, se pasa a Elitio (Criselisoft); ya en «Enviado a técnico externo»",
    "quien": "Cristina (Jira)",
    "cuando": "2026-12-10T10:59",
-   "revive_si": "2026-12-15: si no hay fecha de visita"
+   "revive_si": "2026-12-15: si no hay fecha de visita",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "ticket cerrado"
+   }
   },
   {
    "id": "otronivel-isaac-wapp-1012-1038",
@@ -23484,7 +23524,11 @@
    "porque": "Gonzalo (ENVIOS SAT LEASEIR, 15:01): «ELHA INTERVENCIÓN ELHA SANT BOI LEAS-8675 MHR90431 x1 SSD+ CONTROL»",
    "quien": "Gonzalo (ENVIOS)",
    "cuando": "2026-12-10T15:01",
-   "revive_si": "2026-12-15: si no consta la intervención"
+   "revive_si": "2026-12-15: si no consta la intervención",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "Cristina 15/12 sigue con el material (vigente en su ticket)"
+   }
   },
   {
    "id": "laserfactory-caliport-isaac-1012-1301",
@@ -23530,7 +23574,11 @@
    "porque": "Abierto LEAS-8975; Isaac avisó al técnico GEE por correo (17:14) y al grupo (17:03: «os llamará él para la cita»)",
    "quien": "Isaac",
    "cuando": "2026-12-10T17:14",
-   "revive_si": "2026-12-15 si no hay fecha del técnico"
+   "revive_si": "2026-12-15 si no hay fecha del técnico",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "Cristina reclamó a GEE el 15/12 (16:21)"
+   }
   },
   {
    "id": "8641-encola-gonzalo-1012-2010",
@@ -23562,7 +23610,11 @@
    "porque": "Gonzalo (vía panel, 19:21): «En cola»",
    "quien": "Gonzalo",
    "cuando": "2026-12-10T19:21",
-   "revive_si": "2026-12-15 si sigue sin técnico"
+   "revive_si": "2026-12-15 si sigue sin técnico",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "devuelto, CTT en tránsito"
+   }
   },
   {
    "id": "8643-vistobueno-gonzalo-1012-2010",
@@ -23576,7 +23628,11 @@
    "porque": "Gonzalo (vía panel, 19:22): «Esperando visto bueno»",
    "quien": "Gonzalo",
    "cuando": "2026-12-10T19:22",
-   "revive_si": "2026-12-15 si sigue sin finalizar"
+   "revive_si": "2026-12-15 si sigue sin finalizar",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: sigue sin finalizar"
+   }
   },
   {
    "id": "8903-encola-gonzalo-1012-2010",
@@ -23590,7 +23646,11 @@
    "porque": "Gonzalo (vía panel, 19:21): «En cola»",
    "quien": "Gonzalo",
    "cuando": "2026-12-10T19:21",
-   "revive_si": "2026-12-15 si sigue sin finalizar"
+   "revive_si": "2026-12-15 si sigue sin finalizar",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: sigue sin finalizar"
+   }
   },
   {
    "id": "8838-ep-visita-1112-0930",
@@ -23724,7 +23784,11 @@
    "porque": "Regla 24.2: los códigos V2 ya funcionan (09/12); el vídeo prometido por Isaac va al reporte",
    "quien": "Regla 24 (Gonzalo / Alejandro)",
    "cuando": "2026-12-11T10:00",
-   "revive_si": "2026-12-15: si Isaac no lo ha mandado al volver"
+   "revive_si": "2026-12-15: si Isaac no lo ha mandado al volver",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "regla 24.2: no es del SAT"
+   }
   },
   {
    "id": "deseja-resuelto-1112-1201",
@@ -23752,7 +23816,11 @@
    "porque": "Gonzalo (vía panel, 10:59): «Ya se pregunta»; Katy pidió la etiqueta (11:11) y Gonzalo contestó «okey» (12:22)",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T10:59",
-   "revive_si": "2026-12-15: si no consta la etiqueta de recogida"
+   "revive_si": "2026-12-15: si no consta la etiqueta de recogida",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: sin etiqueta de recogida en el ticket"
+   }
   },
   {
    "id": "8830-gonzalo-panel-1112-1100",
@@ -23766,7 +23834,11 @@
    "porque": "Gonzalo (vía panel, 11:00): «Se ha enviado la sust, y se está esperando»; DHL Parcel (10:42), llega el lunes",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:00",
-   "revive_si": "2026-12-15: si la sustitución no ha llegado"
+   "revive_si": "2026-12-15: si la sustitución no ha llegado",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12 (punto de maps)"
+   }
   },
   {
    "id": "8585-borja-panel-1112-1227",
@@ -23780,7 +23852,11 @@
    "porque": "Borja (vía panel, 12:27): «apuntada»; DHL Express en tránsito en Gijón el 11/12",
    "quien": "Borja",
    "cuando": "2026-12-11T12:27",
-   "revive_si": "2026-12-15: si no ha llegado a taller"
+   "revive_si": "2026-12-15: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: entregado en Gijón el 11/12 y sin entrada"
+   }
   },
   {
    "id": "8657-gonzalo-panel-1112-1205",
@@ -23794,7 +23870,11 @@
    "porque": "Gonzalo (vía panel, 12:05): «Se reclama la recogida a Elha y DHL»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T12:05",
-   "revive_si": "2026-12-15: si sigue sin recoger"
+   "revive_si": "2026-12-15: si sigue sin recoger",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: sigue sin recoger (recogida anulada, punto con LEAS-8891)"
+   }
   },
   {
    "id": "8546-gonzalo-panel-1112-1124",
@@ -23808,7 +23888,11 @@
    "porque": "Gonzalo (vía panel, 11:24): «Sustitución enviada»; LEAS-8584 en «Equipo enviado» (CTT, 11:27)",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:24",
-   "revive_si": "2026-12-16: si la sustitución no ha llegado o no se ha pedido la recogida"
+   "revive_si": "2026-12-16: si la sustitución no ha llegado o no se ha pedido la recogida",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: la sustitución sigue en «Solicitado» (CTT incidencia 11/12) y no se ha pedido la recogida"
+   }
   },
   {
    "id": "8889-gonzalo-panel-1112-1139",
@@ -23822,7 +23906,11 @@
    "porque": "Gonzalo (vía panel, 11:39): «Tiene que llegar la sust a Cáceres»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:39",
-   "revive_si": "2026-12-15: si no se ha pedido la recogida"
+   "revive_si": "2026-12-15: si no se ha pedido la recogida",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: sustitución entregada el 11/12 y recogida sin pedir"
+   }
   },
   {
    "id": "8554-gonzalo-panel-1112-1107",
@@ -23836,7 +23924,11 @@
    "porque": "Gonzalo (vía panel, 11:07): «En reparto»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:07",
-   "revive_si": "2026-12-15: si el 30206 no ha llegado a taller"
+   "revive_si": "2026-12-15: si el 30206 no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: entregado en Gijón el 30/11 y sin entrada"
+   }
   },
   {
    "id": "8783-gonzalo-panel-1112-1105",
@@ -23850,7 +23942,11 @@
    "porque": "Gonzalo (vía panel, 11:05): «Pedida de nuevo la recogida»; en «Gestionado transporte» (11:14), DHL Parcel 11/12",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:05",
-   "revive_si": "2026-12-16: si no ha llegado a taller"
+   "revive_si": "2026-12-16: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: no ha llegado a taller (recogido en Cádiz el 15/12)"
+   }
   },
   {
    "id": "8906-gonzalo-panel-1112-1110",
@@ -23864,7 +23960,11 @@
    "porque": "Gonzalo (vía panel, 11:10): «Se recoge la pieza de mano»; CTT la recogió el 11/12",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:10",
-   "revive_si": "2026-12-16: si no ha llegado a taller"
+   "revive_si": "2026-12-16: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: entregado en Gijón el 14/12 y sin entrada"
+   }
   },
   {
    "id": "8803-gonzalo-panel-1112-1208",
@@ -23878,7 +23978,11 @@
    "porque": "Gonzalo (vía panel, 12:08): «Se reclama» a DHL",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T12:08",
-   "revive_si": "2026-12-15: si DHL sigue sin recogerlo"
+   "revive_si": "2026-12-15: si DHL sigue sin recogerlo",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "llegó a taller (Ernesto 14/12)"
+   }
   },
   {
    "id": "8591-borja-panel-1112-1227",
@@ -23892,7 +23996,11 @@
    "porque": "Borja (vía panel, 12:27): «aclarado: la SUS21 funciona, devuelven la BSSUST007»",
    "quien": "Borja",
    "cuando": "2026-12-11T12:27",
-   "revive_si": "2026-12-15: si no se ha hecho la entrada"
+   "revive_si": "2026-12-15: si no se ha hecho la entrada",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: entregado en Gijón el 01/12 y sin entrada"
+   }
   },
   {
    "id": "8796-gonzalo-panel-1112-1202",
@@ -23906,7 +24014,11 @@
    "porque": "Gonzalo (vía panel, 12:02): «Tiene que llegar» (el tracking es el mismo que LEAS-8757: va en ese punto)",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T12:02",
-   "revive_si": "2026-12-15: si no ha llegado"
+   "revive_si": "2026-12-15: si no ha llegado",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: DHL entregado el 10/12 y sin entrada"
+   }
   },
   {
    "id": "8866-gonzalo-panel-1112-1118",
@@ -23920,7 +24032,11 @@
    "porque": "Gonzalo (vía panel, 11:18): «Reclamada a DHL»; Elha (10:40): «se puede recoger»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:18",
-   "revive_si": "2026-12-15: si DHL sigue sin recogerlo"
+   "revive_si": "2026-12-15: si DHL sigue sin recogerlo",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 15/12: recogido el 09/12, en tránsito el 16/12, sin entrada"
+   }
   },
   {
    "id": "8895-gonzalo-panel-1112-1138",
@@ -23966,7 +24082,11 @@
    "porque": "Gonzalo (vía panel, 12:30): «Envío entregado el miércoles 9»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T12:30",
-   "revive_si": "2026-12-16: si no se ha pedido la recogida"
+   "revive_si": "2026-12-16: si no se ha pedido la recogida",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: recogida sin pedir"
+   }
   },
   {
    "id": "8941-gonzalo-panel-1112-1151",
@@ -23980,7 +24100,11 @@
    "porque": "Gonzalo (vía panel, 11:51): «Se recoge»; en «Gestionado transporte» con DHL Express (11:51)",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:51",
-   "revive_si": "2026-12-16: si no ha llegado a taller"
+   "revive_si": "2026-12-16: si no ha llegado a taller",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: aún no ha llegado a taller"
+   }
   },
   {
    "id": "8187-gonzalo-panel-1112-1152",
@@ -24022,7 +24146,11 @@
    "porque": "Gonzalo (vía panel, 11:58): «Dicen que tiene que grabar un vídeo» (Elha 11:55: la suya va mal)",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:58",
-   "revive_si": "2026-12-15: si no hay vídeo ni decisión"
+   "revive_si": "2026-12-15: si no hay vídeo ni decisión",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "devuelto, entregado el 09/12"
+   }
   },
   {
    "id": "7420-gonzalo-panel-1112-1229",
@@ -24064,7 +24192,11 @@
    "porque": "Reabierto a propósito: «Esperando inicio reparación» con Iván y nota de Borja (10:43)",
    "quien": "Borja",
    "cuando": "2026-12-11T10:43",
-   "revive_si": "2026-12-16: si sigue sin nota de contenido"
+   "revive_si": "2026-12-16: si sigue sin nota de contenido",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: sin nota de contenido (pasó a En reparación)"
+   }
   },
   {
    "id": "8517-asignado-1112-1212",
@@ -24078,7 +24210,11 @@
    "porque": "Asignado hoy a Jonathan y en «En cola taller» (12:12): ya tiene técnico",
    "quien": "Jira (Borja asignando, Taller 12:06)",
    "cuando": "2026-12-11T12:12",
-   "revive_si": "2026-12-16: si sigue sin nota de contenido ni fecha"
+   "revive_si": "2026-12-16: si sigue sin nota de contenido ni fecha",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "diagnóstico de Jonathan el 15/12"
+   }
   },
   {
    "id": "zambrano-gonzalo-nota-1112-1055",
@@ -24092,7 +24228,11 @@
    "porque": "Gonzalo (nota del panel, 10:55): «lo abrirán ellos» (el LEAS)",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T10:55",
-   "revive_si": "2026-12-16: si Elha no ha abierto el ticket"
+   "revive_si": "2026-12-16: si Elha no ha abierto el ticket",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "sin novedad de Elha"
+   }
   },
   {
    "id": "reze-borja-noaplica-1112-1119",
@@ -24120,7 +24260,11 @@
    "porque": "Borja (nota del panel, 11:24): «se mandan hoy dos unidades a falta de que nos digan dónde los pondrán»",
    "quien": "Borja",
    "cuando": "2026-12-11T11:24",
-   "revive_si": "2026-12-16: si no consta el envío"
+   "revive_si": "2026-12-16: si no consta el envío",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "sin novedad"
+   }
   },
   {
    "id": "arenella-cristina-nota-1112-1058",
@@ -24162,7 +24306,11 @@
    "porque": "Cristina (vía panel, 13:08): «Se reclamó el 10/12 a la espera de respuesta por parte del cliente»",
    "quien": "Cristina",
    "cuando": "2026-12-11T13:08",
-   "revive_si": "2026-12-16: si el cliente sigue sin contestar al presupuesto"
+   "revive_si": "2026-12-16: si el cliente sigue sin contestar al presupuesto",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "pasó a «Devuelto a cliente» el 15/12"
+   }
   },
   {
    "id": "7789-cristina-panel-1112-1307",
@@ -24176,7 +24324,11 @@
    "porque": "Cristina (vía panel, 13:07): «está en manos de David»",
    "quien": "Cristina",
    "cuando": "2026-12-11T13:07",
-   "revive_si": "2026-12-16: si no hay respuesta apuntada"
+   "revive_si": "2026-12-16: si no hay respuesta apuntada",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: sin respuesta apuntada"
+   }
   },
   {
    "id": "prato-cristina-nota-1112-1307",
@@ -24190,7 +24342,11 @@
    "porque": "Cristina (nota del panel, 13:07): «en gestión» (carcasa de la pantalla del láser 90821)",
    "quien": "Cristina",
    "cuando": "2026-12-11T13:07",
-   "revive_si": "2026-12-16: si EP vuelve a preguntar o no consta la pieza o la visita"
+   "revive_si": "2026-12-16: si EP vuelve a preguntar o no consta la pieza o la visita",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "EP abrió LEAS-9044 el 15/12"
+   }
   },
   {
    "id": "laserfactory-evo-gonzalo-nota-1112-1632",
@@ -24290,7 +24446,11 @@
    "porque": "Gonzalo (SRF unico italia, 18:16): se manda una sustitución del SRF cuerpo SUST013 que sale el lunes; ENVIOS 19:51 «Enviar a centro Unico Euroma 2 SUSTBS»; Euroma2 (19:44) «ok grazie»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T18:16",
-   "revive_si": "2026-12-15: si la sustitución no consta enviada"
+   "revive_si": "2026-12-15: si la sustitución no consta enviada",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "abiertos LEAS-9014/9016"
+   }
   },
   {
    "id": "ideal-videollamada-1412-0917",
@@ -24340,7 +24500,11 @@
    "porque": "Cristina contestó la duda del pedal (EPIL POINT LASER SUPPORT 14/12 10:29)",
    "quien": "Cristina",
    "cuando": "2026-12-14T10:29",
-   "revive_si": "2026-12-16: si EP vuelve a preguntar por el pedal de Cassino"
+   "revive_si": "2026-12-16: si EP vuelve a preguntar por el pedal de Cassino",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "EP no ha vuelto a preguntar"
+   }
   },
   {
    "id": "messina-cristina-1412-1029",
@@ -24354,7 +24518,11 @@
    "porque": "Cristina (14/12 10:29): la entrega de Messina se hace el martes 15",
    "quien": "Cristina",
    "cuando": "2026-12-14T10:29",
-   "revive_si": "2026-12-16: si no consta la entrega del 15/12"
+   "revive_si": "2026-12-16: si no consta la entrega del 15/12",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "salió la SUSTDUAL022 el 15/12, falta pasar el tracking (punto)"
+   }
   },
   {
    "id": "orio-borja-1412-0958",
@@ -24368,7 +24536,11 @@
    "porque": "Borja (09:58): avisado el técnico; LEAS-8995 con Sincronis (correo 10:10)",
    "quien": "Borja",
    "cuando": "2026-12-14T09:58",
-   "revive_si": "2026-12-16: si no consta la visita de Sincronis"
+   "revive_si": "2026-12-16: si no consta la visita de Sincronis",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "LEAS-8995 cerrado"
+   }
   },
   {
    "id": "splau-gonzalo-1412-1337",
@@ -24382,7 +24554,11 @@
    "porque": "Gonzalo contestó (Telegram 14/12 13:37) y pidió foto del paro por temperatura",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T13:37",
-   "revive_si": "2026-12-16: si el centro manda la foto y nadie contesta"
+   "revive_si": "2026-12-16: si el centro manda la foto y nadie contesta",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "el centro no ha vuelto a escribir"
+   }
   },
   {
    "id": "depil-borja-1412-1436",
@@ -24396,7 +24572,11 @@
    "porque": "Borja (14:36): técnico de Innet avisado; LEAS-9005 abierto; nota del panel 14:43",
    "quien": "Borja",
    "cuando": "2026-12-14T14:36",
-   "revive_si": "2026-12-16: si no consta la cita de Innet"
+   "revive_si": "2026-12-16: si no consta la cita de Innet",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "LEAS-9005 con Innet"
+   }
   },
   {
    "id": "8757-elha-1412-1500",
@@ -24410,7 +24590,11 @@
    "porque": "Elha (WhatsApp 14/12 15:00): se podrá recoger el miércoles 16/12",
    "quien": "Elha",
    "cuando": "2026-12-14T15:00",
-   "revive_si": "2026-12-17: si no consta la recogida del 16/12"
+   "revive_si": "2026-12-17: si no consta la recogida del 16/12",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "hecho nuevo: Elha 16/12 09:28 dice que se puede recoger si se configuró el caliport"
+   }
   },
   {
    "id": "8895-borja-panel-1412-1446",
@@ -24424,7 +24608,11 @@
    "porque": "Borja (vía panel, 14:46): sale hoy una sustitución (SUST55362, ENVIOS 14:02)",
    "quien": "Borja",
    "cuando": "2026-12-14T14:46",
-   "revive_si": "2026-12-16: si la sustitución no ha salido o no se ha pedido la recogida"
+   "revive_si": "2026-12-16: si la sustitución no ha salido o no se ha pedido la recogida",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: recogida sin pedir"
+   }
   },
   {
    "id": "8891-borja-panel-1412-1459",
@@ -24484,7 +24672,11 @@
    "porque": "Gonzalo (vía panel, 14:02): hablado con Elha; Borja mueve el material a Vic con etiqueta (12:32-12:38)",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T14:02",
-   "revive_si": "2026-12-16: si no consta la visita en Vic"
+   "revive_si": "2026-12-16: si no consta la visita en Vic",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "Mora mandó la hoja de asistencia el 15/12"
+   }
   },
   {
    "id": "smartduck-katy-borja-1412-1523",
@@ -24498,7 +24690,11 @@
    "porque": "Borja contestó a Katy punto por punto (WhatsApp 14/12 15:23) y mandó la etiqueta de Cannes (15:26)",
    "quien": "Borja",
    "cuando": "2026-12-14T15:23",
-   "revive_si": "2026-12-16: si Katy vuelve a preguntar sin respuesta"
+   "revive_si": "2026-12-16: si Katy vuelve a preguntar sin respuesta",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "Katy volvió a preguntar el 15/12 18:21-18:32 sin respuesta"
+   }
   },
   {
    "id": "ep-manutenzione-codigo-1412-1605",
@@ -24512,7 +24708,11 @@
    "porque": "Cristina le dio los códigos (WhatsApp 14/12 16:05-16:08)",
    "quien": "Cristina",
    "cuando": "2026-12-14T16:05",
-   "revive_si": "2026-12-15: si vuelve a pedir código sin respuesta"
+   "revive_si": "2026-12-15: si vuelve a pedir código sin respuesta",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "sin nueva petición"
+   }
   },
   {
    "id": "8984-sincronis-1412-1600",
@@ -24526,7 +24726,11 @@
    "porque": "Sincronis (correo 14/12 16:00): técnico en Pavia mañana 15/12 a las 14:30 (Orio 9:00, Piacenza 11:30)",
    "quien": "Sincronis",
    "cuando": "2026-12-14T16:00",
-   "revive_si": "2026-12-16: si no consta la visita del 15/12"
+   "revive_si": "2026-12-16: si no consta la visita del 15/12",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "intervención el 15/12 14:30"
+   }
   },
   {
    "id": "romaest-fs00023-9010-1412-1607",
@@ -24554,7 +24758,11 @@
    "porque": "Gonzalo contestó (WhatsApp 14/12 17:32 y 17:45): sonda/termostato del 91110 y posible unidad de frío del 0369; pide fototipos y propone taller o técnico",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T17:32",
-   "revive_si": "2026-12-16: si la clienta contesta y no hay plan"
+   "revive_si": "2026-12-16: si la clienta contesta y no hay plan",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "la clienta contestó el 14/12 19:29-19:40 y no hay plan"
+   }
   },
   {
    "id": "8753-etiquetas-gonzalo-1412-1712",
@@ -24596,7 +24804,11 @@
    "porque": "Gonzalo (vía panel 14/12 17:17): recogida pedida hoy, aún no han pasado",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T17:17",
-   "revive_si": "2026-12-16: si sigue sin recoger"
+   "revive_si": "2026-12-16: si sigue sin recoger",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: sigue sin recoger y sin link"
+   }
   },
   {
    "id": "8650-ssd-gonzalo-1412-1711",
@@ -24610,7 +24822,11 @@
    "porque": "Gonzalo (vía panel 14/12 17:11): enviados los SSD y la pieza de mano",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T17:11",
-   "revive_si": "2026-12-16: si sigue en «Devuelto a cliente» sin finalizar"
+   "revive_si": "2026-12-16: si sigue en «Devuelto a cliente» sin finalizar",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "devuelto, DHL en tránsito el 16/12"
+   }
   },
   {
    "id": "9001-sin-garantia-cristina-1412-1621",
@@ -24642,7 +24858,11 @@
    "porque": "EP insiste (17:29-18:10) en un manípulo de backup nuevo desde España; Gonzalo (17:54-18:11) responde y la recogida del roto es mañana; Arturo (18:09-18:10) pide mandarlo exprés desde España: decisión de Alejandro",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T18:11",
-   "revive_si": "2026-12-15: si mañana no hay respuesta a EP"
+   "revive_si": "2026-12-15: si mañana no hay respuesta a EP",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "la SUSTDUAL022 salió el 15/12"
+   }
   },
   {
    "id": "8927-maps-gonzalo-1412-1834",
@@ -24698,7 +24918,11 @@
    "porque": "Gonzalo (vía panel 14/12 18:38): se pregunta a Borja",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T18:38",
-   "revive_si": "2026-12-16: si sigue sin nota de contenido"
+   "revive_si": "2026-12-16: si sigue sin nota de contenido",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: sin nota de contenido"
+   }
   },
   {
    "id": "8601-manana-gonzalo-1412-1838",
@@ -24712,7 +24936,11 @@
    "porque": "Gonzalo (vía panel 14/12 18:38): se habla mañana para ver cómo se gestiona",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T18:38",
-   "revive_si": "2026-12-16: si sigue sin plan"
+   "revive_si": "2026-12-16: si sigue sin plan",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "revive_si 16/12: sigue sin plan"
+   }
   },
   {
    "id": "8637-leon-gonzalo-1412-1900",
@@ -24740,7 +24968,11 @@
    "porque": "Gonzalo (vía panel 14/12 19:03): ya está pedida la recogida",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T19:03",
-   "revive_si": "2026-12-16: si no se ha recogido"
+   "revive_si": "2026-12-16: si no se ha recogido",
+   "revivido": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "hecho nuevo: DHL Express retenido en Milán el 16/12"
+   }
   },
   {
    "id": "7820-corpoderm-gonzalo-1412-1923",
@@ -24786,7 +25018,11 @@
    "porque": "Elha (19:07) confirma y Gonzalo (19:19) pide la recogida tras la entrega CTT en dirección equivocada",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T19:19",
-   "revive_si": "2026-12-16: si no se ha recogido"
+   "revive_si": "2026-12-16: si no se ha recogido",
+   "caducado": {
+    "fecha": "2026-12-16T09:36",
+    "motivo": "Elha no ha vuelto a reclamar"
+   }
   },
   {
    "id": "oscar-c00677-borja-1512-1154",
