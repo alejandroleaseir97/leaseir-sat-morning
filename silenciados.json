@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T15:14",
+ "actualizado": "2026-12-16T16:16",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25218,7 +25218,11 @@
    "porque": "resuelto por videollamada de Gonzalo (12:06): interlock, operativo",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T12:06",
-   "revive_si": "si EP vuelve a avisar de Lucca"
+   "revive_si": "si EP vuelve a avisar de Lucca",
+   "revivido": {
+    "fecha": "2026-12-16T16:16",
+    "motivo": "EP vuelve a avisar de Lucca (15:47-16:03): calor excesivo y mancha en el manípulo"
+   }
   },
   {
    "id": "8949-transito-1612-1240",
@@ -25387,6 +25391,48 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:13",
    "revive_si": "2026-12-18: si sigue sin finalizar ni recoger la sustitución"
+  },
+  {
+   "id": "elnos-gonzalo-1612-1539",
+   "que": "Gonzalo (Telegram 15:36-15:39): modo servicio por error, reiniciar; le dio el código; Elnos «Grazie mille» (15:44)",
+   "ambito": {
+    "leas": "",
+    "centro": "Centri Unico Elnos",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (Telegram 15:36-15:39): modo servicio por error, reiniciar; le dio el código; Elnos «Grazie mille» (15:44)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T15:39",
+   "revive_si": "si Elnos vuelve a avisar"
+  },
+  {
+   "id": "sincronis-tracking-1612-1541",
+   "que": "SAT Internacional pasó el tracking DHL a Lucia (15:41)",
+   "ambito": {
+    "leas": "",
+    "centro": "Sincronis",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "SAT Internacional pasó el tracking DHL a Lucia (15:41)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T15:41",
+   "revive_si": "si Sincronis vuelve a pedirlo"
+  },
+  {
+   "id": "8532-borja-1612-1601",
+   "que": "Presupuestos aceptados (Borja, Admin 16:01); el ticket pasó a «Esperando inicio reparación»",
+   "ambito": {
+    "leas": "LEAS-8532",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Presupuestos aceptados (Borja, Admin 16:01); el ticket pasó a «Esperando inicio reparación»",
+   "quien": "Borja",
+   "cuando": "2026-12-16T16:01",
+   "revive_si": "2026-12-18: si sigue sin empezar la reparación"
   }
  ],
  "enlaces": [
