@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T16:16",
+ "actualizado": "2026-12-16T18:13",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25078,7 +25078,11 @@
    "porque": "Gonzalo (panel 09:55): «No han enviado foto, a la espera»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T09:55",
-   "revive_si": "2026-12-18: si siguen sin foto ni plan"
+   "revive_si": "2026-12-18: si siguen sin foto ni plan",
+   "revivido": {
+    "fecha": "2026-12-16T18:13",
+    "motivo": "Zurimed mandó las fotos y los números a las 18:10 y pide sustitución"
+   }
   },
   {
    "id": "8977-gonzalo-1612-1005",
@@ -25433,6 +25437,48 @@
    "quien": "Borja",
    "cuando": "2026-12-16T16:01",
    "revive_si": "2026-12-18: si sigue sin empezar la reparación"
+  },
+  {
+   "id": "8790-devuelto-1612-1707",
+   "que": "Pasó a «Devuelto a cliente» hoy a las 17:07",
+   "ambito": {
+    "leas": "LEAS-8790",
+    "centro": "Savinne Clinics Arturo Soria",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasó a «Devuelto a cliente» hoy a las 17:07",
+   "quien": "Cristina",
+   "cuando": "2026-12-16T17:07",
+   "revive_si": "2026-12-18: si no consta la entrega"
+  },
+  {
+   "id": "8982-devuelto-1612-1708",
+   "que": "Pasó a «Devuelto a cliente» hoy a las 17:08",
+   "ambito": {
+    "leas": "LEAS-8982",
+    "centro": "Laser Factory Girona",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasó a «Devuelto a cliente» hoy a las 17:08",
+   "quien": "Borja",
+   "cuando": "2026-12-16T17:08",
+   "revive_si": "2026-12-18: si no consta la entrega"
+  },
+  {
+   "id": "8940-recogida-1612-1748",
+   "que": "Recogida pedida: «Gestionado transporte» con CTT hoy a las 17:48",
+   "ambito": {
+    "leas": "LEAS-8940",
+    "centro": "Elha Baricentro",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida pedida: «Gestionado transporte» con CTT hoy a las 17:48",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T17:48",
+   "revive_si": "2026-12-18: si CTT sigue sin movimientos"
   }
  ],
  "enlaces": [
