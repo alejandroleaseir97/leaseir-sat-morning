@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T12:40",
+ "actualizado": "2026-12-16T15:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25233,6 +25233,160 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-16T12:40",
    "revive_si": "2026-12-17: si no se ha entregado"
+  },
+  {
+   "id": "ideal-gonzalo-1612-1345",
+   "que": "Gonzalo (panel 13:45): «Es lo que hay no hay más opciones»",
+   "ambito": {
+    "leas": "",
+    "centro": "IDEAL LEASEIR",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:45): «Es lo que hay no hay más opciones»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:45",
+   "revive_si": "si Alessandra vuelve a escribir"
+  },
+  {
+   "id": "orio-cable-gonzalo-1612-1240",
+   "que": "Gonzalo contestó a las 12:40 que tiren ellos el cable",
+   "ambito": {
+    "leas": "",
+    "centro": "Centri Unico Orio",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo contestó a las 12:40 que tiren ellos el cable",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T12:40",
+   "revive_si": "si Orio vuelve a preguntar"
+  },
+  {
+   "id": "8857-gonzalo-1612-1345",
+   "que": "Gonzalo (panel 13:45): «Es nuestra»",
+   "ambito": {
+    "leas": "LEAS-8857",
+    "centro": "Leaseir SUST 91064",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:45): «Es nuestra»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:45",
+   "revive_si": "2026-12-18: si sigue sin plan de recogida"
+  },
+  {
+   "id": "9025-gonzalo-1612-1347",
+   "que": "Gonzalo (panel 13:47): «Pone que llega mañana»",
+   "ambito": {
+    "leas": "LEAS-9025",
+    "centro": "Malie Urbil",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:47): «Pone que llega mañana»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:47",
+   "revive_si": "2026-12-18: si sigue sin recogida pedida"
+  },
+  {
+   "id": "9034-gonzalo-1612-1347",
+   "que": "Gonzalo (panel 13:47): «Entrega prevista mañana»",
+   "ambito": {
+    "leas": "LEAS-9034",
+    "centro": "Cleanbody La Orotava",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:47): «Entrega prevista mañana»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:47",
+   "revive_si": "2026-12-18: si sigue sin recogida pedida"
+  },
+  {
+   "id": "9037-gonzalo-1612-1307",
+   "que": "Gonzalo (panel 13:07): «Se le ha dicho al técnico» (Ernesto, mañana 9:00)",
+   "ambito": {
+    "leas": "LEAS-9037",
+    "centro": "Centri Unico Campania Caserta",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:07): «Se le ha dicho al técnico» (Ernesto, mañana 9:00)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:07",
+   "revive_si": "2026-12-17: si el técnico no ha ido"
+  },
+  {
+   "id": "4908-gonzalo-1612-1314",
+   "que": "Gonzalo (panel 13:14): «En cola»",
+   "ambito": {
+    "leas": "LEAS-4908",
+    "centro": "Elha Pintor Felo Monzón",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:14): «En cola»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:14",
+   "revive_si": "2026-12-18: si sigue sin nota"
+  },
+  {
+   "id": "8960-gonzalo-1612-1314",
+   "que": "Gonzalo (panel 13:14): «En cola»; pasó a presupuesto preparado",
+   "ambito": {
+    "leas": "LEAS-8960",
+    "centro": "SinVello San José de la Rinconada",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:14): «En cola»; pasó a presupuesto preparado",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:14",
+   "revive_si": "2026-12-18: si el presupuesto no consta enviado"
+  },
+  {
+   "id": "4443-gonzalo-1612-1321",
+   "que": "Gonzalo (panel 13:21): «En reparación»; pasó a Inspección de salida",
+   "ambito": {
+    "leas": "LEAS-4443",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:21): «En reparación»; pasó a Inspección de salida",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:21",
+   "revive_si": "2026-12-18: si sigue sin devolver"
+  },
+  {
+   "id": "8783-gonzalo-1612-1314",
+   "que": "Gonzalo (panel 13:14): «En cola ha llegado hoy»",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:14): «En cola ha llegado hoy»",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:14",
+   "revive_si": "2026-12-18: si sigue sin nota"
+  },
+  {
+   "id": "8102-gonzalo-1612-1313",
+   "que": "Gonzalo (panel 13:13): «Se les pregunta para recoger»; Kary (14:20) lo instala hoy",
+   "ambito": {
+    "leas": "LEAS-8102",
+    "centro": "Pro Laser Tenerife",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (panel 13:13): «Se les pregunta para recoger»; Kary (14:20) lo instala hoy",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T13:13",
+   "revive_si": "2026-12-18: si sigue sin finalizar ni recoger la sustitución"
   }
  ],
  "enlaces": [
