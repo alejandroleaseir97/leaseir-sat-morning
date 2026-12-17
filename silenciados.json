@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T09:23",
+ "actualizado": "2026-12-17T12:34",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25525,6 +25525,48 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-16T18:28",
    "revive_si": "si EP pregunta otra vez por el soporte"
+  },
+  {
+   "id": "fluvia-borja-1712-0929",
+   "que": "SAT contestó a las 09:27 que los tornillos salen hoy y Borja los pidió en ENVIOS a las 09:29",
+   "ambito": {
+    "leas": "",
+    "centro": "Elha Fluvià",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "SAT contestó a las 09:27 que los tornillos salen hoy y Borja los pidió en ENVIOS a las 09:29",
+   "quien": "Borja",
+   "cuando": "2026-12-17T09:29",
+   "revive_si": "si Elha vuelve a reclamar el tornillo"
+  },
+  {
+   "id": "9044-sincronis-1712-1154",
+   "que": "Sincronis agendó la visita con Bruno para el lunes 21/12 (correo 11:54)",
+   "ambito": {
+    "leas": "LEAS-9044",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Sincronis agendó la visita con Bruno para el lunes 21/12 (correo 11:54)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-17T11:54",
+   "revive_si": "2026-12-22: si no consta la visita"
+  },
+  {
+   "id": "8977-mora-1712-1115",
+   "que": "Lo que falta a Mora para Vic es el frontal de LEAS-8898 (SAT 11:15), no LEAS-8977",
+   "ambito": {
+    "leas": "LEAS-8977",
+    "centro": "Elha Vic",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Lo que falta a Mora para Vic es el frontal de LEAS-8898 (SAT 11:15), no LEAS-8977",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-17T11:15",
+   "revive_si": "2026-12-18: si sigue sin recoger"
   }
  ],
  "enlaces": [
