@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T16:12",
+ "actualizado": "2026-12-17T18:14",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25608,7 +25608,67 @@
    "porque": "Gonzalo contestó a Valentina (16:10) sobre la consola de backup",
    "quien": "Gonzalo",
    "cuando": "2026-12-17T16:10",
-   "revive_si": "si Valentina vuelve a pedir la etiqueta"
+   "revive_si": "si Valentina vuelve a pedir la etiqueta",
+   "revivido": {
+    "fecha": "2026-12-17T18:14",
+    "motivo": "Valentina (16:30) contesta que no la pidieron y no tienen sitio"
+   }
+  },
+  {
+   "id": "ideal-90214-1712-1704",
+   "que": "Contestado a Alessandra (17:04) con la propuesta: técnico para el termostato del 91110 y limpieza del 90214",
+   "ambito": {
+    "leas": "",
+    "centro": "IDEAL",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Contestado a Alessandra (17:04) con la propuesta: técnico para el termostato del 91110 y limpieza del 90214",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-17T17:04",
+   "revive_si": "si Alessandra vuelve a escribir sin respuesta"
+  },
+  {
+   "id": "ciudadreal-cc0669-1712-1809",
+   "que": "LEAS-9096 abierto con Innet (correo 18:09) y buzzer enviado (ENVIOS 17:48)",
+   "ambito": {
+    "leas": "LEAS-9096",
+    "centro": "Ciudad Real CC0669",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "LEAS-9096 abierto con Innet (correo 18:09) y buzzer enviado (ENVIOS 17:48)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-17T18:09",
+   "revive_si": "si el centro vuelve a reclamar"
+  },
+  {
+   "id": "9072-jonquera-1712-1730",
+   "que": "Gonzalo (17:30): resuelto según Elha; avisa a Carlos por el tornillo (17:31)",
+   "ambito": {
+    "leas": "LEAS-9072",
+    "centro": "Elha Jonquera",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "Gonzalo (17:30): resuelto según Elha; avisa a Carlos por el tornillo (17:31)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-17T17:30",
+   "revive_si": "2026-12-21: si sigue abierto sin asignar"
+  },
+  {
+   "id": "8949-valleaurelia-1712-1729",
+   "que": "Gonzalo (17:29): en tránsito; DHL Express en Milán, entrega prevista 17/12",
+   "ambito": {
+    "leas": "LEAS-8949",
+    "centro": "Epil Point Valle Aurelia",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (17:29): en tránsito; DHL Express en Milán, entrega prevista 17/12",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-17T17:29",
+   "revive_si": "2026-12-21: si no consta la entrada"
   }
  ],
  "enlaces": [
