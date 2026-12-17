@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T12:34",
+ "actualizado": "2026-12-17T15:17",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25567,6 +25567,20 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-17T11:15",
    "revive_si": "2026-12-18: si sigue sin recoger"
+  },
+  {
+   "id": "belgica-30354-1712-1408",
+   "que": "SAT contestó a André (14:08) que la factura está pedida a Admin; Gonzalo abrió LEAS-9090 y Borja pasó el presupuesto (Interno 14:28)",
+   "ambito": {
+    "leas": "LEAS-9090",
+    "centro": "Leaseir/Bélgica",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "SAT contestó a André (14:08) que la factura está pedida a Admin; Gonzalo abrió LEAS-9090 y Borja pasó el presupuesto (Interno 14:28)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-17T14:08",
+   "revive_si": "si André vuelve a reclamar la factura"
   }
  ],
  "enlaces": [
