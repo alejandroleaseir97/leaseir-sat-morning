@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-16T18:13",
+ "actualizado": "2026-12-17T09:23",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24776,7 +24776,11 @@
    "porque": "Gonzalo (vía panel 14/12 17:12): etiquetas enviadas para el movimiento; son consolas de Elha y no se meten en Jira",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T17:12",
-   "revive_si": "2026-12-17: si sigue en «Pendiente recogida» sin recoger"
+   "revive_si": "2026-12-17: si sigue en «Pendiente recogida» sin recoger",
+   "revivido": {
+    "fecha": "2026-12-17T09:23",
+    "motivo": "el 17/12 sigue en «Pendiente recogida» sin recoger"
+   }
   },
   {
    "id": "8231-maps-gonzalo-1412-1715",
@@ -25479,6 +25483,48 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-16T17:48",
    "revive_si": "2026-12-18: si CTT sigue sin movimientos"
+  },
+  {
+   "id": "zurimed-isaac-1712-0930",
+   "que": "Isaac contestó el 16/12 a las 18:11 y abrió LEAS-9074 con la sustitución LEAS-9076",
+   "ambito": {
+    "leas": "LEAS-9074",
+    "centro": "Zurimed Parque Principado",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac contestó el 16/12 a las 18:11 y abrió LEAS-9074 con la sustitución LEAS-9076",
+   "quien": "Isaac",
+   "cuando": "2026-12-16T19:36",
+   "revive_si": "si el centro vuelve a escribir sin respuesta"
+  },
+  {
+   "id": "lucca-borja-1712-0905",
+   "que": "Abierto LEAS-9078 y etiqueta DHL Express mandada a EP hoy a las 09:05",
+   "ambito": {
+    "leas": "LEAS-9078",
+    "centro": "Epil Point Lucca",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Abierto LEAS-9078 y etiqueta DHL Express mandada a EP hoy a las 09:05",
+   "quien": "Borja",
+   "cuando": "2026-12-17T09:05",
+   "revive_si": "2026-12-19: si DHL no lo ha recogido"
+  },
+  {
+   "id": "taranto-sat-1612-1817",
+   "que": "SAT contestó el 16/12 (18:17) que el soporte no tiene coste y (18:28) que sale el 17/12",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Taranto",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "SAT contestó el 16/12 (18:17) que el soporte no tiene coste y (18:28) que sale el 17/12",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-16T18:28",
+   "revive_si": "si EP pregunta otra vez por el soporte"
   }
  ],
  "enlaces": [
