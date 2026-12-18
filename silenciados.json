@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T18:13",
+ "actualizado": "2026-12-18T20:13",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26136,6 +26136,20 @@
    "porque": "Gonzalo (vía panel, 17:55): avisado Sincronis, que está moviendo el material",
    "quien": "Gonzalo",
    "cuando": "2026-12-18T17:55",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8622-gonzalo-1812-1744",
+   "que": "Va con LEAS-8674: Gonzalo (17:44) «se recoge SUSTQUAD025 + 90127»; la 90127 pasó a «Gestionada recogida» con etiqueta DHL de vuelta",
+   "ambito": {
+    "leas": "LEAS-8622",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Va con LEAS-8674: Gonzalo (17:44) «se recoge SUSTQUAD025 + 90127»; la 90127 pasó a «Gestionada recogida» con etiqueta DHL de vuelta",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T17:44",
    "revive_si": "2026-12-21: si no se ha movido"
   }
  ],
