@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-17T20:13",
+ "actualizado": "2026-12-18T09:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -24068,7 +24068,11 @@
    "porque": "Gonzalo (vía panel, 11:50): «A la espera de calidad»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:50",
-   "revive_si": "2026-12-18: si calidad no ha contestado"
+   "revive_si": "2026-12-18: si calidad no ha contestado",
+   "revivido": {
+    "fecha": "2026-12-18T09:36",
+    "motivo": "Vence hoy 18/12 y calidad sigue sin contestar: vuelve al panel (regla 17)"
+   }
   },
   {
    "id": "8814-gonzalo-panel-1112-1230",
@@ -24132,7 +24136,11 @@
    "porque": "Gonzalo (vía panel, 11:58): «Esperando para enviarlas en grupo»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:58",
-   "revive_si": "2026-12-18: si no han salido"
+   "revive_si": "2026-12-18: si no han salido",
+   "revivido": {
+    "fecha": "2026-12-18T09:36",
+    "motivo": "Vence hoy 18/12 y no ha salido: vuelve al panel (regla 17)"
+   }
   },
   {
    "id": "7824-gonzalo-panel-1112-1158",
@@ -24164,7 +24172,11 @@
    "porque": "Gonzalo (vía panel, 12:29): «pdt de pago»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T12:29",
-   "revive_si": "2026-12-18: si sigue sin pagar"
+   "revive_si": "2026-12-18: si sigue sin pagar",
+   "revivido": {
+    "fecha": "2026-12-18T09:36",
+    "motivo": "Vence hoy 18/12 y sigue sin pagar: vuelve al panel (regla 17)"
+   }
   },
   {
    "id": "8802-cristina-nota-1112-1113",
@@ -24292,7 +24304,11 @@
    "porque": "Cristina (vía panel, 13:40): no aplica",
    "quien": "Cristina",
    "cuando": "2026-12-11T13:40",
-   "revive_si": "2026-12-18: si sigue sin fecha ni nota de contenido"
+   "revive_si": "2026-12-18: si sigue sin fecha ni nota de contenido",
+   "revivido": {
+    "fecha": "2026-12-18T09:36",
+    "motivo": "Vence hoy 18/12 y sigue sin fecha ni nota: vuelve al panel (regla 17)"
+   }
   },
   {
    "id": "8548-cristina-panel-1112-1308",
@@ -25440,7 +25456,11 @@
    "porque": "Presupuestos aceptados (Borja, Admin 16:01); el ticket pasó a «Esperando inicio reparación»",
    "quien": "Borja",
    "cuando": "2026-12-16T16:01",
-   "revive_si": "2026-12-18: si sigue sin empezar la reparación"
+   "revive_si": "2026-12-18: si sigue sin empezar la reparación",
+   "revivido": {
+    "fecha": "2026-12-18T09:36",
+    "motivo": "Vence hoy 18/12 y sigue sin empezar la reparación: vuelve al panel"
+   }
   },
   {
    "id": "8790-devuelto-1612-1707",
@@ -25683,6 +25703,20 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-17T19:16",
    "revive_si": "si Elha vuelve a escribir de Trento"
+  },
+  {
+   "id": "8940-reparto-1812-0930",
+   "que": "CTT lo tiene en reparto hacia Gijón hoy 18/12 (MCP 09:3x)",
+   "ambito": {
+    "leas": "LEAS-8940",
+    "centro": "Elha Baricentro",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "CTT lo tiene en reparto hacia Gijón hoy 18/12 (MCP 09:3x)",
+   "quien": "pasada",
+   "cuando": "2026-12-18T09:30",
+   "revive_si": "2026-12-21: si no consta la entrada"
   }
  ],
  "enlaces": [
