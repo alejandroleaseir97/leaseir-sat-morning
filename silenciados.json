@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T16:13",
+ "actualizado": "2026-12-18T18:13",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26024,6 +26024,118 @@
    "porque": "Cristina (12:50): reclamado a Innet que diga cuándo pueden ir",
    "quien": "Cristina",
    "cuando": "2026-12-18T12:50",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8674-gonzalo-panel-1812-1735",
+   "que": "Gonzalo (vía panel, 17:35): se pide la recogida; 17:44: se recoge SUSTQUAD025 + 90127 («Gestionada recogida»)",
+   "ambito": {
+    "leas": "LEAS-8674",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel, 17:35): se pide la recogida; 17:44: se recoge SUSTQUAD025 + 90127 («Gestionada recogida»)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T17:35",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8229-gonzalo-panel-1812-1754",
+   "que": "Gonzalo (vía panel, 17:54): pedida la recogida",
+   "ambito": {
+    "leas": "LEAS-8229",
+    "centro": "Clinica Indalo Santurci",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel, 17:54): pedida la recogida",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T17:54",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8895-gonzalo-1812-1641",
+   "que": "Gonzalo (16:41): se pide de nuevo la recogida a CTT (también en WhatsApp 16:38)",
+   "ambito": {
+    "leas": "LEAS-8895",
+    "centro": "SinVello Fuengirola",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (16:41): se pide de nuevo la recogida a CTT (también en WhatsApp 16:38)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T16:41",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8554-gonzalo-1812-1643",
+   "que": "Gonzalo (16:43): nueva recogida pedida a CTT (…027781, grabado 18/12)",
+   "ambito": {
+    "leas": "LEAS-8554",
+    "centro": "SinVello Écija",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (16:43): nueva recogida pedida a CTT (…027781, grabado 18/12)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T16:43",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8977-gonzalo-panel-1812-1703",
+   "que": "Gonzalo (vía panel, 17:03): la caja está en tránsito y todavía no ha llegado",
+   "ambito": {
+    "leas": "LEAS-8977",
+    "centro": "Elha Vic",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 17:03): la caja está en tránsito y todavía no ha llegado",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T17:03",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8906-gonzalo-panel-1812-1637",
+   "que": "Gonzalo (vía panel, 16:37): está en trayecto según CTT",
+   "ambito": {
+    "leas": "LEAS-8906",
+    "centro": "SinVello Alcalá de Henares",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 16:37): está en trayecto según CTT",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T16:37",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "7923-gonzalo-panel-1812-1756",
+   "que": "Gonzalo (vía panel, 17:56): es nuestra, está en cola",
+   "ambito": {
+    "leas": "LEAS-7923",
+    "centro": "Clínica Tres Palacios",
+    "cliente": "",
+    "tipo": "repara"
+   },
+   "porque": "Gonzalo (vía panel, 17:56): es nuestra, está en cola",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T17:56",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "9086-gonzalo-panel-1812-1755",
+   "que": "Gonzalo (vía panel, 17:55): avisado Sincronis, que está moviendo el material",
+   "ambito": {
+    "leas": "LEAS-9086",
+    "centro": "Epil Point Bari",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo (vía panel, 17:55): avisado Sincronis, que está moviendo el material",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T17:55",
    "revive_si": "2026-12-21: si no se ha movido"
   }
  ],
