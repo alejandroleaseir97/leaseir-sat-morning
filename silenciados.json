@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T09:36",
+ "actualizado": "2026-12-18T12:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25717,6 +25717,188 @@
    "quien": "pasada",
    "cuando": "2026-12-18T09:30",
    "revive_si": "2026-12-21: si no consta la entrada"
+  },
+  {
+   "id": "8975-gonzalo-1812-1015",
+   "que": "Gonzalo (10:15): esperan la sustitución; abierta LEAS-9098",
+   "ambito": {
+    "leas": "LEAS-8975",
+    "centro": "Avanti Los Realejos",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo (10:15): esperan la sustitución; abierta LEAS-9098",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:15",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "9054-cristina-1812-1204",
+   "que": "Cristina (12:00-12:04): esperan fechas de Sincronis; Pozzuoli parado por EP",
+   "ambito": {
+    "leas": "LEAS-9054",
+    "centro": "Epil Point (fechas de códigos)",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Cristina (12:00-12:04): esperan fechas de Sincronis; Pozzuoli parado por EP",
+   "quien": "Cristina",
+   "cuando": "2026-12-18T12:04",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8552-gonzalo-panel-1812-1103",
+   "que": "Gonzalo (vía panel, 11:03): está todo correcto",
+   "ambito": {
+    "leas": "LEAS-8552",
+    "centro": "SinVello Valladolid",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel, 11:03): está todo correcto",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T11:03",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8546-gonzalo-panel-1812-1010",
+   "que": "Gonzalo (vía panel, 10:10): se pregunta para la recogida",
+   "ambito": {
+    "leas": "LEAS-8546",
+    "centro": "SinVello Alicante Gran Vía",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 10:10): se pregunta para la recogida",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:10",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8753-gonzalo-panel-1812-1005",
+   "que": "Gonzalo (10:05) preguntó; Elha (10:18): lo embalan esta tarde y avisan",
+   "ambito": {
+    "leas": "LEAS-8753",
+    "centro": "Elha Juan de Austria",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (10:05) preguntó; Elha (10:18): lo embalan esta tarde y avisan",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:18",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8987-gonzalo-panel-1812-1039",
+   "que": "Gonzalo (vía panel, 10:39): se les reclama",
+   "ambito": {
+    "leas": "LEAS-8987",
+    "centro": "Elha Juan de Austria",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 10:39): se les reclama",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:39",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "9002-gonzalo-panel-1812-1013",
+   "que": "Gonzalo (vía panel, 10:13): lo envían ellos",
+   "ambito": {
+    "leas": "LEAS-9002",
+    "centro": "L-Medical",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 10:13): lo envían ellos",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:13",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "9026-gonzalo-panel-1812-1010",
+   "que": "Gonzalo (vía panel): la sustitución va en tránsito",
+   "ambito": {
+    "leas": "LEAS-9026",
+    "centro": "SinVello Ceuta",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel): la sustitución va en tránsito",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:10",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "9034-gonzalo-panel-1812-1012",
+   "que": "Gonzalo (vía panel): la sustitución va en tránsito",
+   "ambito": {
+    "leas": "LEAS-9034",
+    "centro": "Cleanbody La Orotava",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel): la sustitución va en tránsito",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:12",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "9039-gonzalo-panel-1812-1013",
+   "que": "Gonzalo (vía panel): la sustitución va en tránsito",
+   "ambito": {
+    "leas": "LEAS-9039",
+    "centro": "SinVello A Coruña",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel): la sustitución va en tránsito",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:13",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8796-gonzalo-panel-1812-1101",
+   "que": "Gonzalo (vía panel, 11:01): se reclama",
+   "ambito": {
+    "leas": "LEAS-8796",
+    "centro": "Elha Betanzos",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:01): se reclama",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T11:01",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8891-gonzalo-panel-1812-1002",
+   "que": "Gonzalo (vía panel, 10:02): en tránsito; Borja apuntó la devolución del 30443",
+   "ambito": {
+    "leas": "LEAS-8891",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 10:02): en tránsito; Borja apuntó la devolución del 30443",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T10:02",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8935-borja-1812-1014",
+   "que": "Borja (10:14): nueva recogida DHL para hoy 18/12, exp. 2995058500",
+   "ambito": {
+    "leas": "LEAS-8935",
+    "centro": "Smart Duck Cannes",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Borja (10:14): nueva recogida DHL para hoy 18/12, exp. 2995058500",
+   "quien": "Borja",
+   "cuando": "2026-12-18T10:14",
+   "revive_si": "2026-12-21: si no se ha movido"
   }
  ],
  "enlaces": [
