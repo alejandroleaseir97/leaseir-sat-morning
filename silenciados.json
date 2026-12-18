@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-18T12:36",
+ "actualizado": "2026-12-18T15:13",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25898,6 +25898,132 @@
    "porque": "Borja (10:14): nueva recogida DHL para hoy 18/12, exp. 2995058500",
    "quien": "Borja",
    "cuando": "2026-12-18T10:14",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "7420-gonzalo-panel-1812-1322",
+   "que": "Gonzalo (vía panel, 13:22): pendiente de pago",
+   "ambito": {
+    "leas": "LEAS-7420",
+    "centro": "Medical & Aesthetics Solutions",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 13:22): pendiente de pago",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T13:22",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8538-gonzalo-panel-1812-1321",
+   "que": "Gonzalo (vía panel, 13:21): esperan más manípulos, salen en grupo",
+   "ambito": {
+    "leas": "LEAS-8538",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 13:21): esperan más manípulos, salen en grupo",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T13:21",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8668-gonzalo-panel-1812-1321",
+   "que": "Gonzalo (vía panel, 13:21): esperan más manípulos, salen en grupo",
+   "ambito": {
+    "leas": "LEAS-8668",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "cerrar"
+   },
+   "porque": "Gonzalo (vía panel, 13:21): esperan más manípulos, salen en grupo",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T13:21",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8788-gonzalo-panel-1812-1322",
+   "que": "Gonzalo (vía panel, 13:22): está en Asturias",
+   "ambito": {
+    "leas": "LEAS-8788",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo (vía panel, 13:22): está en Asturias",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T13:22",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8830-gonzalo-panel-1812-1316",
+   "que": "Gonzalo (vía panel, 13:16): reclamada la pieza de mano y la sustitución completa; nueva etiqueta DHL al centro (12:42)",
+   "ambito": {
+    "leas": "LEAS-8830",
+    "centro": "Otro Nivel",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel, 13:16): reclamada la pieza de mano y la sustitución completa; nueva etiqueta DHL al centro (12:42)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T13:16",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8913-gonzalo-panel-1812-1316",
+   "que": "Va con LEAS-8830: Gonzalo (vía panel, 13:16) reclamó la sustitución completa",
+   "ambito": {
+    "leas": "LEAS-8913",
+    "centro": "Otro Nivel",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Va con LEAS-8830: Gonzalo (vía panel, 13:16) reclamó la sustitución completa",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T13:16",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8872-gonzalo-panel-1812-1247",
+   "que": "Gonzalo (vía panel, 12:47): recogida pedida hoy",
+   "ambito": {
+    "leas": "LEAS-8872",
+    "centro": "Savinne Arturo Soria",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel, 12:47): recogida pedida hoy",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T12:47",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "8848-gonzalo-panel-1812-1323",
+   "que": "Gonzalo (vía panel, 13:23): esperando sustituciones; Isaac mandó la sustdual010 hoy (ENVIOS 13:37)",
+   "ambito": {
+    "leas": "LEAS-8848",
+    "centro": "SinVello Hortaleza",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 13:23): esperando sustituciones; Isaac mandó la sustdual010 hoy (ENVIOS 13:37)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-18T13:23",
+   "revive_si": "2026-12-21: si no se ha movido"
+  },
+  {
+   "id": "9005-cristina-1812-1250",
+   "que": "Cristina (12:50): reclamado a Innet que diga cuándo pueden ir",
+   "ambito": {
+    "leas": "LEAS-9005",
+    "centro": "Depil Planet",
+    "cliente": "",
+    "tipo": "externo"
+   },
+   "porque": "Cristina (12:50): reclamado a Innet que diga cuándo pueden ir",
+   "quien": "Cristina",
+   "cuando": "2026-12-18T12:50",
    "revive_si": "2026-12-21: si no se ha movido"
   }
  ],
