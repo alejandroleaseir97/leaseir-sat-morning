@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T12:34",
+ "actualizado": "2026-12-21T15:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26761,6 +26761,20 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-21T11:27",
    "revive_si": "2026-12-23: si no se ha movido"
+  },
+  {
+   "id": "9094-gonzalo-panel-2112-1400",
+   "que": "Gonzalo (vía panel, 14:00): ya está puesto el link de ubicación",
+   "ambito": {
+    "leas": "LEAS-9094",
+    "centro": "Epil Point Bari (SUSTQUAD012)",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Gonzalo (vía panel, 14:00): ya está puesto el link de ubicación",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T14:00",
+   "revive_si": "2026-12-23: si no ha llegado"
   }
  ],
  "enlaces": [
