@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T16:12",
+ "actualizado": "2026-12-21T18:12",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26793,6 +26793,34 @@
    "quien": "Borja",
    "cuando": "2026-12-21T15:59",
    "revive_si": "2026-12-28: si EP dice que no ha llegado"
+  },
+  {
+   "id": "9014-jira-2112-1747",
+   "que": "pasó a «Gestionado transporte» y Euroma2 (SRF 17:47) confirma que el manípulo 00020 funciona y la SUST013 está lista para recoger",
+   "ambito": {
+    "leas": "LEAS-9014",
+    "centro": "Centro Unico Euroma2 (BS SUST013)",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "pasó a «Gestionado transporte» y Euroma2 (SRF 17:47) confirma que el manípulo 00020 funciona y la SUST013 está lista para recoger",
+   "quien": "Isaac",
+   "cuando": "2026-12-21T17:47",
+   "revive_si": "2026-12-23: si no se ha movido"
+  },
+  {
+   "id": "8848-dhl-2112-1810",
+   "que": "recogidas de la averiada y de la susti LEAS-8858 pedidas a DHL Parcel el 21/12 (MCP 18:1x)",
+   "ambito": {
+    "leas": "LEAS-8848",
+    "centro": "SinVello Hortaleza",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "recogidas de la averiada y de la susti LEAS-8858 pedidas a DHL Parcel el 21/12 (MCP 18:1x)",
+   "quien": "pasada",
+   "cuando": "2026-12-21T18:10",
+   "revive_si": "2026-12-23: si no se ha movido"
   }
  ],
  "enlaces": [
