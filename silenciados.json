@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T09:38",
+ "actualizado": "2026-12-21T12:34",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26649,6 +26649,118 @@
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-28: si no se ha movido"
+  },
+  {
+   "id": "8895-gonzalo-2112-1039",
+   "que": "Gonzalo (10:39): pedida y reclamada; nuevo CTT …8590 grabado hoy",
+   "ambito": {
+    "leas": "LEAS-8895",
+    "centro": "SinVello Fuengirola",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (10:39): pedida y reclamada; nuevo CTT …8590 grabado hoy",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T10:39",
+   "revive_si": "2026-12-22: si no se ha movido"
+  },
+  {
+   "id": "9025-gonzalo-panel-2112-1117",
+   "que": "Gonzalo (vía panel, 11:17): se reclama a DHL por teléfono",
+   "ambito": {
+    "leas": "LEAS-9025",
+    "centro": "Malie Urbil",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:17): se reclama a DHL por teléfono",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T11:17",
+   "revive_si": "2026-12-22: si no se ha movido"
+  },
+  {
+   "id": "8753-dhl-2112-1114",
+   "que": "DHL Parcel: «recogida realizada» el 21/12 11:14 (dhl.com, 12:3x); Gonzalo 10:22 pidió la recogida",
+   "ambito": {
+    "leas": "LEAS-8753",
+    "centro": "Elha Juan de Austria",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "DHL Parcel: «recogida realizada» el 21/12 11:14 (dhl.com, 12:3x); Gonzalo 10:22 pidió la recogida",
+   "quien": "pasada",
+   "cuando": "2026-12-21T11:14",
+   "revive_si": "2026-12-23: si no se ha movido"
+  },
+  {
+   "id": "9039-gonzalo-panel-2112-1044",
+   "que": "Gonzalo (vía panel, 10:44): se les pide la recogida (DHL Parcel 21/12)",
+   "ambito": {
+    "leas": "LEAS-9039",
+    "centro": "SinVello A Coruña",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 10:44): se les pide la recogida (DHL Parcel 21/12)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T10:44",
+   "revive_si": "2026-12-22: si no se ha movido"
+  },
+  {
+   "id": "8857-gonzalo-panel-2112-1025",
+   "que": "Gonzalo (vía panel, 10:25): se pregunta de nuevo a Elha",
+   "ambito": {
+    "leas": "LEAS-8857",
+    "centro": "Elha Obispo (sust. 91064)",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 10:25): se pregunta de nuevo a Elha",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T10:25",
+   "revive_si": "2026-12-22: si no se ha movido"
+  },
+  {
+   "id": "8889-gonzalo-panel-2112-1113",
+   "que": "Gonzalo (vía panel, 11:13): recogida realizada, en tránsito en Cáceres",
+   "ambito": {
+    "leas": "LEAS-8889",
+    "centro": "Belladonna Cáceres",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "Gonzalo (vía panel, 11:13): recogida realizada, en tránsito en Cáceres",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T11:13",
+   "revive_si": "2026-12-23: si no se ha movido"
+  },
+  {
+   "id": "8615-gonzalo-panel-2112-1149",
+   "que": "Gonzalo (vía panel, 11:49): la llamada queda el 22/12 a las 11:30",
+   "ambito": {
+    "leas": "LEAS-8615",
+    "centro": "Smart Duck Caen",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "Gonzalo (vía panel, 11:49): la llamada queda el 22/12 a las 11:30",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T11:49",
+   "revive_si": "2026-12-22: si no se ha hecho la llamada"
+  },
+  {
+   "id": "9113-gonzalo-panel-2112-1127",
+   "que": "Gonzalo (11:27-11:37): es el umbilical, no están paradas; pide el movimiento (CTT …6374)",
+   "ambito": {
+    "leas": "LEAS-9113",
+    "centro": "Laser Factory Granollers",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "Gonzalo (11:27-11:37): es el umbilical, no están paradas; pide el movimiento (CTT …6374)",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-21T11:27",
+   "revive_si": "2026-12-23: si no se ha movido"
   }
  ],
  "enlaces": [
