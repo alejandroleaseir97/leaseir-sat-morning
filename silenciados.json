@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T09:36",
+ "actualizado": "2026-12-22T09:39",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25084,7 +25084,7 @@
    "cuando": "2026-12-15T12:09",
    "revive_si": "2026-12-18: si sigue sin nota",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Sin novedad desde el 15/12: vuelve como punto"
    }
   },
@@ -25162,7 +25162,7 @@
    "cuando": "2026-12-16T10:04",
    "revive_si": "2026-12-22: si no ha llegado",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Ya en taller, sin técnico: vuelve como punto"
    }
   },
@@ -25594,7 +25594,7 @@
    "cuando": "2026-12-17T11:54",
    "revive_si": "2026-12-22: si no consta la visita",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "No consta la visita del 21/12: vuelve como punto"
    }
   },
@@ -26326,7 +26326,7 @@
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-22: si no se ha movido",
    "caducado": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Se movió: CTT lo recogió el 21/12"
    }
   },
@@ -26344,7 +26344,7 @@
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-22: si no se ha movido",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Sin movimiento: vuelve como punto"
    }
   },
@@ -26362,7 +26362,7 @@
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-22: si no se ha movido",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Sustitución parada en Cádiz por la factura: vuelve como punto"
    }
   },
@@ -26398,7 +26398,7 @@
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-22: si no se ha movido",
    "caducado": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Se movió: la sustitución se entregó y la recogida está pedida (lo cubre 8848-dhl-2112-1810)"
    }
   },
@@ -26416,7 +26416,7 @@
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-22: si no se ha movido",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Sigue sin tracking: vuelve como punto"
    }
   },
@@ -26434,7 +26434,7 @@
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-22: si no se ha movido",
    "caducado": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Sin cambios: renovado hasta 2026-12-28"
    }
   },
@@ -26452,7 +26452,7 @@
    "cuando": "2026-12-21T09:30",
    "revive_si": "2026-12-22: si no se ha movido",
    "caducado": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "LEAS-9086 cerrado"
    }
   },
@@ -26708,7 +26708,7 @@
    "cuando": "2026-12-21T10:39",
    "revive_si": "2026-12-22: si no se ha movido",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "CTT con incidencia en la recogida: vuelve como punto"
    }
   },
@@ -26726,7 +26726,7 @@
    "cuando": "2026-12-21T11:17",
    "revive_si": "2026-12-22: si no se ha movido",
    "caducado": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Se movió: en tránsito en Gipuzkoa el 21/12"
    }
   },
@@ -26758,7 +26758,7 @@
    "cuando": "2026-12-21T10:44",
    "revive_si": "2026-12-22: si no se ha movido",
    "caducado": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Se movió: en tránsito por Valladolid el 22/12"
    }
   },
@@ -26776,7 +26776,7 @@
    "cuando": "2026-12-21T10:25",
    "revive_si": "2026-12-22: si no se ha movido",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "Elha contestó el 21/12 y falta aclarar la sustitución: vuelve como punto"
    }
   },
@@ -26808,7 +26808,7 @@
    "cuando": "2026-12-21T11:49",
    "revive_si": "2026-12-22: si no se ha hecho la llamada",
    "revivido": {
-    "fecha": "2026-12-22T09:36",
+    "fecha": "2026-12-22T09:39",
     "motivo": "La llamada es el 22/12 a las 11:30: vuelve como punto"
    }
   },
