@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T09:39",
+ "actualizado": "2026-12-22T12:35",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26894,7 +26894,11 @@
    "porque": "Gonzalo (vía panel, 19:11): «Está gestionado»; Carlos Mora va la semana que viene",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T19:11",
-   "revive_si": "2026-12-28: si no se ha movido"
+   "revive_si": "2026-12-28: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-22T12:35",
+    "motivo": "El frontal parece perdido por CTT (22/12): vuelve como punto"
+   }
   },
   {
    "id": "8554-pasada-2212-0930",
@@ -26979,6 +26983,20 @@
    "quien": "pasada",
    "cuando": "2026-12-22T09:30",
    "revive_si": "2026-12-24: si no consta la entrada"
+  },
+  {
+   "id": "deseja-gonzalo-2212-1203",
+   "que": "Gonzalo contestó el 22/12 a las 12:03: Arturas tiene que ir a la clínica a revisar válvulas y temperaturas",
+   "ambito": {
+    "leas": "",
+    "centro": "Deseja Support Group",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Gonzalo contestó el 22/12 a las 12:03: Arturas tiene que ir a la clínica a revisar válvulas y temperaturas",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-22T12:03",
+   "revive_si": "2026-12-29: si Arturas no ha contestado"
   }
  ],
  "enlaces": [
