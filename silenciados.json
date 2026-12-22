@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T12:35",
+ "actualizado": "2026-12-22T15:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26997,6 +26997,314 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-22T12:03",
    "revive_si": "2026-12-29: si Arturas no ha contestado"
+  },
+  {
+   "id": "9107-panel-2212-1510",
+   "que": "Intervención hecha el 21/12, a la espera del parte (Cristina, 22/12 14:28)",
+   "ambito": {
+    "leas": "LEAS-9107",
+    "centro": "Dermasana Orense",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Intervención hecha el 21/12, a la espera del parte (Cristina, 22/12 14:28)",
+   "quien": "Cristina",
+   "cuando": "2026-12-22T14:28",
+   "revive_si": "2026-12-29: si no ha llegado el parte"
+  },
+  {
+   "id": "9121-panel-2212-1510",
+   "que": "Sincronis confirma la visita del 23/12 y EP está avisado (22/12, 13:05)",
+   "ambito": {
+    "leas": "LEAS-9121",
+    "centro": "Epil Point Asti",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Sincronis confirma la visita del 23/12 y EP está avisado (22/12, 13:05)",
+   "quien": "Cristina",
+   "cuando": "2026-12-22T13:05",
+   "revive_si": "2026-12-24: si no consta el resultado"
+  },
+  {
+   "id": "9133-panel-2212-1510",
+   "que": "Va Riccardo Cassani (Sincronis) el 23/12 a rellenar; EP avisado (22/12, 14:03)",
+   "ambito": {
+    "leas": "LEAS-9133",
+    "centro": "Epil Point Bergamo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Va Riccardo Cassani (Sincronis) el 23/12 a rellenar; EP avisado (22/12, 14:03)",
+   "quien": "Cristina",
+   "cuando": "2026-12-22T14:03",
+   "revive_si": "2026-12-24: si no consta el resultado"
+  },
+  {
+   "id": "8211-panel-2212-1510",
+   "que": "Borja (22/12): va una SRF nueva a Rende, se entrega el 11/01 y entonces se recoge todo; hasta entonces no se toca",
+   "ambito": {
+    "leas": "LEAS-8211",
+    "centro": "Centro Unico Rende",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): va una SRF nueva a Rende, se entrega el 11/01 y entonces se recoge todo; hasta entonces no se toca",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-12: si no se ha recogido"
+  },
+  {
+   "id": "8585-panel-2212-1510",
+   "que": "Borja (22/12): Rende no se toca hasta la entrega de la SRF nueva el 11/01",
+   "ambito": {
+    "leas": "LEAS-8585",
+    "centro": "Centro Unico Rende",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): Rende no se toca hasta la entrega de la SRF nueva el 11/01",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-12: si sigue sin entrada"
+  },
+  {
+   "id": "rende-00024-panel-2212-1510",
+   "que": "Borja (22/12): va una SRF nueva el 11/01 y se recoge todo lo que hay allí",
+   "ambito": {
+    "leas": "",
+    "centro": "Centro Unico Rende · backup SRF00024",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): va una SRF nueva el 11/01 y se recoge todo lo que hay allí",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-12: si no se ha recogido"
+  },
+  {
+   "id": "8814-panel-2212-1510",
+   "que": "Isaac preguntó a Libia el 22/12 (13:56) si se puede recoger la averiada",
+   "ambito": {
+    "leas": "LEAS-8814",
+    "centro": "Centro Unico Libia",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac preguntó a Libia el 22/12 (13:56) si se puede recoger la averiada",
+   "quien": "Isaac",
+   "cuando": "2026-12-22T13:56",
+   "revive_si": "2026-12-24: si no contestan o no hay recogida"
+  },
+  {
+   "id": "8927-panel-2212-1510",
+   "que": "Isaac (22/12, 12:46): nueva recogida pedida a CTT; la sustitución LEAS-8929 en préstamo",
+   "ambito": {
+    "leas": "LEAS-8927",
+    "centro": "Laser Factory",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (22/12, 12:46): nueva recogida pedida a CTT; la sustitución LEAS-8929 en préstamo",
+   "quien": "Isaac",
+   "cuando": "2026-12-22T12:46",
+   "revive_si": "2026-12-24: si CTT no ha recogido"
+  },
+  {
+   "id": "9034-panel-2212-1510",
+   "que": "Isaac (22/12, 13:14): material enviado y GEE va después de Reyes",
+   "ambito": {
+    "leas": "LEAS-9034",
+    "centro": "Cleanbody La Orotava",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (22/12, 13:14): material enviado y GEE va después de Reyes",
+   "quien": "Isaac",
+   "cuando": "2026-12-22T13:14",
+   "revive_si": "2027-01-08: si no hay fecha de visita"
+  },
+  {
+   "id": "8857-panel-2212-1510",
+   "que": "Isaac (22/12, 12:43): reclamado varias veces, se lo vuelve a decir",
+   "ambito": {
+    "leas": "LEAS-8857",
+    "centro": "Elha Obispo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (22/12, 12:43): reclamado varias veces, se lo vuelve a decir",
+   "quien": "Isaac",
+   "cuando": "2026-12-22T12:43",
+   "revive_si": "2026-12-28: si Elha no contesta"
+  },
+  {
+   "id": "9126-panel-2212-1510",
+   "que": "DHL Parcel recogió la sustitución LEAS-9127 el 22/12 a las 13:37 en Madrid",
+   "ambito": {
+    "leas": "LEAS-9126",
+    "centro": "SinVello Sevilla Nervión",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Parcel recogió la sustitución LEAS-9127 el 22/12 a las 13:37 en Madrid",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-22T13:37",
+   "revive_si": "2026-12-28: si no se ha entregado o la averiada sigue sin recogida"
+  },
+  {
+   "id": "8801-panel-2212-1510",
+   "que": "Isaac (22/12, 13:50): enviado, presupuesto aceptado y en reparto",
+   "ambito": {
+    "leas": "LEAS-8801",
+    "centro": "Zugan Beasain",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (22/12, 13:50): enviado, presupuesto aceptado y en reparto",
+   "quien": "Isaac",
+   "cuando": "2026-12-22T13:50",
+   "revive_si": "2026-12-24: si no se ha entregado o la sustitución LEAS-8925 sigue sin recogida"
+  },
+  {
+   "id": "4908-panel-2212-1510",
+   "que": "Borja pidió el envío a BPR el 22/12 (correo, 13:43)",
+   "ambito": {
+    "leas": "LEAS-4908",
+    "centro": "Elha Pintor Felo Monzón",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja pidió el envío a BPR el 22/12 (correo, 13:43)",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:43",
+   "revive_si": "2026-12-28: si no ha salido"
+  },
+  {
+   "id": "8721-panel-2212-1510",
+   "que": "Isaac (22/12, 13:50): reparado y en el almacén; lo recoge el cliente o dice dónde mandarlo",
+   "ambito": {
+    "leas": "LEAS-8721",
+    "centro": "Daniel Jaramillo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (22/12, 13:50): reparado y en el almacén; lo recoge el cliente o dice dónde mandarlo",
+   "quien": "Isaac",
+   "cuando": "2026-12-22T13:50",
+   "revive_si": "2027-01-08: si sigue en el almacén"
+  },
+  {
+   "id": "8841-panel-2212-1510",
+   "que": "Material recibido; Cristina pidió a GEE organizar la visita (22/12, 14:21)",
+   "ambito": {
+    "leas": "LEAS-8841",
+    "centro": "Elha Elexabarri",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Material recibido; Cristina pidió a GEE organizar la visita (22/12, 14:21)",
+   "quien": "Cristina",
+   "cuando": "2026-12-22T14:21",
+   "revive_si": "2026-12-29: si GEE no da fecha"
+  },
+  {
+   "id": "9053-panel-2212-1510",
+   "que": "Cristina (22/12, 14:33): a la espera de que organicen la intervención",
+   "ambito": {
+    "leas": "LEAS-9053",
+    "centro": "Elha Yébenes",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Cristina (22/12, 14:33): a la espera de que organicen la intervención",
+   "quien": "Cristina",
+   "cuando": "2026-12-22T14:33",
+   "revive_si": "2026-12-29: si no hay fecha"
+  },
+  {
+   "id": "8783-panel-2212-1510",
+   "que": "Isaac (22/12, 13:51): está en ello el técnico",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (22/12, 13:51): está en ello el técnico",
+   "quien": "Isaac",
+   "cuando": "2026-12-22T13:51",
+   "revive_si": "2026-12-28: si sigue sin diagnóstico"
+  },
+  {
+   "id": "9010-panel-2212-1510",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-9010",
+    "centro": "Unico Roma Est",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9019-panel-2212-1510",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-9019",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8940-panel-2212-1510",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-8940",
+    "centro": "Elha Baricentro",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8941-panel-2212-1510",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-8941",
+    "centro": "Centro Unico Bologna",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8949-panel-2212-1510",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-8949",
+    "centro": "Epil Point Valle Aurelia",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "Borja",
+   "cuando": "2026-12-22T13:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
   }
  ],
  "enlaces": [
