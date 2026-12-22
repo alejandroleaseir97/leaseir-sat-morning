@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T18:14",
+ "actualizado": "2026-12-22T20:51",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -27403,6 +27403,20 @@
    "quien": "Isaac",
    "cuando": "2026-12-22T17:39",
    "revive_si": "2026-12-24: si CTT no la ha recogido"
+  },
+  {
+   "id": "9115-dhl-2212-2010",
+   "que": "DHL Express ya lo tiene en tránsito desde Milán (MCP, 22/12), entrega prevista el 23/12",
+   "ambito": {
+    "leas": "LEAS-9115",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "DHL Express ya lo tiene en tránsito desde Milán (MCP, 22/12), entrega prevista el 23/12",
+   "quien": "pasada",
+   "cuando": "2026-12-22T20:50",
+   "revive_si": "2026-12-24: si no ha llegado a Gijón"
   }
  ],
  "enlaces": [
