@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-21T20:20",
+ "actualizado": "2026-12-22T09:36",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -25082,7 +25082,11 @@
    "porque": "Ernesto (Jira 15/12 12:09): vuelve a reparación, umbilical rajado en el casquillo",
    "quien": "Ernesto",
    "cuando": "2026-12-15T12:09",
-   "revive_si": "2026-12-18: si sigue sin nota"
+   "revive_si": "2026-12-18: si sigue sin nota",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Sin novedad desde el 15/12: vuelve como punto"
+   }
   },
   {
    "id": "joulemex-gonzalo-1612-0956",
@@ -25156,7 +25160,11 @@
    "porque": "Gonzalo (Jira 10:04): «Gestionado transporte» (DHL Express en tránsito, entrega 21/12)",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:04",
-   "revive_si": "2026-12-22: si no ha llegado"
+   "revive_si": "2026-12-22: si no ha llegado",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Ya en taller, sin técnico: vuelve como punto"
+   }
   },
   {
    "id": "8866-gonzalo-1612-1015",
@@ -25584,7 +25592,11 @@
    "porque": "Sincronis agendó la visita con Bruno para el lunes 21/12 (correo 11:54)",
    "quien": "Gonzalo",
    "cuando": "2026-12-17T11:54",
-   "revive_si": "2026-12-22: si no consta la visita"
+   "revive_si": "2026-12-22: si no consta la visita",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "No consta la visita del 21/12: vuelve como punto"
+   }
   },
   {
    "id": "8977-mora-1712-1115",
@@ -26312,7 +26324,11 @@
    "porque": "SinVello dijo el viernes 19:11 que ya se recogió; CTT aún «grabado» (MCP 09:3x): se mira mañana",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Se movió: CTT lo recogió el 21/12"
+   }
   },
   {
    "id": "8977-pasada-2112-0930",
@@ -26326,7 +26342,11 @@
    "porque": "Caja en tránsito (Gonzalo, viernes 17:03); el envío de DHL de LEAS-8796 lleva su referencia 90501",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Sin movimiento: vuelve como punto"
+   }
   },
   {
    "id": "9026-pasada-2112-0930",
@@ -26340,7 +26360,11 @@
    "porque": "La sustitución LEAS-9033 va en tránsito (Algeciras 19/12, MCP 09:3x)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Sustitución parada en Cádiz por la factura: vuelve como punto"
+   }
   },
   {
    "id": "9034-pasada-2112-0930",
@@ -26372,7 +26396,11 @@
    "porque": "La sustitución LEAS-9042 va en tránsito por Madrid hoy (MCP 09:3x)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Se movió: la sustitución se entregó y la recogida está pedida (lo cubre 8848-dhl-2112-1810)"
+   }
   },
   {
    "id": "9002-pasada-2112-0930",
@@ -26386,7 +26414,11 @@
    "porque": "Gonzalo (viernes): lo envían ellos; sin tracking todavía",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Sigue sin tracking: vuelve como punto"
+   }
   },
   {
    "id": "8975-pasada-2112-0930",
@@ -26400,7 +26432,11 @@
    "porque": "Esperan la sustitución LEAS-9098 (Solicitado); GEE no va hasta el 27/01",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Sin cambios: renovado hasta 2026-12-28"
+   }
   },
   {
    "id": "9086-pasada-2112-0930",
@@ -26414,7 +26450,11 @@
    "porque": "Sincronis mueve el material (Gonzalo, viernes 17:55); la SUSTQUAD012 llega a Gijón el 23/12",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "LEAS-9086 cerrado"
+   }
   },
   {
    "id": "8674-pasada-2112-0930",
@@ -26666,7 +26706,11 @@
    "porque": "Gonzalo (10:39): pedida y reclamada; nuevo CTT …8590 grabado hoy",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T10:39",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "CTT con incidencia en la recogida: vuelve como punto"
+   }
   },
   {
    "id": "9025-gonzalo-panel-2112-1117",
@@ -26680,7 +26724,11 @@
    "porque": "Gonzalo (vía panel, 11:17): se reclama a DHL por teléfono",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T11:17",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Se movió: en tránsito en Gipuzkoa el 21/12"
+   }
   },
   {
    "id": "8753-dhl-2112-1114",
@@ -26708,7 +26756,11 @@
    "porque": "Gonzalo (vía panel, 10:44): se les pide la recogida (DHL Parcel 21/12)",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T10:44",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Se movió: en tránsito por Valladolid el 22/12"
+   }
   },
   {
    "id": "8857-gonzalo-panel-2112-1025",
@@ -26722,7 +26774,11 @@
    "porque": "Gonzalo (vía panel, 10:25): se pregunta de nuevo a Elha",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T10:25",
-   "revive_si": "2026-12-22: si no se ha movido"
+   "revive_si": "2026-12-22: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "Elha contestó el 21/12 y falta aclarar la sustitución: vuelve como punto"
+   }
   },
   {
    "id": "8889-gonzalo-panel-2112-1113",
@@ -26750,7 +26806,11 @@
    "porque": "Gonzalo (vía panel, 11:49): la llamada queda el 22/12 a las 11:30",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T11:49",
-   "revive_si": "2026-12-22: si no se ha hecho la llamada"
+   "revive_si": "2026-12-22: si no se ha hecho la llamada",
+   "revivido": {
+    "fecha": "2026-12-22T09:36",
+    "motivo": "La llamada es el 22/12 a las 11:30: vuelve como punto"
+   }
   },
   {
    "id": "9113-gonzalo-panel-2112-1127",
@@ -26835,6 +26895,90 @@
    "quien": "Gonzalo",
    "cuando": "2026-12-21T19:11",
    "revive_si": "2026-12-28: si no se ha movido"
+  },
+  {
+   "id": "8554-pasada-2212-0930",
+   "que": "CTT lo recogió el 21/12, camino de Gijón (MCP 22/12)",
+   "ambito": {
+    "leas": "LEAS-8554",
+    "centro": "SinVello Écija",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "CTT lo recogió el 21/12, camino de Gijón (MCP 22/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-22T09:30",
+   "revive_si": "2026-12-23: si no se ha movido"
+  },
+  {
+   "id": "9025-pasada-2212-0930",
+   "que": "DHL Parcel en tránsito, Gipuzkoa 21/12 (MCP 22/12)",
+   "ambito": {
+    "leas": "LEAS-9025",
+    "centro": "Malie Urbil",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "DHL Parcel en tránsito, Gipuzkoa 21/12 (MCP 22/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-22T09:30",
+   "revive_si": "2026-12-23: si no se ha movido"
+  },
+  {
+   "id": "9039-pasada-2212-0930",
+   "que": "DHL Parcel en tránsito, Valladolid 22/12 (MCP 22/12)",
+   "ambito": {
+    "leas": "LEAS-9039",
+    "centro": "SinVello A Coruña",
+    "cliente": "",
+    "tipo": "ruta"
+   },
+   "porque": "DHL Parcel en tránsito, Valladolid 22/12 (MCP 22/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-22T09:30",
+   "revive_si": "2026-12-23: si no se ha movido"
+  },
+  {
+   "id": "8975-pasada-2212-0930",
+   "que": "Esperan la sustitución LEAS-9098 (Solicitado); GEE no va hasta el 27/01",
+   "ambito": {
+    "leas": "LEAS-8975",
+    "centro": "Avanti Los Realejos",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "Esperan la sustitución LEAS-9098 (Solicitado); GEE no va hasta el 27/01",
+   "quien": "pasada",
+   "cuando": "2026-12-22T09:30",
+   "revive_si": "2026-12-28: si no se ha movido"
+  },
+  {
+   "id": "8398-pasada-2212-0930",
+   "que": "En espera: Epil Point valora si se recoge (Cristina, 15/12)",
+   "ambito": {
+    "leas": "LEAS-8398",
+    "centro": "Epil Point Formia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "En espera: Epil Point valora si se recoge (Cristina, 15/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-22T09:30",
+   "revive_si": "2026-12-28: si no se ha movido"
+  },
+  {
+   "id": "9078-pasada-2212-0930",
+   "que": "DHL Express en tránsito por Vitoria el 22/12, entrega el 23/12",
+   "ambito": {
+    "leas": "LEAS-9078",
+    "centro": "Epil Point Lucca",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "DHL Express en tránsito por Vitoria el 22/12, entrega el 23/12",
+   "quien": "pasada",
+   "cuando": "2026-12-22T09:30",
+   "revive_si": "2026-12-24: si no consta la entrada"
   }
  ],
  "enlaces": [
