@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-22T20:51",
+ "actualizado": "2026-12-23T08:15",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -22808,7 +22808,11 @@
    "porque": "Gonzalo (vía panel, 19:41): En cola",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:41",
-   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "8299-gonzalo-panel-0912-1941",
@@ -22858,7 +22862,11 @@
    "porque": "Gonzalo (vía panel, 19:41): En cola",
    "quien": "Gonzalo (panel)",
    "cuando": "2026-12-09T19:41",
-   "revive_si": "2026-12-14: si no hay nota nueva de contenido"
+   "revive_si": "2026-12-14: si no hay nota nueva de contenido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8625-gonzalo-panel-0912-1941",
@@ -23260,7 +23268,11 @@
    "porque": "ESTÁ EN ESPERA PORQUE NO RESPONDEN EL CHAT Y NO SE PUEDE ENVIAR MATERIAL SIN ELLO",
    "quien": "Gonzalo (vía panel)",
    "cuando": "2026-12-10T11:26",
-   "revive_si": "2026-12-17: espera de cliente, 5 días laborables"
+   "revive_si": "2026-12-17: espera de cliente, 5 días laborables",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8851-cristina-nota-1012-1117",
@@ -23328,7 +23340,11 @@
    "porque": "EP (Fabio, 11:44, apuntado por Cristina 11:54): no organizar todavía la recogida del 40330, lo valoran ellos",
    "quien": "Cristina (Jira) / EP",
    "cuando": "2026-12-10T11:54",
-   "revive_si": "2026-12-17: espera de EP, 5 días laborables"
+   "revive_si": "2026-12-17: espera de EP, 5 días laborables",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8887-cristina-nota-1012-1132",
@@ -24122,7 +24138,11 @@
    "porque": "Gonzalo (vía panel, 11:52): «En manos de Oliver»",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T11:52",
-   "revive_si": "2026-12-18: si no hay decisión apuntada"
+   "revive_si": "2026-12-18: si no hay decisión apuntada",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8538-gonzalo-panel-1112-1158",
@@ -24190,7 +24210,11 @@
    "porque": "Cristina (nota 11:13): la intervención es la semana que viene, entre el jueves y el viernes",
    "quien": "Cristina",
    "cuando": "2026-12-11T11:13",
-   "revive_si": "2026-12-18: si no consta la visita"
+   "revive_si": "2026-12-18: si no consta la visita",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "4443-reabierto-1112-1043",
@@ -24674,7 +24698,11 @@
    "porque": "Gonzalo (vía panel, 13:53): «En cola»",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T13:53",
-   "revive_si": "2026-12-17: si sigue sin diagnóstico ni presupuesto"
+   "revive_si": "2026-12-17: si sigue sin diagnóstico ni presupuesto",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8898-gonzalo-panel-1412-1402",
@@ -24760,7 +24788,11 @@
    "porque": "LEAS-9010 abierto (16:07) en «Gestionado transporte»; Borja mandó la etiqueta (SRF unico italia 15:58), DHL Express grabado",
    "quien": "Borja",
    "cuando": "2026-12-14T16:07",
-   "revive_si": "2026-12-17: si DHL sigue sin recoger"
+   "revive_si": "2026-12-17: si DHL sigue sin recoger",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "ideal-gonzalo-1412-1732",
@@ -24896,7 +24928,11 @@
    "porque": "Gonzalo (vía panel 14/12 18:34): se ha puesto el link de ubicación",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T18:34",
-   "revive_si": "2026-12-17: si sigue sin recoger"
+   "revive_si": "2026-12-17: si sigue sin recoger",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8345-nuestro-gonzalo-1412-1835",
@@ -24982,7 +25018,11 @@
    "porque": "Gonzalo (vía panel 14/12 19:00): ha llegado a Elha León (traslado)",
    "quien": "Gonzalo",
    "cuando": "2026-12-14T19:00",
-   "revive_si": "2026-12-17: si sigue en «Gestionado transporte»"
+   "revive_si": "2026-12-17: si sigue en «Gestionado transporte»",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8949-recogida-gonzalo-1412-1903",
@@ -25132,7 +25172,11 @@
    "porque": "Gonzalo (Jira 10:05): «Caja en tránsito»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:05",
-   "revive_si": "2026-12-18: si sigue sin recoger"
+   "revive_si": "2026-12-18: si sigue sin recoger",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9014-gonzalo-1612-1032",
@@ -25146,7 +25190,11 @@
    "porque": "Gonzalo (Jira 10:32): «Tiene que llegar»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:32",
-   "revive_si": "2026-12-18: si sigue sin recoger"
+   "revive_si": "2026-12-18: si sigue sin recoger",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9019-gonzalo-1612-1004",
@@ -25178,7 +25226,11 @@
    "porque": "Gonzalo (Jira 10:15): «En tránsito»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:15",
-   "revive_si": "2026-12-17: si no ha llegado"
+   "revive_si": "2026-12-17: si no ha llegado",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "8979-gonzalo-1612-1011",
@@ -25192,7 +25244,11 @@
    "porque": "Gonzalo (Jira 10:11): «Se pidió ayer tienen que recoger hoy»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:11",
-   "revive_si": "2026-12-17: si no consta recogido"
+   "revive_si": "2026-12-17: si no consta recogido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8554-gonzalo-1612-1041",
@@ -25206,7 +25262,11 @@
    "porque": "Gonzalo (Jira 10:41): «Se ha reclamado»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:41",
-   "revive_si": "2026-12-18: si sigue sin entrada"
+   "revive_si": "2026-12-18: si sigue sin entrada",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8895-gonzalo-1612-1025",
@@ -25220,7 +25280,11 @@
    "porque": "Gonzalo (Jira 10:25): «Se entrega hoy que no significa que esté entregado»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:25",
-   "revive_si": "2026-12-17: si sigue sin recogida pedida"
+   "revive_si": "2026-12-17: si sigue sin recogida pedida",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8796-gonzalo-1612-1011",
@@ -25234,7 +25298,11 @@
    "porque": "Gonzalo (Jira 10:11): «Se ha enviado la consola de vuelta para recoger la suya»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T10:11",
-   "revive_si": "2026-12-18: si sigue sin entrada"
+   "revive_si": "2026-12-18: si sigue sin entrada",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9001-cristina-1612-1229",
@@ -25280,7 +25348,11 @@
    "porque": "DHL Express en tránsito en Milán sin incidencia, entrega prevista 17/12 (MCP 12:3x)",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T12:40",
-   "revive_si": "2026-12-17: si no se ha entregado"
+   "revive_si": "2026-12-17: si no se ha entregado",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "ideal-gonzalo-1612-1345",
@@ -25322,7 +25394,11 @@
    "porque": "Gonzalo (panel 13:45): «Es nuestra»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:45",
-   "revive_si": "2026-12-18: si sigue sin plan de recogida"
+   "revive_si": "2026-12-18: si sigue sin plan de recogida",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9025-gonzalo-1612-1347",
@@ -25336,7 +25412,11 @@
    "porque": "Gonzalo (panel 13:47): «Pone que llega mañana»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:47",
-   "revive_si": "2026-12-18: si sigue sin recogida pedida"
+   "revive_si": "2026-12-18: si sigue sin recogida pedida",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "9034-gonzalo-1612-1347",
@@ -25350,7 +25430,11 @@
    "porque": "Gonzalo (panel 13:47): «Entrega prevista mañana»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:47",
-   "revive_si": "2026-12-18: si sigue sin recogida pedida"
+   "revive_si": "2026-12-18: si sigue sin recogida pedida",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9037-gonzalo-1612-1307",
@@ -25378,7 +25462,11 @@
    "porque": "Gonzalo (panel 13:14): «En cola»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:14",
-   "revive_si": "2026-12-18: si sigue sin nota"
+   "revive_si": "2026-12-18: si sigue sin nota",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8960-gonzalo-1612-1314",
@@ -25392,7 +25480,11 @@
    "porque": "Gonzalo (panel 13:14): «En cola»; pasó a presupuesto preparado",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:14",
-   "revive_si": "2026-12-18: si el presupuesto no consta enviado"
+   "revive_si": "2026-12-18: si el presupuesto no consta enviado",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "4443-gonzalo-1612-1321",
@@ -25406,7 +25498,11 @@
    "porque": "Gonzalo (panel 13:21): «En reparación»; pasó a Inspección de salida",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:21",
-   "revive_si": "2026-12-18: si sigue sin devolver"
+   "revive_si": "2026-12-18: si sigue sin devolver",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8783-gonzalo-1612-1314",
@@ -25420,7 +25516,11 @@
    "porque": "Gonzalo (panel 13:14): «En cola ha llegado hoy»",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T13:14",
-   "revive_si": "2026-12-18: si sigue sin nota"
+   "revive_si": "2026-12-18: si sigue sin nota",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8102-gonzalo-1612-1313",
@@ -25522,7 +25622,11 @@
    "porque": "Recogida pedida: «Gestionado transporte» con CTT hoy a las 17:48",
    "quien": "Gonzalo",
    "cuando": "2026-12-16T17:48",
-   "revive_si": "2026-12-18: si CTT sigue sin movimientos"
+   "revive_si": "2026-12-18: si CTT sigue sin movimientos",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "zurimed-isaac-1712-0930",
@@ -25550,7 +25654,11 @@
    "porque": "Abierto LEAS-9078 y etiqueta DHL Express mandada a EP hoy a las 09:05",
    "quien": "Borja",
    "cuando": "2026-12-17T09:05",
-   "revive_si": "2026-12-19: si DHL no lo ha recogido"
+   "revive_si": "2026-12-19: si DHL no lo ha recogido",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "taranto-sat-1612-1817",
@@ -25610,7 +25718,11 @@
    "porque": "Lo que falta a Mora para Vic es el frontal de LEAS-8898 (SAT 11:15), no LEAS-8977",
    "quien": "Gonzalo",
    "cuando": "2026-12-17T11:15",
-   "revive_si": "2026-12-18: si sigue sin recoger"
+   "revive_si": "2026-12-18: si sigue sin recoger",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "belgica-30354-1712-1408",
@@ -26468,7 +26580,11 @@
    "porque": "Recogida pedida el viernes («Gestionada recogida»)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8622-pasada-2112-0930",
@@ -26482,7 +26598,11 @@
    "porque": "Va con LEAS-8674 («Gestionada recogida»)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8229-pasada-2112-0930",
@@ -26496,7 +26616,11 @@
    "porque": "Recogida pedida el viernes («Gestionada recogida»)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8552-pasada-2112-0930",
@@ -26510,7 +26634,11 @@
    "porque": "Gonzalo (viernes): está todo correcto («Gestionada recogida»)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8830-pasada-2112-0930",
@@ -26524,7 +26652,11 @@
    "porque": "Recogida reclamada con nueva etiqueta DHL (viernes 12:42)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8913-pasada-2112-0930",
@@ -26538,7 +26670,11 @@
    "porque": "Va con LEAS-8830",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8872-pasada-2112-0930",
@@ -26552,7 +26688,11 @@
    "porque": "Recogida pedida el viernes («Gestionada recogida»)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9054-pasada-2112-0930",
@@ -26566,7 +26706,11 @@
    "porque": "Esperan fechas de Sincronis (Cristina, viernes 12:00)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "9005-pasada-2112-0930",
@@ -26594,7 +26738,11 @@
    "porque": "Dirección de Corpoderm para el material (Gonzalo 14/12); sin cambios",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "7923-pasada-2112-0930",
@@ -26608,7 +26756,11 @@
    "porque": "Es nuestra, en cola (Gonzalo, viernes 17:56)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8345-pasada-2112-0930",
@@ -26636,7 +26788,11 @@
    "porque": "Pendiente de pago (Gonzalo, viernes 13:22)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8538-pasada-2112-0930",
@@ -26650,7 +26806,11 @@
    "porque": "Esperan más manípulos y salen en grupo (Gonzalo, viernes)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8668-pasada-2112-0930",
@@ -26664,7 +26824,11 @@
    "porque": "Esperan más manípulos y salen en grupo (Gonzalo, viernes)",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8788-pasada-2112-0930",
@@ -26742,7 +26906,11 @@
    "porque": "DHL Parcel: «recogida realizada» el 21/12 11:14 (dhl.com, 12:3x); Gonzalo 10:22 pidió la recogida",
    "quien": "pasada",
    "cuando": "2026-12-21T11:14",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "9039-gonzalo-panel-2112-1044",
@@ -26792,7 +26960,11 @@
    "porque": "Gonzalo (vía panel, 11:13): recogida realizada, en tránsito en Cáceres",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T11:13",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8615-gonzalo-panel-2112-1149",
@@ -26824,7 +26996,11 @@
    "porque": "Gonzalo (11:27-11:37): es el umbilical, no están paradas; pide el movimiento (CTT …6374)",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T11:27",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9094-gonzalo-panel-2112-1400",
@@ -26838,7 +27014,11 @@
    "porque": "Gonzalo (vía panel, 14:00): ya está puesto el link de ubicación",
    "quien": "Gonzalo",
    "cuando": "2026-12-21T14:00",
-   "revive_si": "2026-12-23: si no ha llegado"
+   "revive_si": "2026-12-23: si no ha llegado",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "prato-pedal-borja-2112-1559",
@@ -26866,7 +27046,11 @@
    "porque": "pasó a «Gestionado transporte» y Euroma2 (SRF 17:47) confirma que el manípulo 00020 funciona y la SUST013 está lista para recoger",
    "quien": "Isaac",
    "cuando": "2026-12-21T17:47",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8848-dhl-2112-1810",
@@ -26880,7 +27064,11 @@
    "porque": "recogidas de la averiada y de la susti LEAS-8858 pedidas a DHL Parcel el 21/12 (MCP 18:1x)",
    "quien": "pasada",
    "cuando": "2026-12-21T18:10",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "8898-panel-2112-1911",
@@ -26912,7 +27100,11 @@
    "porque": "CTT lo recogió el 21/12, camino de Gijón (MCP 22/12)",
    "quien": "pasada",
    "cuando": "2026-12-22T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "caducado": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "vencido el 23/12; revisado uno a uno"
+   }
   },
   {
    "id": "9025-pasada-2212-0930",
@@ -26926,7 +27118,11 @@
    "porque": "DHL Parcel en tránsito, Gipuzkoa 21/12 (MCP 22/12)",
    "quien": "pasada",
    "cuando": "2026-12-22T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "9039-pasada-2212-0930",
@@ -26940,7 +27136,11 @@
    "porque": "DHL Parcel en tránsito, Valladolid 22/12 (MCP 22/12)",
    "quien": "pasada",
    "cuando": "2026-12-22T09:30",
-   "revive_si": "2026-12-23: si no se ha movido"
+   "revive_si": "2026-12-23: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "8975-pasada-2212-0930",
@@ -26982,7 +27182,11 @@
    "porque": "DHL Express en tránsito por Vitoria el 22/12, entrega el 23/12",
    "quien": "pasada",
    "cuando": "2026-12-22T09:30",
-   "revive_si": "2026-12-24: si no consta la entrada"
+   "revive_si": "2026-12-24: si no consta la entrada",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "deseja-gonzalo-2212-1203",
@@ -27262,7 +27466,11 @@
    "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
    "quien": "Borja",
    "cuando": "2026-12-22T13:30",
-   "revive_si": "2027-01-05: si sigue sin técnico"
+   "revive_si": "2027-01-05: si sigue sin técnico",
+   "revivido": {
+    "fecha": "2026-12-23T08:15",
+    "motivo": "revisión a fondo del 23/12: vuelve a ser punto"
+   }
   },
   {
    "id": "8940-panel-2212-1510",
@@ -27417,6 +27625,594 @@
    "quien": "pasada",
    "cuando": "2026-12-22T20:50",
    "revive_si": "2026-12-24: si no ha llegado a Gijón"
+  },
+  {
+   "id": "7420-prof-2312",
+   "que": "Pendiente de pago (Gonzalo, 18/12); lo lleva cobros",
+   "ambito": {
+    "leas": "LEAS-7420",
+    "centro": "Medical & Aesthetics Solutions",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pendiente de pago (Gonzalo, 18/12); lo lleva cobros",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-08: si sigue sin pagar"
+  },
+  {
+   "id": "7923-prof-2312",
+   "que": "Pasó a «En reparación» el 22/12",
+   "ambito": {
+    "leas": "LEAS-7923",
+    "centro": "Clínica Tres Palacios",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasó a «En reparación» el 22/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-05: si no se ha movido"
+  },
+  {
+   "id": "8538-prof-2312",
+   "que": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
+   "ambito": {
+    "leas": "LEAS-8538",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no se ha entregado"
+  },
+  {
+   "id": "8532-prof-2312",
+   "que": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
+   "ambito": {
+    "leas": "LEAS-8532",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no se ha entregado"
+  },
+  {
+   "id": "8668-prof-2312",
+   "que": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
+   "ambito": {
+    "leas": "LEAS-8668",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no se ha entregado"
+  },
+  {
+   "id": "8554-prof-2312",
+   "que": "CTT lo recogió el 21/12, camino de Gijón (MCP 23/12)",
+   "ambito": {
+    "leas": "LEAS-8554",
+    "centro": "SinVello Écija",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "CTT lo recogió el 21/12, camino de Gijón (MCP 23/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8848-prof-2312",
+   "que": "DHL Parcel en tránsito por Valladolid el 23/12, igual que la sustitución LEAS-8858",
+   "ambito": {
+    "leas": "LEAS-8848",
+    "centro": "SinVello Madrid Hortaleza",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Parcel en tránsito por Valladolid el 23/12, igual que la sustitución LEAS-8858",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no consta la entrada"
+  },
+  {
+   "id": "9014-prof-2312",
+   "que": "DHL Express en tránsito desde Milán el 23/12, entrega prevista el 28/12",
+   "ambito": {
+    "leas": "LEAS-9014",
+    "centro": "Centro Unico Euroma2",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Express en tránsito desde Milán el 23/12, entrega prevista el 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-29: si no ha llegado"
+  },
+  {
+   "id": "9113-prof-2312",
+   "que": "El umbilical va por CTT (…6374), entrega prevista el 23/12",
+   "ambito": {
+    "leas": "LEAS-9113",
+    "centro": "Laser Factory Granollers",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "El umbilical va por CTT (…6374), entrega prevista el 23/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no consta entregado"
+  },
+  {
+   "id": "8889-prof-2312",
+   "que": "Recogida hecha según Gonzalo (21/12), con referencia de DHL Parcel",
+   "ambito": {
+    "leas": "LEAS-8889",
+    "centro": "Belladonna Cáceres",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida hecha según Gonzalo (21/12), con referencia de DHL Parcel",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8802-prof-2312",
+   "que": "Sincronis (correo del 22/12): dará fecha para después de Navidad",
+   "ambito": {
+    "leas": "LEAS-8802",
+    "centro": "Elha Novara",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Sincronis (correo del 22/12): dará fecha para después de Navidad",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no hay fecha"
+  },
+  {
+   "id": "8675-prof-2312",
+   "que": "Carlos Mora va el 23/12 por la mañana (WhatsApp, 22/12)",
+   "ambito": {
+    "leas": "LEAS-8675",
+    "centro": "Elha Sant Boi",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Carlos Mora va el 23/12 por la mañana (WhatsApp, 22/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-24: si no consta el resultado"
+  },
+  {
+   "id": "8895-prof-2312",
+   "que": "Ernesto le dio entrada el 22/12 (14:57); taller asigna después de la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-8895",
+    "centro": "SinVello Fuengirola",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 22/12 (14:57); taller asigna después de la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8657-prof-2312",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-8657",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8891-prof-2312",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-8891",
+    "centro": "Elha Boltaña",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9002-prof-2312",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-9002",
+    "centro": "L-Medical",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9103-prof-2312",
+   "que": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "ambito": {
+    "leas": "LEAS-9103",
+    "centro": "Miguel Parra",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8979-prof-2312",
+   "que": "Está en taller, en preparación de presupuesto desde el 21/12",
+   "ambito": {
+    "leas": "LEAS-8979",
+    "centro": "Elha Pintor Gisbert",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Está en taller, en preparación de presupuesto desde el 21/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no hay presupuesto"
+  },
+  {
+   "id": "8920-prof-2312",
+   "que": "Francisco empezó la reparación el 23/12 (07:57)",
+   "ambito": {
+    "leas": "LEAS-8920",
+    "centro": "Centro Unico Porte dell'Adige",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Francisco empezó la reparación el 23/12 (07:57)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no está terminada"
+  },
+  {
+   "id": "9100-prof-2312",
+   "que": "En taller; pasó a preparación de presupuesto el 22/12",
+   "ambito": {
+    "leas": "LEAS-9100",
+    "centro": "Elha Carducci",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En taller; pasó a preparación de presupuesto el 22/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no hay presupuesto"
+  },
+  {
+   "id": "9056-prof-2312",
+   "que": "Epil Point la tiene parada hasta nuevo aviso (Cristina, 18/12)",
+   "ambito": {
+    "leas": "LEAS-9056",
+    "centro": "Epil Point Pozzuoli",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Epil Point la tiene parada hasta nuevo aviso (Cristina, 18/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-08: si no han dicho nada"
+  },
+  {
+   "id": "9125-prof-2312",
+   "que": "Salió la BS00033 el 22/12 (ENVIOS 14:10, Fotos equipos 17:09)",
+   "ambito": {
+    "leas": "LEAS-9125",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Salió la BS00033 el 22/12 (ENVIOS 14:10, Fotos equipos 17:09)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-29: si no la han recibido"
+  },
+  {
+   "id": "9114-prof-2312",
+   "que": "Umbilical pedido en ENVIOS el 21/12 (19:00)",
+   "ambito": {
+    "leas": "LEAS-9114",
+    "centro": "Elha Dra Castells",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Umbilical pedido en ENVIOS el 21/12 (19:00)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-30: si no hay visita"
+  },
+  {
+   "id": "9156-prof-2312",
+   "que": "Pasado a Carlos Mora el 22/12; el material le llega la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-9156",
+    "centro": "Laser Factory Manresa",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasado a Carlos Mora el 22/12; el material le llega la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-04: si no hay fecha"
+  },
+  {
+   "id": "9091-prof-2312",
+   "que": "Termostato pedido en ENVIOS el 22/12 (17:59)",
+   "ambito": {
+    "leas": "LEAS-9091",
+    "centro": "Condiodo Nacho",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Termostato pedido en ENVIOS el 22/12 (17:59)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-29: si no consta enviado"
+  },
+  {
+   "id": "9022-prof-2312",
+   "que": "Válvulas enviadas por DHL Express el 15/12 (WhatsApp, 16/12); candidato a cerrar",
+   "ambito": {
+    "leas": "LEAS-9022",
+    "centro": "Distrilaser",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Válvulas enviadas por DHL Express el 15/12 (WhatsApp, 16/12); candidato a cerrar",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-08: si sigue abierto"
+  },
+  {
+   "id": "8974-prof-2312",
+   "que": "Interlocks pedidos a ENVIOS el 14/12; candidato a cerrar",
+   "ambito": {
+    "leas": "LEAS-8974",
+    "centro": "VARIO SIA",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Interlocks pedidos a ENVIOS el 14/12; candidato a cerrar",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-08: si sigue abierto"
+  },
+  {
+   "id": "8799-prof-2312",
+   "que": "Pedal pedido a ENVIOS el 30/11; candidato a cerrar",
+   "ambito": {
+    "leas": "LEAS-8799",
+    "centro": "Guadalupe Mejía",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pedal pedido a ENVIOS el 30/11; candidato a cerrar",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2027-01-08: si sigue abierto"
+  },
+  {
+   "id": "8229-prof-2312",
+   "que": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8229",
+    "centro": "Clinica Indalo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8229-prof-2312-maps",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal",
+   "ambito": {
+    "leas": "LEAS-8229",
+    "centro": "Clinica Indalo",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8552-prof-2312",
+   "que": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8552",
+    "centro": "SinVello Valladolid",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8552-prof-2312-maps",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal",
+   "ambito": {
+    "leas": "LEAS-8552",
+    "centro": "SinVello Valladolid",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8622-prof-2312",
+   "que": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8622",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8622-prof-2312-maps",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal",
+   "ambito": {
+    "leas": "LEAS-8622",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8674-prof-2312",
+   "que": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8674",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8674-prof-2312-maps",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal",
+   "ambito": {
+    "leas": "LEAS-8674",
+    "centro": "Dermasana Fuenlabrada",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8872-prof-2312",
+   "que": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8872",
+    "centro": "Savinne Clinics",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8872-prof-2312-maps",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal",
+   "ambito": {
+    "leas": "LEAS-8872",
+    "centro": "Savinne Clinics",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8830-prof-2312",
+   "que": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8830",
+    "centro": "Clinica Otro nivel",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8830-prof-2312-maps",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal",
+   "ambito": {
+    "leas": "LEAS-8830",
+    "centro": "Clinica Otro nivel",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8913-prof-2312",
+   "que": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "ambito": {
+    "leas": "LEAS-8913",
+    "centro": "Clinica Otro nivel",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución pedida el 18/12 (Gonzalo)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8913-prof-2312-maps",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal",
+   "ambito": {
+    "leas": "LEAS-8913",
+    "centro": "Clinica Otro nivel",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal",
+   "quien": "pasada",
+   "cuando": "2026-12-23T08:20",
+   "revive_si": "2026-12-28: si no ha llegado"
   }
  ],
  "enlaces": [
