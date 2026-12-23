@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T12:33",
+ "actualizado": "2026-12-23T15:18",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -27362,7 +27362,11 @@
    "porque": "DHL Parcel recogió la sustitución LEAS-9127 el 22/12 a las 13:37 en Madrid",
    "quien": "Gonzalo",
    "cuando": "2026-12-22T13:37",
-   "revive_si": "2026-12-28: si no se ha entregado o la averiada sigue sin recogida"
+   "revive_si": "2026-12-28: si no se ha entregado o la averiada sigue sin recogida",
+   "revivido": {
+    "fecha": "2026-12-23T15:18",
+    "motivo": "La sustitución llegó el 23/12: toca recoger la averiada"
+   }
   },
   {
    "id": "8801-panel-2212-1510",
@@ -28415,6 +28419,174 @@
    "quien": "pasada",
    "cuando": "2026-12-23T12:30",
    "revive_si": "2026-12-29: si no ha llegado"
+  },
+  {
+   "id": "corpoderm-sonda-2312-1510",
+   "que": "Isaac (SAT - Executive, 23/12, 13:33): la sonda se mandó el 18/12; el equipo de la pantalla es nuestro backup",
+   "ambito": {
+    "leas": "",
+    "centro": "Corpoderm",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (SAT - Executive, 23/12, 13:33): la sonda se mandó el 18/12; el equipo de la pantalla es nuestro backup",
+   "quien": "Isaac",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-30: si dicen que no ha llegado"
+  },
+  {
+   "id": "epilpoint-equipos-taller-2312-1510",
+   "que": "Cristina les contestó el 23/12 (14:42): siguen en taller, sin fecha exacta, y les irá avisando",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Cristina les contestó el 23/12 (14:42): siguen en taller, sin fecha exacta, y les irá avisando",
+   "quien": "Cristina",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-30: si vuelven a preguntar o se devuelve algo sin confirmar el destino"
+  },
+  {
+   "id": "9019-panel-2312-1510",
+   "que": "Isaac (23/12, 13:33): gestionado, DHL dice que ya está despachado",
+   "ambito": {
+    "leas": "LEAS-9019",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (23/12, 13:33): gestionado, DHL dice que ya está despachado",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-29: si no ha llegado al taller"
+  },
+  {
+   "id": "8749-panel-2312-1510",
+   "que": "Isaac (23/12, 13:33): pedida la recogida de la sustitución, todo gestionado",
+   "ambito": {
+    "leas": "LEAS-8749",
+    "centro": "Zurimed Los Fresnos",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (23/12, 13:33): pedida la recogida de la sustitución, todo gestionado",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-30: si sigue abierto"
+  },
+  {
+   "id": "9158-panel-2312-1510",
+   "que": "Innet confirma que va el 23/12 (12:38) y SinVello lo sabe",
+   "ambito": {
+    "leas": "LEAS-9158",
+    "centro": "SinVello San Sebastián de los Reyes",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Innet confirma que va el 23/12 (12:38) y SinVello lo sabe",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-24: si no consta el resultado"
+  },
+  {
+   "id": "8675-panel-2312-1510",
+   "que": "Carlos Mora: la visita se ha agendado con el centro para el 28/12 (WhatsApp, 23/12, 14:41)",
+   "ambito": {
+    "leas": "LEAS-8675",
+    "centro": "Elha Sant Boi",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Carlos Mora: la visita se ha agendado con el centro para el 28/12 (WhatsApp, 23/12, 14:41)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-29: si no consta el resultado"
+  },
+  {
+   "id": "9125-panel-2312-1510",
+   "que": "Isaac (23/12, 14:53): gestionado; sustitución LEAS-9162 pedida en ENVIOS",
+   "ambito": {
+    "leas": "LEAS-9125",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Isaac (23/12, 14:53): gestionado; sustitución LEAS-9162 pedida en ENVIOS",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-29: si no ha salido"
+  },
+  {
+   "id": "9161-panel-2312-1510",
+   "que": "Ernesto le dio entrada el 23/12 (13:23)",
+   "ambito": {
+    "leas": "LEAS-9161",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 23/12 (13:23)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8783-panel-2312-1510",
+   "que": "Presupuesto preparado el 23/12 (14:16)",
+   "ambito": {
+    "leas": "LEAS-8783",
+    "centro": "SinVello Jerez",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Presupuesto preparado el 23/12 (14:16)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-28: si no se ha enviado"
+  },
+  {
+   "id": "9167-panel-2312-1510",
+   "que": "Abierto el 23/12 a las 14:45, no bloqueante",
+   "ambito": {
+    "leas": "LEAS-9167",
+    "centro": "Elha Violón",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Abierto el 23/12 a las 14:45, no bloqueante",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-28: si sigue sin gestionar"
+  },
+  {
+   "id": "9168-panel-2312-1510",
+   "que": "DHL Express grabado el 23/12 en Santiago de Chile",
+   "ambito": {
+    "leas": "LEAS-9168",
+    "centro": "Belenus Chile",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Express grabado el 23/12 en Santiago de Chile",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-29: si no se ha recogido"
+  },
+  {
+   "id": "9125-maps-2312-1510",
+   "que": "El link de ubicación está puesto, pero en el campo del localizador; Isaac lo da por gestionado (23/12, 14:53)",
+   "ambito": {
+    "leas": "LEAS-9125",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "El link de ubicación está puesto, pero en el campo del localizador; Isaac lo da por gestionado (23/12, 14:53)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T15:10",
+   "revive_si": "2026-12-29: si no se ha recogido"
   }
  ],
  "enlaces": [
