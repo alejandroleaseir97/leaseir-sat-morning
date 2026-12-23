@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T08:15",
+ "actualizado": "2026-12-23T09:33",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -26856,7 +26856,11 @@
    "porque": "Resuelto según Elha (Gonzalo 17/12); candidato a cerrar",
    "quien": "pasada",
    "cuando": "2026-12-21T09:30",
-   "revive_si": "2026-12-28: si no se ha movido"
+   "revive_si": "2026-12-28: si no se ha movido",
+   "revivido": {
+    "fecha": "2026-12-23T09:33",
+    "motivo": "Elha vuelve a preguntar el 23/12 (09:29)"
+   }
   },
   {
    "id": "8895-gonzalo-2112-1039",
@@ -27568,7 +27572,11 @@
    "porque": "Isaac (vía panel, 22/12 16:44): lo está gestionando DHL; la web de DHL prevé la entrega el 24/12",
    "quien": "Isaac",
    "cuando": "2026-12-22T16:44",
-   "revive_si": "2026-12-24: si DHL no ha entregado la sustitución LEAS-9033"
+   "revive_si": "2026-12-24: si DHL no ha entregado la sustitución LEAS-9033",
+   "revivido": {
+    "fecha": "2026-12-23T09:33",
+    "motivo": "DHL pide el 23/12 la factura sin IVA"
+   }
   },
   {
    "id": "9154-marano-2212-1810",
