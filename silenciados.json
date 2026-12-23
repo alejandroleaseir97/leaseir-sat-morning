@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T09:33",
+ "actualizado": "2026-12-23T12:33",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -27316,7 +27316,11 @@
    "porque": "Isaac (22/12, 12:46): nueva recogida pedida a CTT; la sustitución LEAS-8929 en préstamo",
    "quien": "Isaac",
    "cuando": "2026-12-22T12:46",
-   "revive_si": "2026-12-24: si CTT no ha recogido"
+   "revive_si": "2026-12-24: si CTT no ha recogido",
+   "revivido": {
+    "fecha": "2026-12-23T12:33",
+    "motivo": "CTT marca otra incidencia en la recogida el 23/12"
+   }
   },
   {
    "id": "9034-panel-2212-1510",
@@ -27428,7 +27432,11 @@
    "porque": "Cristina (22/12, 14:33): a la espera de que organicen la intervención",
    "quien": "Cristina",
    "cuando": "2026-12-22T14:33",
-   "revive_si": "2026-12-29: si no hay fecha"
+   "revive_si": "2026-12-29: si no hay fecha",
+   "revivido": {
+    "fecha": "2026-12-23T12:33",
+    "motivo": "El material llegó al centro el 23/12"
+   }
   },
   {
    "id": "8783-panel-2212-1510",
@@ -27604,7 +27612,11 @@
    "porque": "Enviado el 22/12 por CTT",
    "quien": "Borja",
    "cuando": "2026-12-22T17:16",
-   "revive_si": "2026-12-29: si no se ha entregado o la sustitución LEAS-8392 sigue sin recogida"
+   "revive_si": "2026-12-29: si no se ha entregado o la sustitución LEAS-8392 sigue sin recogida",
+   "revivido": {
+    "fecha": "2026-12-23T12:33",
+    "motivo": "CTT lo entregó el 23/12: toca recoger la sustitución"
+   }
   },
   {
    "id": "8925-maps-2212-1810",
@@ -28221,6 +28233,188 @@
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
    "revive_si": "2026-12-28: si no ha llegado"
+  },
+  {
+   "id": "8753-panel-2312-1230",
+   "que": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-8753",
+    "centro": "Elha Juan de Austria",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "8796-panel-2312-1230",
+   "que": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-8796",
+    "centro": "Elha Betanzos",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9025-panel-2312-1230",
+   "que": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-9025",
+    "centro": "Malie Urbil",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9039-panel-2312-1230",
+   "que": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-9039",
+    "centro": "SinVello A Coruña",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9078-panel-2312-1230",
+   "que": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-9078",
+    "centro": "Epil Point Lucca",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9094-panel-2312-1230",
+   "que": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "ambito": {
+    "leas": "LEAS-9094",
+    "centro": "Epil Point Bari",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ernesto le dio entrada el 23/12; taller asigna después de la semana del 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "9121-panel-2312-1230",
+   "que": "Hecho el 23/12 (Marco, 10:35); Cristina lo apunta en Jira",
+   "ambito": {
+    "leas": "LEAS-9121",
+    "centro": "Epil Point Asti",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Hecho el 23/12 (Marco, 10:35); Cristina lo apunta en Jira",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2026-12-28: si sigue sin cerrar"
+  },
+  {
+   "id": "9133-panel-2312-1230",
+   "que": "Rellenado y encendiendo el 23/12 (Riccardo, 12:18); Cristina lo apunta en Jira",
+   "ambito": {
+    "leas": "LEAS-9133",
+    "centro": "Epil Point Bergamo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Rellenado y encendiendo el 23/12 (Riccardo, 12:18); Cristina lo apunta en Jira",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2026-12-28: si sigue sin cerrar"
+  },
+  {
+   "id": "9096-panel-2312-1230",
+   "que": "Innet mandó el parte el 23/12 (11:57); Gonzalo está pasando los partes a Jira",
+   "ambito": {
+    "leas": "LEAS-9096",
+    "centro": "Estética Avanzada Ciudad Real",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Innet mandó el parte el 23/12 (11:57); Gonzalo está pasando los partes a Jira",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2026-12-28: si sigue sin cerrar"
+  },
+  {
+   "id": "9160-panel-2312-1230",
+   "que": "Recogida creada el 23/12 (12:20)",
+   "ambito": {
+    "leas": "LEAS-9160",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida creada el 23/12 (12:20)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2026-12-29: si no hay localizador"
+  },
+  {
+   "id": "8920-panel-2312-1230",
+   "que": "En inspección de salida desde el 23/12 (10:27)",
+   "ambito": {
+    "leas": "LEAS-8920",
+    "centro": "Centro Unico Porte dell'Adige",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "En inspección de salida desde el 23/12 (10:27)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2026-12-30: si no ha salido"
+  },
+  {
+   "id": "8979-panel-2312-1230",
+   "que": "Presupuesto preparado el 23/12 (10:00)",
+   "ambito": {
+    "leas": "LEAS-8979",
+    "centro": "Elha Pintor Gisbert",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Presupuesto preparado el 23/12 (10:00)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2026-12-28: si no se ha enviado"
+  },
+  {
+   "id": "9076-maps-2312-1230",
+   "que": "La recogida de una sustitución no pide link: va en el caso principal. Etiqueta enviada por Isaac el 23/12 (11:39)",
+   "ambito": {
+    "leas": "LEAS-9076",
+    "centro": "Zurimed Parque Principado",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de una sustitución no pide link: va en el caso principal. Etiqueta enviada por Isaac el 23/12 (11:39)",
+   "quien": "pasada",
+   "cuando": "2026-12-23T12:30",
+   "revive_si": "2026-12-29: si no ha llegado"
   }
  ],
  "enlaces": [
