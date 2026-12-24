@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-23T15:18",
+ "actualizado": "2026-12-24T09:37",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -28587,6 +28587,174 @@
    "quien": "pasada",
    "cuando": "2026-12-23T15:10",
    "revive_si": "2026-12-29: si no se ha recogido"
+  },
+  {
+   "id": "9085-panel-2412-0930",
+   "que": "Gonzalo (vía panel, 23/12 16:56): 40233 confirmado",
+   "ambito": {
+    "leas": "LEAS-9085",
+    "centro": "Elha Ramón y Cajal",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (vía panel, 23/12 16:56): 40233 confirmado",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-30: si vuelve a dudarse"
+  },
+  {
+   "id": "9170-panel-2412-0930",
+   "que": "Es el caso Paulina Estética: abierto el 23/12 (16:41); sustitución y recogida pedidas en ENVIOS (16:50)",
+   "ambito": {
+    "leas": "LEAS-9170",
+    "centro": "Radiante Avilés",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Es el caso Paulina Estética: abierto el 23/12 (16:41); sustitución y recogida pedidas en ENVIOS (16:50)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-28: si sigue sin transporte"
+  },
+  {
+   "id": "paulina-2412-0930",
+   "que": "Ya tiene ticket: LEAS-9170 (Radiante Avilés), enlazado por Gonzalo el 23/12",
+   "ambito": {
+    "leas": "",
+    "centro": "PAULINA ESTÉTICA",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ya tiene ticket: LEAS-9170 (Radiante Avilés), enlazado por Gonzalo el 23/12",
+   "quien": "Gonzalo",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-28: si LEAS-9170 sigue sin transporte"
+  },
+  {
+   "id": "9004-panel-2412-0930",
+   "que": "DHL Express lo tiene en tránsito, entrega prevista el 28/12, y el tracking está en el ticket (Gonzalo, 23/12)",
+   "ambito": {
+    "leas": "LEAS-9004",
+    "centro": "Unity Derma",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Express lo tiene en tránsito, entrega prevista el 28/12, y el tracking está en el ticket (Gonzalo, 23/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-29: si no se ha entregado"
+  },
+  {
+   "id": "9053-panel-2412-0930",
+   "que": "Gonzalo (vía panel, 23/12 18:09): Innet avisado, con el material ya en el centro",
+   "ambito": {
+    "leas": "LEAS-9053",
+    "centro": "Elha Yébenes",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo (vía panel, 23/12 18:09): Innet avisado, con el material ya en el centro",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-29: si no hay fecha"
+  },
+  {
+   "id": "8848-panel-2412-0930",
+   "que": "DHL Parcel lo entregó en Asturias el 23/12 junto con la sustitución LEAS-8858; falta la entrada",
+   "ambito": {
+    "leas": "LEAS-8848",
+    "centro": "SinVello Hortaleza",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Parcel lo entregó en Asturias el 23/12 junto con la sustitución LEAS-8858; falta la entrada",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-28: si no consta la entrada"
+  },
+  {
+   "id": "8925-panel-2412-0930",
+   "que": "CTT la entregó en Gijón el 24/12 (09:12); falta la entrada",
+   "ambito": {
+    "leas": "LEAS-8925",
+    "centro": "Zugan Beasain",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "CTT la entregó en Gijón el 24/12 (09:12); falta la entrada",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-28: si no consta la entrada"
+  },
+  {
+   "id": "9115-panel-2412-0930",
+   "que": "DHL Express, en Vitoria el 24/12",
+   "ambito": {
+    "leas": "LEAS-9115",
+    "centro": "Epil Point Prato",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Express, en Vitoria el 24/12",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-29: si no consta la entrada"
+  },
+  {
+   "id": "9154-panel-2412-0930",
+   "que": "DHL Express, en Milán el 24/12, entrega prevista el 29/12",
+   "ambito": {
+    "leas": "LEAS-9154",
+    "centro": "Epil Point Marano",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Express, en Milán el 24/12, entrega prevista el 29/12",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-30: si no consta la entrada"
+  },
+  {
+   "id": "9111-panel-2412-0930",
+   "que": "Sustitución BS0023 en tránsito con DHL Parcel, en Barcelona el 24/12",
+   "ambito": {
+    "leas": "LEAS-9111",
+    "centro": "Centro Unico Boccea",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Sustitución BS0023 en tránsito con DHL Parcel, en Barcelona el 24/12",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-29: si no se ha entregado"
+  },
+  {
+   "id": "8925-maps-2412-0930",
+   "que": "Ya recogida: CTT la entregó en Gijón el 24/12 (09:12)",
+   "ambito": {
+    "leas": "LEAS-8925",
+    "centro": "Zugan Beasain",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Ya recogida: CTT la entregó en Gijón el 24/12 (09:12)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-28: si no consta la entrada"
+  },
+  {
+   "id": "9162-maps-2412-0930",
+   "que": "Es la entrega de la sustitución, ya en camino con DHL Parcel; el link va en LEAS-9125",
+   "ambito": {
+    "leas": "LEAS-9162",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "Es la entrega de la sustitución, ya en camino con DHL Parcel; el link va en LEAS-9125",
+   "quien": "pasada",
+   "cuando": "2026-12-24T09:30",
+   "revive_si": "2026-12-29: si no se ha entregado"
   }
  ],
  "enlaces": [
