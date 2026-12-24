@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T12:33",
+ "actualizado": "2026-12-24T15:52",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -28839,6 +28839,76 @@
    "quien": "pasada",
    "cuando": "2026-12-24T12:30",
    "revive_si": "2026-12-30: si no se ha recogido"
+  },
+  {
+   "id": "8402-panel-2412-1510",
+   "que": "Cancelado el 24/12 (13:01)",
+   "ambito": {
+    "leas": "LEAS-8402",
+    "centro": "Tegmed",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Cancelado el 24/12 (13:01)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T15:10",
+   "revive_si": "2027-01-08: si vuelve a dar error de fecha"
+  },
+  {
+   "id": "9123-panel-2412-1510",
+   "que": "Pasa a técnico externo (Lightsolutions) para el 28/12",
+   "ambito": {
+    "leas": "LEAS-9123",
+    "centro": "Light Macerata (Via Trento)",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasa a técnico externo (Lightsolutions) para el 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-24T15:10",
+   "revive_si": "2026-12-30: si no consta la visita"
+  },
+  {
+   "id": "9124-panel-2412-1510",
+   "que": "Pasa a técnico externo (Lightsolutions) para el 28/12",
+   "ambito": {
+    "leas": "LEAS-9124",
+    "centro": "Light Grottammare",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasa a técnico externo (Lightsolutions) para el 28/12",
+   "quien": "pasada",
+   "cuando": "2026-12-24T15:10",
+   "revive_si": "2026-12-30: si no consta la visita"
+  },
+  {
+   "id": "9091-panel-2412-1510",
+   "que": "Termostato enviado: Borja lo pasa a «Material enviado» el 24/12 (13:13)",
+   "ambito": {
+    "leas": "LEAS-9091",
+    "centro": "Condiodo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Termostato enviado: Borja lo pasa a «Material enviado» el 24/12 (13:13)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T15:10",
+   "revive_si": "2026-12-30: si no ha llegado"
+  },
+  {
+   "id": "9096-panel-2412-1510",
+   "que": "Finalizado por el técnico externo (24/12, 13:25)",
+   "ambito": {
+    "leas": "LEAS-9096",
+    "centro": "Estética Avanzada Ciudad Real",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Finalizado por el técnico externo (24/12, 13:25)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T15:10",
+   "revive_si": "2027-01-08: si vuelven a escribir"
   }
  ],
  "enlaces": [
