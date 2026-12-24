@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-24T09:37",
+ "actualizado": "2026-12-24T12:33",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -28755,6 +28755,90 @@
    "quien": "pasada",
    "cuando": "2026-12-24T09:30",
    "revive_si": "2026-12-29: si no se ha entregado"
+  },
+  {
+   "id": "8392-panel-2412-1230",
+   "que": "Recogida de la sustitución gestionada con CTT el 24/12 (10:53); LEAS-8353 quedó resuelto",
+   "ambito": {
+    "leas": "LEAS-8392",
+    "centro": "FAN Mallorca Shopping",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida de la sustitución gestionada con CTT el 24/12 (10:53); LEAS-8353 quedó resuelto",
+   "quien": "pasada",
+   "cuando": "2026-12-24T12:30",
+   "revive_si": "2026-12-30: si no se ha recogido"
+  },
+  {
+   "id": "9105-panel-2412-1230",
+   "que": "Pasa a técnico externo (Lightsolutions) el 24/12 (11:54)",
+   "ambito": {
+    "leas": "LEAS-9105",
+    "centro": "Light Piediripa (Macerata)",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasa a técnico externo (Lightsolutions) el 24/12 (11:54)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T12:30",
+   "revive_si": "2027-01-05: si no hay fecha de visita"
+  },
+  {
+   "id": "9173-panel-2412-1230",
+   "que": "Abierto y con la recogida pedida a DHL Parcel el 24/12 (11:20)",
+   "ambito": {
+    "leas": "LEAS-9173",
+    "centro": "Sara Bullón Laser Clinic",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Abierto y con la recogida pedida a DHL Parcel el 24/12 (11:20)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T12:30",
+   "revive_si": "2026-12-29: si no se ha recogido"
+  },
+  {
+   "id": "9175-panel-2412-1230",
+   "que": "Va con LEAS-9173, abierto el 24/12",
+   "ambito": {
+    "leas": "LEAS-9175",
+    "centro": "Sara Bullón Laser Clinic",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Va con LEAS-9173, abierto el 24/12",
+   "quien": "pasada",
+   "cuando": "2026-12-24T12:30",
+   "revive_si": "2026-12-29: si sigue sin decidirse la sustitución"
+  },
+  {
+   "id": "9177-panel-2412-1230",
+   "que": "Abierto por Borja el 24/12 (11:35); falta pedir el transporte",
+   "ambito": {
+    "leas": "LEAS-9177",
+    "centro": "Dermasana Santander",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Abierto por Borja el 24/12 (11:35); falta pedir el transporte",
+   "quien": "pasada",
+   "cuando": "2026-12-24T12:30",
+   "revive_si": "2026-12-28: si sigue sin transporte"
+  },
+  {
+   "id": "8392-maps-2412-1230",
+   "que": "La recogida de la sustitución ya está gestionada con CTT (24/12, 10:53)",
+   "ambito": {
+    "leas": "LEAS-8392",
+    "centro": "FAN Mallorca Shopping",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La recogida de la sustitución ya está gestionada con CTT (24/12, 10:53)",
+   "quien": "pasada",
+   "cuando": "2026-12-24T12:30",
+   "revive_si": "2026-12-30: si no se ha recogido"
   }
  ],
  "enlaces": [
