@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T16:12",
+ "actualizado": "2026-12-29T21:44",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -29721,6 +29721,104 @@
    "quien": "pasada",
    "cuando": "2026-12-29T16:11",
    "revive_si": "si el centro avisa de que no funciona o cuando haya que recogerlo"
+  },
+  {
+   "id": "9204-epil-2912-2010",
+   "que": "Se calienta al tratar varias zonas; Gonzalo ha pedido a EP una foto de las temperaturas (29/12 18:17) y toca contestar a EP",
+   "ambito": {
+    "leas": "LEAS-9204",
+    "centro": "Epil Point Monza",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Se calienta al tratar varias zonas; Gonzalo ha pedido a EP una foto de las temperaturas (29/12 18:17) y toca contestar a EP",
+   "quien": "pasada",
+   "cuando": "2026-12-29T21:42",
+   "revive_si": "2026-12-31: si EP no ha mandado la foto o si contesta antes"
+  },
+  {
+   "id": "9195-epil-2912-2010",
+   "que": "Cancelado por Gonzalo el 29/12: resuelto por el centro limpiando el gatillo",
+   "ambito": {
+    "leas": "LEAS-9195",
+    "centro": "Epil Point Marsala",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Cancelado por Gonzalo el 29/12: resuelto por el centro limpiando el gatillo",
+   "quien": "pasada",
+   "cuando": "2026-12-29T21:42",
+   "revive_si": "si vuelve a dispararse solo"
+  },
+  {
+   "id": "9199-panel-2912-2010",
+   "que": "Carlos Mora terminó la reparación y Gonzalo lo dio por finalizado el 29/12 (16:40)",
+   "ambito": {
+    "leas": "LEAS-9199",
+    "centro": "Roc Nature",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Carlos Mora terminó la reparación y Gonzalo lo dio por finalizado el 29/12 (16:40)",
+   "quien": "pasada",
+   "cuando": "2026-12-29T21:42",
+   "revive_si": "si el centro vuelve a avisar"
+  },
+  {
+   "id": "9173-taller-2912-2010",
+   "que": "Entró en Gijón el 29/12 y ya está en «Pendiente asignar técnico»: curso normal del taller",
+   "ambito": {
+    "leas": "LEAS-9173",
+    "centro": "Sara Bullón Laser Clinic",
+    "cliente": "",
+    "tipo": "taller"
+   },
+   "porque": "Entró en Gijón el 29/12 y ya está en «Pendiente asignar técnico»: curso normal del taller",
+   "quien": "pasada",
+   "cuando": "2026-12-29T21:42",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "maudes-caja-2912-2010",
+   "que": "Tienen una caja vacía para recoger (29/12 16:19); Gonzalo contesta que de acuerdo (16:36)",
+   "ambito": {
+    "leas": "",
+    "centro": "Elha Maudes",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Tienen una caja vacía para recoger (29/12 16:19); Gonzalo contesta que de acuerdo (16:36)",
+   "quien": "pasada",
+   "cuando": "2026-12-29T21:42",
+   "revive_si": "2026-12-31: si Elha dice que no han pasado"
+  },
+  {
+   "id": "brull-soportes-2912-2010",
+   "que": "Soportes de frontal listos; Francesc manda su etiqueta (29/12 18:59)",
+   "ambito": {
+    "leas": "",
+    "centro": "Brull",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Soportes de frontal listos; Francesc manda su etiqueta (29/12 18:59)",
+   "quien": "pasada",
+   "cuando": "2026-12-29T21:42",
+   "revive_si": "2026-12-31: si no ha llegado la etiqueta"
+  },
+  {
+   "id": "dermoscan-placa-2912-2010",
+   "que": "Placa principal MHR preparada; la etiqueta la ponen ellos (ENVIOS 29/12 20:14)",
+   "ambito": {
+    "leas": "",
+    "centro": "Dermoscan",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Placa principal MHR preparada; la etiqueta la ponen ellos (ENVIOS 29/12 20:14)",
+   "quien": "pasada",
+   "cuando": "2026-12-29T21:42",
+   "revive_si": "2027-01-04: si no la han recogido"
   }
  ],
  "enlaces": [
