@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T12:34",
+ "actualizado": "2026-12-29T15:13",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -29665,6 +29665,48 @@
    "quien": "pasada",
    "cuando": "2026-12-29T12:34",
    "revive_si": "2027-01-05: si no hay fecha de visita"
+  },
+  {
+   "id": "9189-panel-2912-1510",
+   "que": "GEE avisado por correo (29/12 12:44), material enviado (Gonzalo, vía panel, 12:48) y Elha avisará cuando lo reciba",
+   "ambito": {
+    "leas": "LEAS-9189",
+    "centro": "Elha Pintor Gisbert",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "GEE avisado por correo (29/12 12:44), material enviado (Gonzalo, vía panel, 12:48) y Elha avisará cuando lo reciba",
+   "quien": "pasada",
+   "cuando": "2026-12-29T15:10",
+   "revive_si": "2026-12-31: si el material no ha llegado o GEE no tiene fecha"
+  },
+  {
+   "id": "9195-panel-2912-1510",
+   "que": "EP confirma que funciona y pide cancelar el envío; Gonzalo lo acepta (29/12 12:34). Queda en observación",
+   "ambito": {
+    "leas": "LEAS-9195",
+    "centro": "Epil Point Marsala",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "EP confirma que funciona y pide cancelar el envío; Gonzalo lo acepta (29/12 12:34). Queda en observación",
+   "quien": "pasada",
+   "cuando": "2026-12-29T15:10",
+   "revive_si": "2027-01-05: si vuelve a fallar o sigue abierto"
+  },
+  {
+   "id": "fc00021-epil-2912-1510",
+   "que": "Gonzalo contestó a Sincronis que el transporte del maletín FC00021 ya no hace falta (correo, 29/12 12:45)",
+   "ambito": {
+    "leas": "",
+    "centro": "Centro Unico Libia",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Gonzalo contestó a Sincronis que el transporte del maletín FC00021 ya no hace falta (correo, 29/12 12:45)",
+   "quien": "pasada",
+   "cuando": "2026-12-29T15:10",
+   "revive_si": "si Sincronis o el centro vuelven a preguntar por el maletín"
   }
  ],
  "enlaces": [
