@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T09:36",
+ "actualizado": "2026-12-29T12:34",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -27704,7 +27704,11 @@
    "porque": "Borja (22/12): se irán asignando; la semana del 28/12 no quedan técnicos",
    "quien": "Borja",
    "cuando": "2026-12-22T13:30",
-   "revive_si": "2027-01-05: si sigue sin técnico"
+   "revive_si": "2027-01-05: si sigue sin técnico",
+   "revivido": {
+    "fecha": "2026-12-29T12:34",
+    "motivo": "hecho nuevo: presupuesto preparado el 29/12 a las 12:26"
+   }
   },
   {
    "id": "mora-lf-isaac-panel-2212-1242",
@@ -27890,7 +27894,11 @@
    "porque": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no se ha entregado"
+   "revive_si": "2026-12-30: si no se ha entregado",
+   "revivido": {
+    "fecha": "2026-12-29T12:34",
+    "motivo": "hecho nuevo: DHL Express marca envío retenido en Santiago el 29/12"
+   }
   },
   {
    "id": "8532-prof-2312",
@@ -27904,7 +27912,11 @@
    "porque": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no se ha entregado"
+   "revive_si": "2026-12-30: si no se ha entregado",
+   "revivido": {
+    "fecha": "2026-12-29T12:34",
+    "motivo": "hecho nuevo: DHL Express marca envío retenido en Santiago el 29/12"
+   }
   },
   {
    "id": "8668-prof-2312",
@@ -27918,7 +27930,11 @@
    "porque": "Salió el 22/12 por DHL Express, entrega prevista el 29/12",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no se ha entregado"
+   "revive_si": "2026-12-30: si no se ha entregado",
+   "revivido": {
+    "fecha": "2026-12-29T12:34",
+    "motivo": "hecho nuevo: DHL Express marca envío retenido en Santiago el 29/12"
+   }
   },
   {
    "id": "8554-prof-2312",
@@ -29504,7 +29520,11 @@
    "porque": "La sustitución (LEAS-9162) sigue en Italia, en tránsito con DHL Parcel (29/12)",
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
-   "revive_si": "2026-12-31: si no se ha entregado"
+   "revive_si": "2026-12-31: si no se ha entregado",
+   "revivido": {
+    "fecha": "2026-12-29T12:34",
+    "motivo": "hecho nuevo: el centro ya tiene la sustitución y el 29/12 a las 11:00 dice que se puede recoger el suyo"
+   }
   },
   {
    "id": "9125-maps-2912-0930",
@@ -29617,6 +29637,34 @@
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
    "revive_si": "2026-12-31: si no se ha entregado"
+  },
+  {
+   "id": "ep-roma-eur-wapp-2912-1230",
+   "que": "El centro está cambiando el gatillo blanco del manípulo y EP avisará cuando lo hayan probado (WhatsApp, 29/12 10:16)",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Roma Eur",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "El centro está cambiando el gatillo blanco del manípulo y EP avisará cuando lo hayan probado (WhatsApp, 29/12 10:16)",
+   "quien": "pasada",
+   "cuando": "2026-12-29T12:34",
+   "revive_si": "2026-12-31: si no han confirmado que funciona"
+  },
+  {
+   "id": "9199-panel-2912-1230",
+   "que": "Ticket de la segunda visita abierto y hoja mandada a Carlos Mora el 29/12 (10:07)",
+   "ambito": {
+    "leas": "LEAS-9199",
+    "centro": "Roc Nature",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Ticket de la segunda visita abierto y hoja mandada a Carlos Mora el 29/12 (10:07)",
+   "quien": "pasada",
+   "cuando": "2026-12-29T12:34",
+   "revive_si": "2027-01-05: si no hay fecha de visita"
   }
  ],
  "enlaces": [
