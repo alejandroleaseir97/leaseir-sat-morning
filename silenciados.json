@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-29T21:44",
+ "actualizado": "2026-12-30T09:34",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -28038,7 +28038,11 @@
    "porque": "Sincronis (correo del 22/12): dará fecha para después de Navidad",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no hay fecha"
+   "revive_si": "2026-12-30: si no hay fecha",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "8675-prof-2312",
@@ -28140,7 +28144,11 @@
    "porque": "Está en taller, en preparación de presupuesto desde el 21/12",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no hay presupuesto"
+   "revive_si": "2026-12-30: si no hay presupuesto",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "8920-prof-2312",
@@ -28154,7 +28162,11 @@
    "porque": "Francisco empezó la reparación el 23/12 (07:57)",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no está terminada"
+   "revive_si": "2026-12-30: si no está terminada",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9100-prof-2312",
@@ -28168,7 +28180,11 @@
    "porque": "En taller; pasó a preparación de presupuesto el 22/12",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no hay presupuesto"
+   "revive_si": "2026-12-30: si no hay presupuesto",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9056-prof-2312",
@@ -28214,7 +28230,11 @@
    "porque": "Umbilical pedido en ENVIOS el 21/12 (19:00)",
    "quien": "pasada",
    "cuando": "2026-12-23T08:20",
-   "revive_si": "2026-12-30: si no hay visita"
+   "revive_si": "2026-12-30: si no hay visita",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9156-prof-2312",
@@ -28710,7 +28730,11 @@
    "porque": "En inspección de salida desde el 23/12 (10:27)",
    "quien": "pasada",
    "cuando": "2026-12-23T12:30",
-   "revive_si": "2026-12-30: si no ha salido"
+   "revive_si": "2026-12-30: si no ha salido",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "8979-panel-2312-1230",
@@ -28760,7 +28784,11 @@
    "porque": "Isaac (SAT - Executive, 23/12, 13:33): la sonda se mandó el 18/12; el equipo de la pantalla es nuestro backup",
    "quien": "Isaac",
    "cuando": "2026-12-23T15:10",
-   "revive_si": "2026-12-30: si dicen que no ha llegado"
+   "revive_si": "2026-12-30: si dicen que no ha llegado",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "epilpoint-equipos-taller-2312-1510",
@@ -28774,7 +28802,11 @@
    "porque": "Cristina les contestó el 23/12 (14:42): siguen en taller, sin fecha exacta, y les irá avisando",
    "quien": "Cristina",
    "cuando": "2026-12-23T15:10",
-   "revive_si": "2026-12-30: si vuelven a preguntar o se devuelve algo sin confirmar el destino"
+   "revive_si": "2026-12-30: si vuelven a preguntar o se devuelve algo sin confirmar el destino",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9019-panel-2312-1510",
@@ -28806,7 +28838,11 @@
    "porque": "Isaac (23/12, 13:33): pedida la recogida de la sustitución, todo gestionado",
    "quien": "pasada",
    "cuando": "2026-12-23T15:10",
-   "revive_si": "2026-12-30: si sigue abierto"
+   "revive_si": "2026-12-30: si sigue abierto",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9158-panel-2312-1510",
@@ -28960,7 +28996,11 @@
    "porque": "Gonzalo (vía panel, 23/12 16:56): 40233 confirmado",
    "quien": "pasada",
    "cuando": "2026-12-24T09:30",
-   "revive_si": "2026-12-30: si vuelve a dudarse"
+   "revive_si": "2026-12-30: si vuelve a dudarse",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9170-panel-2412-0930",
@@ -29100,7 +29140,11 @@
    "porque": "DHL Express, en Milán el 24/12, entrega prevista el 29/12",
    "quien": "pasada",
    "cuando": "2026-12-24T09:30",
-   "revive_si": "2026-12-30: si no consta la entrada"
+   "revive_si": "2026-12-30: si no consta la entrada",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9111-panel-2412-0930",
@@ -29168,7 +29212,11 @@
    "porque": "Recogida de la sustitución gestionada con CTT el 24/12 (10:53); LEAS-8353 quedó resuelto",
    "quien": "pasada",
    "cuando": "2026-12-24T12:30",
-   "revive_si": "2026-12-30: si no se ha recogido"
+   "revive_si": "2026-12-30: si no se ha recogido",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9105-panel-2412-1230",
@@ -29250,7 +29298,11 @@
    "porque": "La recogida de la sustitución ya está gestionada con CTT (24/12, 10:53)",
    "quien": "pasada",
    "cuando": "2026-12-24T12:30",
-   "revive_si": "2026-12-30: si no se ha recogido"
+   "revive_si": "2026-12-30: si no se ha recogido",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "8402-panel-2412-1510",
@@ -29278,7 +29330,11 @@
    "porque": "Pasa a técnico externo (Lightsolutions) para el 28/12",
    "quien": "pasada",
    "cuando": "2026-12-24T15:10",
-   "revive_si": "2026-12-30: si no consta la visita"
+   "revive_si": "2026-12-30: si no consta la visita",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9124-panel-2412-1510",
@@ -29292,7 +29348,11 @@
    "porque": "Pasa a técnico externo (Lightsolutions) para el 28/12",
    "quien": "pasada",
    "cuando": "2026-12-24T15:10",
-   "revive_si": "2026-12-30: si no consta la visita"
+   "revive_si": "2026-12-30: si no consta la visita",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9091-panel-2412-1510",
@@ -29306,7 +29366,11 @@
    "porque": "Termostato enviado: Borja lo pasa a «Material enviado» el 24/12 (13:13)",
    "quien": "pasada",
    "cuando": "2026-12-24T15:10",
-   "revive_si": "2026-12-30: si no ha llegado"
+   "revive_si": "2026-12-30: si no ha llegado",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9096-panel-2412-1510",
@@ -29380,7 +29444,11 @@
    "porque": "Devuelto: DHL Parcel lo tiene en Alicante el 28/12",
    "quien": "pasada",
    "cuando": "2026-12-28T09:00",
-   "revive_si": "2026-12-30: si no se ha entregado"
+   "revive_si": "2026-12-30: si no se ha entregado",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9092-panel-2812-0930",
@@ -29394,7 +29462,11 @@
    "porque": "CTT lo entregó en Madrid el 23/12 y está facturado",
    "quien": "pasada",
    "cuando": "2026-12-28T09:00",
-   "revive_si": "2026-12-30: si sigue sin cerrar"
+   "revive_si": "2026-12-30: si sigue sin cerrar",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9113-panel-2812-0930",
@@ -29408,7 +29480,11 @@
    "porque": "El umbilical va por CTT (…6374), en camino desde el 22/12 (web, 28/12)",
    "quien": "pasada",
    "cuando": "2026-12-28T09:00",
-   "revive_si": "2026-12-30: si no consta entregado"
+   "revive_si": "2026-12-30: si no consta entregado",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9154-epil-2812-0930",
@@ -29422,7 +29498,11 @@
    "porque": "DHL Express, en Vitoria el 28/12, entrega prevista el 29/12",
    "quien": "pasada",
    "cuando": "2026-12-28T09:00",
-   "revive_si": "2026-12-30: si no consta la entrada"
+   "revive_si": "2026-12-30: si no consta la entrada",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9014-epil-2812-0930",
@@ -29436,7 +29516,11 @@
    "porque": "DHL Express, en tránsito desde Roma el 28/12",
    "quien": "pasada",
    "cuando": "2026-12-28T09:00",
-   "revive_si": "2026-12-30: si no consta la entrada"
+   "revive_si": "2026-12-30: si no consta la entrada",
+   "caducado": {
+    "fecha": "2026-12-30T09:34",
+    "motivo": "vencido el 30/12; revisado uno a uno"
+   }
   },
   {
    "id": "9184-nadie-2812-0930",
@@ -29819,6 +29903,132 @@
    "quien": "pasada",
    "cuando": "2026-12-29T21:42",
    "revive_si": "2027-01-04: si no la han recogido"
+  },
+  {
+   "id": "8392-maps-3012-0930",
+   "que": "La sustitución ya está de vuelta en Gijón (CTT, 30/12 09:28); no hace falta link",
+   "ambito": {
+    "leas": "LEAS-8392",
+    "centro": "FAN Mallorca Shopping",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La sustitución ya está de vuelta en Gijón (CTT, 30/12 09:28); no hace falta link",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-29: si sigue abierto"
+  },
+  {
+   "id": "9100-taller-3012-0930",
+   "que": "En preparación de presupuesto; Chus corrigió la serie a H00474 al llegar a taller (28/12)",
+   "ambito": {
+    "leas": "LEAS-9100",
+    "centro": "Elha Carducci",
+    "cliente": "",
+    "tipo": "taller"
+   },
+   "porque": "En preparación de presupuesto; Chus corrigió la serie a H00474 al llegar a taller (28/12)",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-05: si sigue sin presupuesto"
+  },
+  {
+   "id": "9085-taller-3012-0930",
+   "que": "Serie 40233 confirmada; pendiente de asignar con un solo técnico esta semana",
+   "ambito": {
+    "leas": "LEAS-9085",
+    "centro": "taller",
+    "cliente": "",
+    "tipo": "taller"
+   },
+   "porque": "Serie 40233 confirmada; pendiente de asignar con un solo técnico esta semana",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-05: si sigue sin asignar"
+  },
+  {
+   "id": "9154-taller-3012-0930",
+   "que": "Ya en Gijón y pendiente de asignar técnico, con un solo técnico esta semana",
+   "ambito": {
+    "leas": "LEAS-9154",
+    "centro": "Epil Point",
+    "cliente": "",
+    "tipo": "taller"
+   },
+   "porque": "Ya en Gijón y pendiente de asignar técnico, con un solo técnico esta semana",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-05: si sigue sin asignar"
+  },
+  {
+   "id": "9010-taller-3012-0930",
+   "que": "En cola de taller desde el 30/12 (09:26)",
+   "ambito": {
+    "leas": "LEAS-9010",
+    "centro": "Unico Roma Est",
+    "cliente": "",
+    "tipo": "taller"
+   },
+   "porque": "En cola de taller desde el 30/12 (09:26)",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-05: si no avanza"
+  },
+  {
+   "id": "9014-epil-3012-0930",
+   "que": "DHL Express, en tránsito en Milán el 30/12",
+   "ambito": {
+    "leas": "LEAS-9014",
+    "centro": "Centro Unico Euroma2",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "DHL Express, en tránsito en Milán el 30/12",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-04: si no consta la entrada"
+  },
+  {
+   "id": "8749-panel-3012-0930",
+   "que": "Todo gestionado según Isaac (23/12); candidato a cerrar, va en el reporte",
+   "ambito": {
+    "leas": "LEAS-8749",
+    "centro": "Zurimed Los Fresnos",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Todo gestionado según Isaac (23/12); candidato a cerrar, va en el reporte",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-07: si sigue abierto"
+  },
+  {
+   "id": "8920-panel-3012-0930",
+   "que": "Entregado en Italia el 29/12 (DHL Parcel); candidato a cerrar, va en el reporte",
+   "ambito": {
+    "leas": "LEAS-8920",
+    "centro": "Centro Unico Porte dell Adige",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Entregado en Italia el 29/12 (DHL Parcel); candidato a cerrar, va en el reporte",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "2027-01-07: si sigue abierto"
+  },
+  {
+   "id": "loranca-91116-3012-0930",
+   "que": "Recogida ya prevista por Leaseir: no es una avería ni lleva LEAS",
+   "ambito": {
+    "leas": "",
+    "centro": "Mel Clinics Loranca",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida ya prevista por Leaseir: no es una avería ni lleva LEAS",
+   "quien": "pasada",
+   "cuando": "2026-12-30T09:34",
+   "revive_si": "si se abre una incidencia del equipo"
   }
  ],
  "enlaces": [
