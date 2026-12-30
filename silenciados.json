@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T12:36",
+ "actualizado": "2026-12-30T15:19",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -29762,7 +29762,11 @@
    "porque": "GEE avisado por correo (29/12 12:44), material enviado (Gonzalo, vía panel, 12:48) y Elha avisará cuando lo reciba",
    "quien": "pasada",
    "cuando": "2026-12-29T15:10",
-   "revive_si": "2026-12-31: si el material no ha llegado o GEE no tiene fecha"
+   "revive_si": "2026-12-31: si el material no ha llegado o GEE no tiene fecha",
+   "revivido": {
+    "fecha": "2026-12-30T15:19",
+    "motivo": "hecho nuevo: la pantalla ha llegado a la clínica el 30/12"
+   }
   },
   {
    "id": "9195-panel-2912-1510",
@@ -30043,6 +30047,34 @@
    "quien": "pasada",
    "cuando": "2026-12-30T12:31",
    "revive_si": "2027-01-08: si nadie les ha contestado"
+  },
+  {
+   "id": "9190-panel-3012-1510",
+   "que": "Pasado a presupuesto y a técnico externo el 30/12 (12:55); el umbilical se prepara para salir",
+   "ambito": {
+    "leas": "LEAS-9190",
+    "centro": "Elha Obispo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasado a presupuesto y a técnico externo el 30/12 (12:55); el umbilical se prepara para salir",
+   "quien": "pasada",
+   "cuando": "2026-12-30T15:17",
+   "revive_si": "2027-01-07: si no hay respuesta ni fecha"
+  },
+  {
+   "id": "9198-panel-3012-1510",
+   "que": "Pasado a presupuesto y a técnico externo el 30/12 (12:53)",
+   "ambito": {
+    "leas": "LEAS-9198",
+    "centro": "Elha Caracol 2",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Pasado a presupuesto y a técnico externo el 30/12 (12:53)",
+   "quien": "pasada",
+   "cuando": "2026-12-30T15:17",
+   "revive_si": "2027-01-07: si no hay respuesta ni fecha"
   }
  ],
  "enlaces": [
