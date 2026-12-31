@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-30T16:14",
+ "actualizado": "2026-12-31T11:12",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -23568,7 +23568,11 @@
    "porque": "EP (10:09): resuelto, el láser funciona y han cerrado su ticket",
    "quien": "EP (EPIL POINT LASER SUPPORT)",
    "cuando": "2026-12-10T10:09",
-   "revive_si": "2026-12-31: si vuelve a fallar"
+   "revive_si": "2026-12-31: si vuelve a fallar",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "8848-gonzalo-panel-1012-1409",
@@ -23798,7 +23802,11 @@
    "porque": "Regla 24.2: el código sale con bloqueo de administración (07/12); decide administración, va al reporte de Alejandro",
    "quien": "Regla 24 (Gonzalo / Alejandro)",
    "cuando": "2026-12-11T10:00",
-   "revive_si": "2026-12-31: si el centro vuelve a pedirlo sin respuesta"
+   "revive_si": "2026-12-31: si el centro vuelve a pedirlo sin respuesta",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "r24-portugal-interruptor-1112-1000",
@@ -23812,7 +23820,11 @@
    "porque": "Regla 24.2: material para la oficina, sin equipo parado",
    "quien": "Regla 24 (Gonzalo / Alejandro)",
    "cuando": "2026-12-11T10:00",
-   "revive_si": "2026-12-31: si el cliente lo reclama"
+   "revive_si": "2026-12-31: si el cliente lo reclama",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "r24-ep90939-1112-1000",
@@ -23826,7 +23838,11 @@
    "porque": "Regla 24.2: consulta de inventario (en qué centro está el 90939), sin equipo que mover",
    "quien": "Regla 24 (Gonzalo / Alejandro)",
    "cuando": "2026-12-11T10:00",
-   "revive_si": "2026-12-31: si EP lo vuelve a preguntar"
+   "revive_si": "2026-12-31: si EP lo vuelve a preguntar",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "r24-desinfectante-1112-1000",
@@ -23840,7 +23856,11 @@
    "porque": "Regla 24.2: pedidos de desinfectante (material), no son avería; van al reporte",
    "quien": "Regla 24 (Gonzalo / Alejandro)",
    "cuando": "2026-12-11T10:00",
-   "revive_si": "2026-12-31: si EP lo reclama"
+   "revive_si": "2026-12-31: si EP lo reclama",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "r24-informe-mant-1112-1000",
@@ -23854,7 +23874,11 @@
    "porque": "Regla 24.2: el informe del mantenimiento de noviembre es administrativo; lo lleva Alejandro con Arturo (correo 11/12 08:08)",
    "quien": "Regla 24 (Gonzalo / Alejandro)",
    "cuando": "2026-12-11T10:00",
-   "revive_si": "2026-12-31: si Alejandro lo devuelve al SAT"
+   "revive_si": "2026-12-31: si Alejandro lo devuelve al SAT",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "r24-video-codigos-1112-1000",
@@ -23886,7 +23910,11 @@
    "porque": "Gonzalo (vía panel, 12:01): «ESTÁ RESUELTO»; LEAS-8946 resuelto",
    "quien": "Gonzalo",
    "cuando": "2026-12-11T12:01",
-   "revive_si": "2026-12-31: si Deseja vuelve a preguntar por el diodo"
+   "revive_si": "2026-12-31: si Deseja vuelve a preguntar por el diodo",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "el ticket ya está cerrado"
+   }
   },
   {
    "id": "8935-gonzalo-panel-1112-1059",
@@ -24350,7 +24378,11 @@
    "porque": "Borja (no aplica, 11:19): «solucionado en el mismo chat sin necesidad de abrir caso»",
    "quien": "Borja",
    "cuando": "2026-12-11T11:19",
-   "revive_si": "2026-12-31: si Reze vuelve a avisar"
+   "revive_si": "2026-12-31: si Reze vuelve a avisar",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "miguelparra-borja-nota-1112-1124",
@@ -29534,7 +29566,11 @@
    "porque": "Es el ticket nuevo del punto de WhatsApp; abierto hoy por Chus",
    "quien": "pasada",
    "cuando": "2026-12-28T09:00",
-   "revive_si": "2026-12-31: si sigue sin asignar"
+   "revive_si": "2026-12-31: si sigue sin asignar",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "el ticket ya está cerrado"
+   }
   },
   {
    "id": "8552-maps-2812-0930",
@@ -29622,7 +29658,11 @@
    "porque": "El link de ubicación está puesto en el campo del localizador; la recogida se pide al llegar la sustitución",
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
-   "revive_si": "2026-12-31: si no se ha recogido"
+   "revive_si": "2026-12-31: si no se ha recogido",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "9162-maps-2912-0930",
@@ -29636,7 +29676,11 @@
    "porque": "Es la entrega de la sustitución, en Italia con DHL Parcel (29/12); el link va en LEAS-9125",
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
-   "revive_si": "2026-12-31: si no se ha entregado"
+   "revive_si": "2026-12-31: si no se ha entregado",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "9111-panel-2912-0930",
@@ -29650,7 +29694,11 @@
    "porque": "Sustitución BS0023 en Italia, en tránsito con DHL Parcel (29/12); el seguimiento va en LEAS-9110",
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
-   "revive_si": "2026-12-31: si no se ha entregado"
+   "revive_si": "2026-12-31: si no se ha entregado",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "9076-maps-2912-0930",
@@ -29678,7 +29726,11 @@
    "porque": "DHL Express lo entregó en Bangalore el 26/12; falta que el cliente diga cómo va",
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
-   "revive_si": "2026-12-31: si no han confirmado"
+   "revive_si": "2026-12-31: si no han confirmado",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "9115-panel-2912-0930",
@@ -29706,7 +29758,11 @@
    "porque": "Recogido por DHL Parcel, entrega prevista en Asturias el 30/12",
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
-   "revive_si": "2026-12-31: si no consta la entrada"
+   "revive_si": "2026-12-31: si no consta la entrada",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "9175-panel-2912-0930",
@@ -29720,7 +29776,11 @@
    "porque": "La sustitución está en reparto con DHL Parcel (29/12, 09:29)",
    "quien": "pasada",
    "cuando": "2026-12-29T09:36",
-   "revive_si": "2026-12-31: si no se ha entregado"
+   "revive_si": "2026-12-31: si no se ha entregado",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "ep-roma-eur-wapp-2912-1230",
@@ -29734,7 +29794,11 @@
    "porque": "El centro está cambiando el gatillo blanco del manípulo y EP avisará cuando lo hayan probado (WhatsApp, 29/12 10:16)",
    "quien": "pasada",
    "cuando": "2026-12-29T12:34",
-   "revive_si": "2026-12-31: si no han confirmado que funciona"
+   "revive_si": "2026-12-31: si no han confirmado que funciona",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "9199-panel-2912-1230",
@@ -29822,7 +29886,11 @@
    "porque": "Se calienta al tratar varias zonas; Gonzalo ha pedido a EP una foto de las temperaturas (29/12 18:17) y toca contestar a EP",
    "quien": "pasada",
    "cuando": "2026-12-29T21:42",
-   "revive_si": "2026-12-31: si EP no ha mandado la foto o si contesta antes"
+   "revive_si": "2026-12-31: si EP no ha mandado la foto o si contesta antes",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "9195-epil-2912-2010",
@@ -29878,7 +29946,11 @@
    "porque": "Tienen una caja vacía para recoger (29/12 16:19); Gonzalo contesta que de acuerdo (16:36)",
    "quien": "pasada",
    "cuando": "2026-12-29T21:42",
-   "revive_si": "2026-12-31: si Elha dice que no han pasado"
+   "revive_si": "2026-12-31: si Elha dice que no han pasado",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "brull-soportes-2912-2010",
@@ -29892,7 +29964,11 @@
    "porque": "Soportes de frontal listos; Francesc manda su etiqueta (29/12 18:59)",
    "quien": "pasada",
    "cuando": "2026-12-29T21:42",
-   "revive_si": "2026-12-31: si no ha llegado la etiqueta"
+   "revive_si": "2026-12-31: si no ha llegado la etiqueta",
+   "caducado": {
+    "fecha": "2026-12-31T11:12",
+    "motivo": "vencido el 31/12; revisado uno a uno"
+   }
   },
   {
    "id": "dermoscan-placa-2912-2010",
@@ -30075,6 +30151,164 @@
    "quien": "pasada",
    "cuando": "2026-12-30T15:17",
    "revive_si": "2027-01-07: si no hay respuesta ni fecha"
+  },
+  {
+   "id": "ideal-turin-3112-0930",
+   "que": "Gonzalo mandó el presupuesto orientativo al centro el 30/12 (19:34); toca esperar su respuesta",
+   "ambito": {
+    "leas": [
+     "LEAS-9136",
+     "LEAS-9138",
+     "LEAS-9140"
+    ],
+    "centro": "Centro Ideal Turin",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Gonzalo mandó el presupuesto orientativo al centro el 30/12 (19:34); toca esperar su respuesta",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-07: si no contestan"
+  },
+  {
+   "id": "9214-panel-3112-0930",
+   "que": "No bloquea; Gonzalo pide la pieza de mano y SinVello confirma el lunes tras probarla en su otra consola",
+   "ambito": {
+    "leas": "LEAS-9214",
+    "centro": "SinVello Colmenar Viejo",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "No bloquea; Gonzalo pide la pieza de mano y SinVello confirma el lunes tras probarla en su otra consola",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-05: si no han mandado la prueba"
+  },
+  {
+   "id": "9214-nadie-3112-0930",
+   "que": "Atendida en el chat el 31/12; a la espera de la prueba del centro",
+   "ambito": {
+    "leas": "LEAS-9214",
+    "centro": "SinVello Colmenar Viejo",
+    "cliente": "",
+    "tipo": "nadie"
+   },
+   "porque": "Atendida en el chat el 31/12; a la espera de la prueba del centro",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-05: si no han mandado la prueba"
+  },
+  {
+   "id": "9204-epil-3112-0930",
+   "que": "Se calienta al tratar varias zonas; va junto con el punto de EP sin identificar, que puede ser el mismo centro",
+   "ambito": {
+    "leas": "LEAS-9204",
+    "centro": "Epil Point Monza",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "Se calienta al tratar varias zonas; va junto con el punto de EP sin identificar, que puede ser el mismo centro",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-05: si se confirma que es Monza o EP contesta"
+  },
+  {
+   "id": "9004-panel-3112-0930",
+   "que": "DHL Express lo entregó en Bangalore el 26/12; falta que el cliente diga cómo va",
+   "ambito": {
+    "leas": "LEAS-9004",
+    "centro": "Unity Derma",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "DHL Express lo entregó en Bangalore el 26/12; falta que el cliente diga cómo va",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-08: si no han confirmado"
+  },
+  {
+   "id": "9125-maps-3112-0930",
+   "que": "El centro confirma el 30/12 que ya se lo han recogido; no hace falta link",
+   "ambito": {
+    "leas": "LEAS-9125",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "El centro confirma el 30/12 que ya se lo han recogido; no hace falta link",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-08: si no consta la recogida"
+  },
+  {
+   "id": "9162-maps-3112-0930",
+   "que": "La sustitución está entregada (DHL Parcel, 29/12); no hace falta link",
+   "ambito": {
+    "leas": "LEAS-9162",
+    "centro": "Centro Unico Porta di Roma",
+    "cliente": "",
+    "tipo": "maps"
+   },
+   "porque": "La sustitución está entregada (DHL Parcel, 29/12); no hace falta link",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-29: si hay que recogerla"
+  },
+  {
+   "id": "9111-panel-3112-0930",
+   "que": "Sustitución entregada el 30/12 (DHL Parcel); el seguimiento va en LEAS-9110",
+   "ambito": {
+    "leas": "LEAS-9111",
+    "centro": "Centro Unico Boccea",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Sustitución entregada el 30/12 (DHL Parcel); el seguimiento va en LEAS-9110",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-29: si hay que recogerla"
+  },
+  {
+   "id": "9173-panel-3112-0930",
+   "que": "Entró en Gijón el 29/12 (DHL Parcel); curso normal del taller",
+   "ambito": {
+    "leas": "LEAS-9173",
+    "centro": "Sara Bullón Laser Clinic",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Entró en Gijón el 29/12 (DHL Parcel); curso normal del taller",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-05: si sigue sin técnico"
+  },
+  {
+   "id": "corso-genova-3112-0930",
+   "que": "EP (30/12, 16:41): resuelto",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Corso Genova",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "EP (30/12, 16:41): resuelto",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "si vuelven a avisar"
+  },
+  {
+   "id": "roma-eur-3112-0930",
+   "que": "EP cambia el gatillo con el centro y no ha vuelto a avisar desde el 29/12",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Roma Eur",
+    "cliente": "",
+    "tipo": "wapp"
+   },
+   "porque": "EP cambia el gatillo con el centro y no ha vuelto a avisar desde el 29/12",
+   "quien": "pasada",
+   "cuando": "2026-12-31T11:10",
+   "revive_si": "2027-01-07: si no confirman que funciona"
   }
  ],
  "enlaces": [
