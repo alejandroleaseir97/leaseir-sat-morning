@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-31T11:12",
+ "actualizado": "2027-01-01T14:38",
  "que_es_esto": "Puntos que un humano ya ha explicado. La pasada tiene que leer este fichero ANTES de generar nada y no volver a sacar ninguno de ellos. Repetir un punto ya contestado es el peor fallo que puede cometer la herramienta: quema la confianza del equipo.",
  "como_se_usa": [
   "1. Antes de escribir un punto, comprobar si encaja con algún 'ambito' de esta lista. Encaja si coincide el LEAS, o si coinciden centro y tipo, o si coincide la serie.",
@@ -30168,7 +30168,11 @@
    "porque": "Gonzalo mandó el presupuesto orientativo al centro el 30/12 (19:34); toca esperar su respuesta",
    "quien": "pasada",
    "cuando": "2026-12-31T11:10",
-   "revive_si": "2027-01-07: si no contestan"
+   "revive_si": "2027-01-07: si no contestan",
+   "revivido": {
+    "fecha": "2027-01-01T14:38",
+    "motivo": "el centro acepta el presupuesto el 31/12 (12:40) y pide fecha"
+   }
   },
   {
    "id": "9214-panel-3112-0930",
@@ -30309,6 +30313,48 @@
    "quien": "pasada",
    "cuando": "2026-12-31T11:10",
    "revive_si": "2027-01-07: si no confirman que funciona"
+  },
+  {
+   "id": "avellino-3112-1230",
+   "que": "EP (31/12, 11:16): el láser ya funciona",
+   "ambito": {
+    "leas": "",
+    "centro": "Epil Point Avellino",
+    "cliente": "",
+    "tipo": "epil"
+   },
+   "porque": "EP (31/12, 11:16): el láser ya funciona",
+   "quien": "pasada",
+   "cuando": "2027-01-01T14:36",
+   "revive_si": "si vuelve a fallar"
+  },
+  {
+   "id": "9126-panel-0101-1230",
+   "que": "Recogida pedida a DHL Parcel el 31/12 (…1268) y el centro la tiene lista",
+   "ambito": {
+    "leas": "LEAS-9126",
+    "centro": "SinVello Sevilla Nervión",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida pedida a DHL Parcel el 31/12 (…1268) y el centro la tiene lista",
+   "quien": "pasada",
+   "cuando": "2027-01-01T14:36",
+   "revive_si": "2027-01-05: si DHL no ha pasado"
+  },
+  {
+   "id": "9176-panel-0101-1230",
+   "que": "Recogida pedida a CTT el 31/12 (…3146) y el centro la prepara",
+   "ambito": {
+    "leas": "LEAS-9176",
+    "centro": "SinVello Valladolid",
+    "cliente": "",
+    "tipo": "panel"
+   },
+   "porque": "Recogida pedida a CTT el 31/12 (…3146) y el centro la prepara",
+   "quien": "pasada",
+   "cuando": "2027-01-01T14:36",
+   "revive_si": "2027-01-05: si CTT no ha pasado"
   }
  ],
  "enlaces": [
